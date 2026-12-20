@@ -1,0 +1,66 @@
+/* =========================================================
+   GENEL STİLLER
+   ---------------------------------------------------------
+   Renkler ve ölçüler gerçek sitedeki değerlerden alındı:
+   bordo #96004B, turuncu fiyat #FF3C00, yuvarlak (48px) butonlar.
+   Sitenin kendi yazı tipi (Baton) lisanslı olduğu için
+   benzer, kalın ve dar bir sistem yazı tipi kullanıyoruz.
+   ========================================================= */
+:root {
+  --bordo: #96004b;
+  --bordo-koyu: #7a003d;
+  --bordo-acik: #f7e6ef;
+  --turuncu: #ff3c00;
+  --zemin: #f0eff0;
+  --kart: #fdfcfd;
+  --yazi: #1c1c1f;
+  --yazi-soluk: #6b6b72;
+  --cizgi: #e3dfe2;
+  --yesil: #1f8a4c;
+  --kirmizi: #d11a2a;
+  --golge: 0 4px 18px rgba(28, 28, 31, 0.08);
+  --yaricap: 16px;
+  --font-baslik: "Arial Narrow", "Roboto Condensed", "Helvetica Neue", Arial, sans-serif;
+  --font-govde: "Helvetica Neue", Arial, system-ui, sans-serif;
+  --genislik: 1200px;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: var(--font-govde);
+  font-size: 15px;
+  color: var(--yazi);
+  background: var(--zemin);
+  -webkit-font-smoothing: antialiased;
+}
+a { color: inherit; text-decoration: none; }
+img { max-width: 100%; display: block; }
+button { font: inherit; cursor: pointer; }
+h1, h2, h3, h4 { font-family: var(--font-baslik); font-weight: 700; margin: 0; color: var(--bordo); }
+
+.kapsayici { width: 100%; max-width: var(--genislik); margin: 0 auto; padding: 0 20px; }
+.sayfa-basligi { font-size: 34px; margin: 28px 0 18px; }
+.gorunmez {
+  position: absolute; width: 1px; height: 1px; overflow: hidden;
+  clip: rect(0 0 0 0); white-space: nowrap;
+}
+
+/* Ürün kartları ızgarası: masaüstü 3-4, tablet 2, mobil 1 sütun */
+.urun-izgarasi { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 22px; }
+
+/* Sayfa geçişi (nuxt.config.ts → pageTransition) */
+.sayfa-enter-active, .sayfa-leave-active { transition: opacity 0.18s ease; }
+.sayfa-enter-from, .sayfa-leave-to { opacity: 0; }
+
+/* Kırılımlar: mobil < 640, tablet 640–1024, masaüstü > 1024 */
+@media (max-width: 1024px) {
+  .sayfa-basligi { font-size: 28px; }
+}
+@media (max-width: 640px) {
+  body { font-size: 14px; }
+  .kapsayici { padding: 0 14px; }
+  .sayfa-basligi { font-size: 24px; margin: 20px 0 14px; }
+  .urun-izgarasi { grid-template-columns: 1fr; gap: 14px; }
+}

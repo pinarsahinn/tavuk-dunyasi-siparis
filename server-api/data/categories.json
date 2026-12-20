@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "slug": "menuler",
+    "name": "Menüler",
+    "description": "Doyurucu menüler ve paylaşım fırsatları",
+    "image": "/img/kategoriler/menuler.svg",
+    "order": 1
+  },
+  {
+    "id": 2,
+    "slug": "tavuklar",
+    "name": "Tavuklar",
+    "description": "Izgarada pişen, birbirinden farklı soslu tavuk tabakları",
+    "image": "/img/kategoriler/tavuklar.svg",
+    "order": 2
+  },
+  {
+    "id": 3,
+    "slug": "kofteler",
+    "name": "Köfteler",
+    "description": "Özel baharatlarla hazırlanan ızgara köfteler",
+    "image": "/img/kategoriler/kofteler.svg",
+    "order": 3
+  },
+  {
+    "id": 4,
+    "slug": "makarnalar",
+    "name": "Makarnalar",
+    "description": "Şefin elinden İtalyan usulü makarnalar",
+    "image": "/img/kategoriler/makarnalar.svg",
+    "order": 4
+  },
+  {
+    "id": 5,
+    "slug": "salatalar",
+    "name": "Salatalar",
+    "description": "Hafif ve doyurucu taze salatalar",
+    "image": "/img/kategoriler/salatalar.svg",
+    "order": 5
+  },
+  {
+    "id": 6,
+    "slug": "corbalar",
+    "name": "Çorbalar",
+    "description": "Günün her saatine sıcacık çorbalar",
+    "image": "/img/kategoriler/corbalar.svg",
+    "order": 6
+  },
+  {
+    "id": 7,
+    "slug": "baslangiclar",
+    "name": "Başlangıçlar",
+    "description": "Yemeğe güzel bir başlangıç için atıştırmalıklar",
+    "image": "/img/kategoriler/baslangiclar.svg",
+    "order": 7
+  },
+  {
+    "id": 8,
+    "slug": "tatlilar",
+    "name": "Tatlılar",
+    "description": "Yemeğin üstüne tatlı bir kapanış",
+    "image": "/img/kategoriler/tatlilar.svg",
+    "order": 8
+  },
+  {
+    "id": 9,
+    "slug": "icecekler",
+    "name": "İçecekler",
+    "description": "Soğuk içecekler, ayran ve su",
+    "image": "/img/kategoriler/icecekler.svg",
+    "order": 9
+  },
+  {
+    "id": 10,
+    "slug": "cocuk-dunyasi",
+    "name": "Çocuk Dünyası",
+    "description": "Minikler için özel hazırlanmış menüler",
+    "image": "/img/kategoriler/cocuk-dunyasi.svg",
+    "order": 10
+  }
+]

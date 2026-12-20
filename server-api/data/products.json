@@ -1,0 +1,3341 @@
+[
+  {
+    "id": 1,
+    "slug": "churros-patates-i-abartiyoruz-menusu",
+    "name": "Churros Patates'i Abartıyoruz Menüsü",
+    "description": "Tavuk tabağı, churros patates ve kutu içecek bir arada.",
+    "price": 765,
+    "oldPrice": 920,
+    "categoryId": 1,
+    "brandId": 1,
+    "images": [
+      "/img/urunler/menuler.svg",
+      "/img/urunler/menuler-2.svg"
+    ],
+    "variants": [
+      {
+        "id": "pepsi",
+        "name": "Pepsi",
+        "extraPrice": 0
+      },
+      {
+        "id": "yedigun",
+        "name": "Yedigün",
+        "extraPrice": 0
+      },
+      {
+        "id": "ayran",
+        "name": "Ayran",
+        "extraPrice": 0
+      },
+      {
+        "id": "lipton",
+        "name": "Lipton Ice Tea",
+        "extraPrice": 10
+      }
+    ],
+    "rating": 4.3,
+    "reviewCount": 181,
+    "calories": 1450,
+    "isNew": true,
+    "isPopular": false,
+    "tags": [
+      "menüler",
+      "indirim"
+    ]
+  },
+  {
+    "id": 2,
+    "slug": "churros-patates-i-daha-da-abartiyoruz-menusu",
+    "name": "Churros Patates'i Daha Da Abartıyoruz Menüsü",
+    "description": "İki tavuk tabağı, churros patates ve litrelik içecek.",
+    "price": 1156,
+    "oldPrice": null,
+    "categoryId": 1,
+    "brandId": 1,
+    "images": [
+      "/img/urunler/menuler.svg",
+      "/img/urunler/menuler-2.svg"
+    ],
+    "variants": [
+      {
+        "id": "pepsi",
+        "name": "Pepsi",
+        "extraPrice": 0
+      },
+      {
+        "id": "yedigun",
+        "name": "Yedigün",
+        "extraPrice": 0
+      },
+      {
+        "id": "ayran",
+        "name": "Ayran",
+        "extraPrice": 0
+      },
+      {
+        "id": "lipton",
+        "name": "Lipton Ice Tea",
+        "extraPrice": 10
+      }
+    ],
+    "rating": 5,
+    "reviewCount": 127,
+    "calories": 2600,
+    "isNew": true,
+    "isPopular": true,
+    "tags": [
+      "menüler"
+    ]
+  },
+  {
+    "id": 3,
+    "slug": "dort-dortluk-menu",
+    "name": "Dört Dörtlük Menü",
+    "description": "Dört kişilik tavuk keyfi ve litrelik içecek.",
+    "price": 2100,
+    "oldPrice": 2520,
+    "categoryId": 1,
+    "brandId": 1,
+    "images": [
+      "/img/urunler/menuler.svg",
+      "/img/urunler/menuler-2.svg"
+    ],
+    "variants": [
+      {
+        "id": "pepsi",
+        "name": "Pepsi",
+        "extraPrice": 0
+      },
+      {
+        "id": "yedigun",
+        "name": "Yedigün",
+        "extraPrice": 0
+      },
+      {
+        "id": "ayran",
+        "name": "Ayran",
+        "extraPrice": 0
+      },
+      {
+        "id": "lipton",
+        "name": "Lipton Ice Tea",
+        "extraPrice": 10
+      }
+    ],
+    "rating": 4.7,
+    "reviewCount": 221,
+    "calories": 4800,
+    "isNew": false,
+    "isPopular": false,
+    "tags": [
+      "menüler",
+      "indirim"
+    ]
+  },
+  {
+    "id": 4,
+    "slug": "ikili-menu",
+    "name": "İkili Menü",
+    "description": "İki tabak tavuk, iki içecek; paylaşmanın en lezzetli hali.",
+    "price": 1080,
+    "oldPrice": null,
+    "categoryId": 1,
+    "brandId": 1,
+    "images": [
+      "/img/urunler/menuler.svg",
+      "/img/urunler/menuler-2.svg"
+    ],
+    "variants": [
+      {
+        "id": "pepsi",
+        "name": "Pepsi",
+        "extraPrice": 0
+      },
+      {
+        "id": "yedigun",
+        "name": "Yedigün",
+        "extraPrice": 0
+      },
+      {
+        "id": "ayran",
+        "name": "Ayran",
+        "extraPrice": 0
+      },
+      {
+        "id": "lipton",
+        "name": "Lipton Ice Tea",
+        "extraPrice": 10
+      }
+    ],
+    "rating": 3.9,
+    "reviewCount": 50,
+    "calories": 2300,
+    "isNew": false,
+    "isPopular": false,
+    "tags": [
+      "menüler"
+    ]
+  },
+  {
+    "id": 5,
+    "slug": "aile-menusu",
+    "name": "Aile Menüsü",
+    "description": "Kalabalık sofralar için tavuk, köfte ve başlangıçlar.",
+    "price": 1890,
+    "oldPrice": 2270,
+    "categoryId": 1,
+    "brandId": 1,
+    "images": [
+      "/img/urunler/menuler.svg",
+      "/img/urunler/menuler-2.svg"
+    ],
+    "variants": [
+      {
+        "id": "pepsi",
+        "name": "Pepsi",
+        "extraPrice": 0
+      },
+      {
+        "id": "yedigun",
+        "name": "Yedigün",
+        "extraPrice": 0
+      },
+      {
+        "id": "ayran",
+        "name": "Ayran",
+        "extraPrice": 0
+      },
+      {
+        "id": "lipton",
+        "name": "Lipton Ice Tea",
+        "extraPrice": 10
+      }
+    ],
+    "rating": 4.7,
+    "reviewCount": 133,
+    "calories": 4200,
+    "isNew": false,
+    "isPopular": false,
+    "tags": [
+      "menüler",
+      "indirim"
+    ]
+  },
+  {
+    "id": 6,
+    "slug": "ogle-menusu-tavuk",
+    "name": "Öğle Menüsü Tavuk",
+    "description": "Öğle arasına hızlı ve doyurucu bir tavuk tabağı.",
+    "price": 450,
+    "oldPrice": null,
+    "categoryId": 1,
+    "brandId": 1,
+    "images": [
+      "/img/urunler/menuler.svg",
+      "/img/urunler/menuler-2.svg"
+    ],
+    "variants": [
+      {
+        "id": "pepsi",
+        "name": "Pepsi",
+        "extraPrice": 0
+      },
+      {
+        "id": "yedigun",
+        "name": "Yedigün",
+        "extraPrice": 0
+      },
+      {
+        "id": "ayran",
+        "name": "Ayran",
+        "extraPrice": 0
+      },
+      {
+        "id": "lipton",
+        "name": "Lipton Ice Tea",
+        "extraPrice": 10
+      }
+    ],
+    "rating": 3.7,
+    "reviewCount": 134,
+    "calories": 980,
+    "isNew": false,
+    "isPopular": true,
+    "tags": [
+      "menüler"
+    ]
+  },
+  {
+    "id": 7,
+    "slug": "ogle-menusu-kofte",
+    "name": "Öğle Menüsü Köfte",
+    "description": "Izgara köfte, pilav ve içecekle öğle molası.",
+    "price": 470,
+    "oldPrice": null,
+    "categoryId": 1,
+    "brandId": 1,
+    "images": [
+      "/img/urunler/menuler.svg",
+      "/img/urunler/menuler-2.svg"
+    ],
+    "variants": [
+      {
+        "id": "pepsi",
+        "name": "Pepsi",
+        "extraPrice": 0
+      },
+      {
+        "id": "yedigun",
+        "name": "Yedigün",
+        "extraPrice": 0
+      },
+      {
+        "id": "ayran",
+        "name": "Ayran",
+        "extraPrice": 0
+      },
+      {
+        "id": "lipton",
+        "name": "Lipton Ice Tea",
+        "extraPrice": 10
+      }
+    ],
+    "rating": 4.3,
+    "reviewCount": 118,
+    "calories": 1020,
+    "isNew": false,
+    "isPopular": false,
+    "tags": [
+      "menüler"
+    ]
+  },
+  {
+    "id": 8,
+    "slug": "makarna-menu",
+    "name": "Makarna Menü",
+    "description": "Dilediğin makarna, yanında salata ve içecek.",
+    "price": 520,
+    "oldPrice": null,
+    "categoryId": 1,
+    "brandId": 1,
+    "images": [
+      "/img/urunler/menuler.svg",
+      "/img/urunler/menuler-2.svg"
+    ],
+    "variants": [
+      {
+        "id": "pepsi",
+        "name": "Pepsi",
+        "extraPrice": 0
+      },
+      {
+        "id": "yedigun",
+        "name": "Yedigün",
+        "extraPrice": 0
+      },
+      {
+        "id": "ayran",
+        "name": "Ayran",
+        "extraPrice": 0
+      },
+      {
+        "id": "lipton",
+        "name": "Lipton Ice Tea",
+        "extraPrice": 10
+      }
+    ],
+    "rating": 3.6,
+    "reviewCount": 10,
+    "calories": 1150,
+    "isNew": false,
+    "isPopular": false,
+    "tags": [
+      "menüler"
+    ]
+  },
+  {
+    "id": 9,
+    "slug": "salata-menu",
+    "name": "Salata Menü",
+    "description": "Hafif bir öğün isteyenlere salata ve ayran.",
+    "price": 440,
+    "oldPrice": null,
+    "categoryId": 1,
+    "brandId": 1,
+    "images": [
+      "/img/urunler/menuler.svg",
+      "/img/urunler/menuler-2.svg"
+    ],
+    "variants": [
+      {
+        "id": "pepsi",
+        "name": "Pepsi",
+        "extraPrice": 0
+      },
+      {
+        "id": "yedigun",
+        "name": "Yedigün",
+        "extraPrice": 0
+      },
+      {
+        "id": "ayran",
+        "name": "Ayran",
+        "extraPrice": 0
+      },
+      {
+        "id": "lipton",
+        "name": "Lipton Ice Tea",
+        "extraPrice": 10
+      }
+    ],
+    "rating": 4.7,
+    "reviewCount": 141,
+    "calories": 690,
+    "isNew": false,
+    "isPopular": false,
+    "tags": [
+      "menüler"
+    ]
+  },
+  {
+    "id": 10,
+    "slug": "doyuran-menu",
+    "name": "Doyuran Menü",
+    "description": "Büyük porsiyon tavuk, patates ve içecek.",
+    "price": 690,
+    "oldPrice": null,
+    "categoryId": 1,
+    "brandId": 1,
+    "images": [
+      "/img/urunler/menuler.svg",
+      "/img/urunler/menuler-2.svg"
+    ],
+    "variants": [
+      {
+        "id": "pepsi",
+        "name": "Pepsi",
+        "extraPrice": 0
+      },
+      {
+        "id": "yedigun",
+        "name": "Yedigün",
+        "extraPrice": 0
+      },
+      {
+        "id": "ayran",
+        "name": "Ayran",
+        "extraPrice": 0
+      },
+      {
+        "id": "lipton",
+        "name": "Lipton Ice Tea",
+        "extraPrice": 10
+      }
+    ],
+    "rating": 4.1,
+    "reviewCount": 95,
+    "calories": 1600,
+    "isNew": false,
+    "isPopular": true,
+    "tags": [
+      "menüler"
+    ]
+  },
+  {
+    "id": 11,
+    "slug": "paylasim-menusu",
+    "name": "Paylaşım Menüsü",
+    "description": "Başlangıç tabağı ve iki ana yemekten oluşan menü.",
+    "price": 980,
+    "oldPrice": null,
+    "categoryId": 1,
+    "brandId": 1,
+    "images": [
+      "/img/urunler/menuler.svg",
+      "/img/urunler/menuler-2.svg"
+    ],
+    "variants": [
+      {
+        "id": "pepsi",
+        "name": "Pepsi",
+        "extraPrice": 0
+      },
+      {
+        "id": "yedigun",
+        "name": "Yedigün",
+        "extraPrice": 0
+      },
+      {
+        "id": "ayran",
+        "name": "Ayran",
+        "extraPrice": 0
+      },
+      {
+        "id": "lipton",
+        "name": "Lipton Ice Tea",
+        "extraPrice": 10
+      }
+    ],
+    "rating": 4.5,
+    "reviewCount": 92,
+    "calories": 2100,
+    "isNew": false,
+    "isPopular": true,
+    "tags": [
+      "menüler"
+    ]
+  },
+  {
+    "id": 12,
+    "slug": "ogrenci-menusu",
+    "name": "Öğrenci Menüsü",
+    "description": "Uygun fiyatlı tavuk tabağı ve içecek.",
+    "price": 390,
+    "oldPrice": null,
+    "categoryId": 1,
+    "brandId": 1,
+    "images": [
+      "/img/urunler/menuler.svg",
+      "/img/urunler/menuler-2.svg"
+    ],
+    "variants": [
+      {
+        "id": "pepsi",
+        "name": "Pepsi",
+        "extraPrice": 0
+      },
+      {
+        "id": "yedigun",
+        "name": "Yedigün",
+        "extraPrice": 0
+      },
+      {
+        "id": "ayran",
+        "name": "Ayran",
+        "extraPrice": 0
+      },
+      {
+        "id": "lipton",
+        "name": "Lipton Ice Tea",
+        "extraPrice": 10
+      }
+    ],
+    "rating": 3.8,
+    "reviewCount": 113,
+    "calories": 900,
+    "isNew": false,
+    "isPopular": false,
+    "tags": [
+      "menüler"
+    ]
+  },
+  {
+    "id": 13,
+    "slug": "hafta-sonu-menusu",
+    "name": "Hafta Sonu Menüsü",
+    "description": "Hafta sonuna özel tavuk, köfte ve tatlı üçlüsü.",
+    "price": 1250,
+    "oldPrice": null,
+    "categoryId": 1,
+    "brandId": 1,
+    "images": [
+      "/img/urunler/menuler.svg",
+      "/img/urunler/menuler-2.svg"
+    ],
+    "variants": [
+      {
+        "id": "pepsi",
+        "name": "Pepsi",
+        "extraPrice": 0
+      },
+      {
+        "id": "yedigun",
+        "name": "Yedigün",
+        "extraPrice": 0
+      },
+      {
+        "id": "ayran",
+        "name": "Ayran",
+        "extraPrice": 0
+      },
+      {
+        "id": "lipton",
+        "name": "Lipton Ice Tea",
+        "extraPrice": 10
+      }
+    ],
+    "rating": 3.7,
+    "reviewCount": 241,
+    "calories": 2800,
+    "isNew": false,
+    "isPopular": false,
+    "tags": [
+      "menüler"
+    ]
+  },
+  {
+    "id": 14,
+    "slug": "the-tavuk",
+    "name": "The Tavuk",
+    "description": "Sadeliği sevenler için baharatlı ızgara tavuk.",
+    "price": 525,
+    "oldPrice": 630,
+    "categoryId": 2,
+    "brandId": 1,
+    "images": [
+      "/img/urunler/tavuklar.svg",
+      "/img/urunler/tavuklar-2.svg"
+    ],
+    "variants": [
+      {
+        "id": "pilav",
+        "name": "Pilav ile",
+        "extraPrice": 0
+      },
+      {
+        "id": "patates",
+        "name": "Patates ile",
+        "extraPrice": 0
+      },
+      {
+        "id": "buyuk",
+        "name": "Büyük porsiyon",
+        "extraPrice": 65
+      }
+    ],
+    "rating": 5,
+    "reviewCount": 109,
+    "calories": 820,
+    "isNew": false,
+    "isPopular": true,
+    "tags": [
+      "tavuklar",
+      "indirim"
+    ]
+  },
+  {
+    "id": 15,
+    "slug": "peynirlim",
+    "name": "Peynirlim",
+    "description": "Üzerinde eriyen peynirlerle ızgara tavuk.",
+    "price": 525,
+    "oldPrice": null,
+    "categoryId": 2,
+    "brandId": 1,
+    "images": [
+      "/img/urunler/tavuklar.svg",
+      "/img/urunler/tavuklar-2.svg"
+    ],
+    "variants": [
+      {
+        "id": "pilav",
+        "name": "Pilav ile",
+        "extraPrice": 0
+      },
+      {
+        "id": "patates",
+        "name": "Patates ile",
+        "extraPrice": 0
+      },
+      {
+        "id": "buyuk",
+        "name": "Büyük porsiyon",
+        "extraPrice": 65
+      }
+    ],
+    "rating": 5,
+    "reviewCount": 50,
+    "calories": 910,
+    "isNew": true,
+    "isPopular": false,
+    "tags": [
+      "tavuklar"
+    ]
+  },
+  {
+    "id": 16,
+    "slug": "tavuk-teriyaki",
+    "name": "Tavuk Teriyaki",
+    "description": "Tatlı ve tuzlu teriyaki sosuyla Uzak Doğu esintisi.",
+    "price": 525,
+    "oldPrice": null,
+    "categoryId": 2,
+    "brandId": 1,
+    "images": [
+      "/img/urunler/tavuklar.svg",
+      "/img/urunler/tavuklar-2.svg"
+    ],
+    "variants": [
+      {
+        "id": "pilav",
+        "name": "Pilav ile",
+        "extraPrice": 0
+      },
+      {
+        "id": "patates",
+        "name": "Patates ile",
+        "extraPrice": 0
+      },
+      {
+        "id": "buyuk",
+        "name": "Büyük porsiyon",
+        "extraPrice": 65
+      }
+    ],
+    "rating": 4.6,
+    "reviewCount": 47,
+    "calories": 860,
+    "isNew": false,
+    "isPopular": false,
+    "tags": [
+      "tavuklar"
+    ]
+  },
+  {
+    "id": 17,
+    "slug": "bi-kori",
+    "name": "Bi'Köri",
+    "description": "Köri soslu, yumuşacık tavuk parçaları.",
+    "price": 525,
+    "oldPrice": null,
+    "categoryId": 2,
+    "brandId": 1,
+    "images": [
+      "/img/urunler/tavuklar.svg",
+      "/img/urunler/tavuklar-2.svg"
+    ],
+    "variants": [
+      {
+        "id": "pilav",
+        "name": "Pilav ile",
+        "extraPrice": 0
+      },
+      {
+        "id": "patates",
+        "name": "Patates ile",
+        "extraPrice": 0
+      },
+      {
+        "id": "buyuk",
+        "name": "Büyük porsiyon",
+        "extraPrice": 65
+      }
+    ],
+    "rating": 3.7,
+    "reviewCount": 12,
+    "calories": 880,
+    "isNew": false,
+    "isPopular": true,
+    "tags": [
+      "tavuklar"
+    ]
+  },
+  {
+    "id": 18,
+    "slug": "caf-de-paris-soslu-tavuk",
+    "name": "Café de Paris Soslu Tavuk",
+    "description": "Tereyağlı ve otlu Fransız sosuyla tavuk.",
+    "price": 525,
+    "oldPrice": null,
+    "categoryId": 2,
+    "brandId": 1,
+    "images": [
+      "/img/urunler/tavuklar.svg",
+      "/img/urunler/tavuklar-2.svg"
+    ],
+    "variants": [
+      {
+        "id": "pilav",
+        "name": "Pilav ile",
+        "extraPrice": 0
+      },
+      {
+        "id": "patates",
+        "name": "Patates ile",
+        "extraPrice": 0
+      },
+      {
+        "id": "buyuk",
+        "name": "Büyük porsiyon",
+        "extraPrice": 65
+      }
+    ],
+    "rating": 4.1,
+    "reviewCount": 64,
+    "calories": 900,
+    "isNew": false,
+    "isPopular": false,
+    "tags": [
+      "tavuklar"
+    ]
+  },
+  {
+    "id": 19,
+    "slug": "bademli-citir-schnitzel",
+    "name": "Bademli Çıtır Schnitzel",
+    "description": "Bademli kaplamasıyla çıtır çıtır tavuk göğsü.",
+    "price": 535,
+    "oldPrice": null,
+    "categoryId": 2,
+    "brandId": 1,
+    "images": [
+      "/img/urunler/tavuklar.svg",
+      "/img/urunler/tavuklar-2.svg"
+    ],
+    "variants": [
+      {
+        "id": "pilav",
+        "name": "Pilav ile",
+        "extraPrice": 0
+      },
+      {
+        "id": "patates",
+        "name": "Patates ile",
+        "extraPrice": 0
+      },
+      {
+        "id": "buyuk",
+        "name": "Büyük porsiyon",
+        "extraPrice": 65
+      }
+    ],
+    "rating": 3.7,
+    "reviewCount": 241,
+    "calories": 980,
+    "isNew": false,
+    "isPopular": false,
+    "tags": [
+      "tavuklar"
+    ]
+  },
+  {
+    "id": 20,
+    "slug": "kekikli-tavuk",
+    "name": "Kekikli Tavuk",
+    "description": "Kekik ve zeytinyağıyla marine edilmiş tavuk.",
+    "price": 495,
+    "oldPrice": null,
+    "categoryId": 2,
+    "brandId": 1,
+    "images": [
+      "/img/urunler/tavuklar.svg",
+      "/img/urunler/tavuklar-2.svg"
+    ],
+    "variants": [
+      {
+        "id": "pilav",
+        "name": "Pilav ile",
+        "extraPrice": 0
+      },
+      {
+        "id": "patates",
+        "name": "Patates ile",
+        "extraPrice": 0
+      },
+      {
+        "id": "buyuk",
+        "name": "Büyük porsiyon",
+        "extraPrice": 65
+      }
+    ],
+    "rating": 4,
+    "reviewCount": 164,
+    "calories": 790,
+    "isNew": false,
+    "isPopular": false,
+    "tags": [
+      "tavuklar"
+    ]
+  },
+  {
+    "id": 21,
+    "slug": "barbeku-soslu-tavuk",
+    "name": "Barbekü Soslu Tavuk",
+    "description": "İsli barbekü sosuyla ızgara tavuk.",
+    "price": 510,
+    "oldPrice": null,
+    "categoryId": 2,
+    "brandId": 1,
+    "images": [
+      "/img/urunler/tavuklar.svg",
+      "/img/urunler/tavuklar-2.svg"
+    ],
+    "variants": [
+      {
+        "id": "pilav",
+        "name": "Pilav ile",
+        "extraPrice": 0
+      },
+      {
+        "id": "patates",
+        "name": "Patates ile",
+        "extraPrice": 0
+      },
+      {
+        "id": "buyuk",
+        "name": "Büyük porsiyon",
+        "extraPrice": 65
+      }
+    ],
+    "rating": 4.2,
+    "reviewCount": 226,
+    "calories": 870,
+    "isNew": false,
+    "isPopular": false,
+    "tags": [
+      "tavuklar"
+    ]
+  },
+  {
+    "id": 22,
+    "slug": "mantarli-tavuk",
+    "name": "Mantarlı Tavuk",
+    "description": "Sotelenmiş mantarlı sosla tavuk.",
+    "price": 515,
+    "oldPrice": null,
+    "categoryId": 2,
+    "brandId": 1,
+    "images": [
+      "/img/urunler/tavuklar.svg",
+      "/img/urunler/tavuklar-2.svg"
+    ],
+    "variants": [
+      {
+        "id": "pilav",
+        "name": "Pilav ile",
+        "extraPrice": 0
+      },
+      {
+        "id": "patates",
+        "name": "Patates ile",
+        "extraPrice": 0
+      },
+      {
+        "id": "buyuk",
+        "name": "Büyük porsiyon",
+        "extraPrice": 65
+      }
+    ],
+    "rating": 4,
+    "reviewCount": 195,
+    "calories": 850,
+    "isNew": false,
+    "isPopular": false,
+    "tags": [
+      "tavuklar"
+    ]
+  },
+  {
+    "id": 23,
+    "slug": "kremali-tavuk",
+    "name": "Kremalı Tavuk",
+    "description": "Kremalı beyaz sosla yumuşak tavuk.",
+    "price": 515,
+    "oldPrice": null,
+    "categoryId": 2,
+    "brandId": 1,
+    "images": [
+      "/img/urunler/tavuklar.svg",
+      "/img/urunler/tavuklar-2.svg"
+    ],
+    "variants": [
+      {
+        "id": "pilav",
+        "name": "Pilav ile",
+        "extraPrice": 0
+      },
+      {
+        "id": "patates",
+        "name": "Patates ile",
+        "extraPrice": 0
+      },
+      {
+        "id": "buyuk",
+        "name": "Büyük porsiyon",
+        "extraPrice": 65
+      }
+    ],
+    "rating": 4.4,
+    "reviewCount": 203,
+    "calories": 940,
+    "isNew": false,
+    "isPopular": false,
+    "tags": [
+      "tavuklar"
+    ]
+  },
+  {
+    "id": 24,
+    "slug": "acili-tavuk",
+    "name": "Acılı Tavuk",
+    "description": "Acı sevenler için kırmızı biberli sos.",
+    "price": 505,
+    "oldPrice": null,
+    "categoryId": 2,
+    "brandId": 1,
+    "images": [
+      "/img/urunler/tavuklar.svg",
+      "/img/urunler/tavuklar-2.svg"
+    ],
+    "variants": [
+      {
+        "id": "pilav",
+        "name": "Pilav ile",
+        "extraPrice": 0
+      },
+      {
+        "id": "patates",
+        "name": "Patates ile",
+        "extraPrice": 0
+      },
+      {
+        "id": "buyuk",
+        "name": "Büyük porsiyon",
+        "extraPrice": 65
+      }
+    ],
+    "rating": 4.1,
+    "reviewCount": 79,
+    "calories": 830,
+    "isNew": false,
+    "isPopular": false,
+    "tags": [
+      "tavuklar"
+    ]
+  },
+  {
+    "id": 25,
+    "slug": "balli-hardalli-tavuk",
+    "name": "Ballı Hardallı Tavuk",
+    "description": "Bal ve hardalın tatlı-ekşi uyumu.",
+    "price": 515,
+    "oldPrice": null,
+    "categoryId": 2,
+    "brandId": 1,
+    "images": [
+      "/img/urunler/tavuklar.svg",
+      "/img/urunler/tavuklar-2.svg"
+    ],
+    "variants": [
+      {
+        "id": "pilav",
+        "name": "Pilav ile",
+        "extraPrice": 0
+      },
+      {
+        "id": "patates",
+        "name": "Patates ile",
+        "extraPrice": 0
+      },
+      {
+        "id": "buyuk",
+        "name": "Büyük porsiyon",
+        "extraPrice": 65
+      }
+    ],
+    "rating": 4.5,
+    "reviewCount": 20,
+    "calories": 860,
+    "isNew": false,
+    "isPopular": false,
+    "tags": [
+      "tavuklar"
+    ]
+  },
+  {
+    "id": 26,
+    "slug": "meksika-soslu-tavuk",
+    "name": "Meksika Soslu Tavuk",
+    "description": "Biber, mısır ve fasulyeli Meksika sosu.",
+    "price": 520,
+    "oldPrice": null,
+    "categoryId": 2,
+    "brandId": 1,
+    "images": [
+      "/img/urunler/tavuklar.svg",
+      "/img/urunler/tavuklar-2.svg"
+    ],
+    "variants": [
+      {
+        "id": "pilav",
+        "name": "Pilav ile",
+        "extraPrice": 0
+      },
+      {
+        "id": "patates",
+        "name": "Patates ile",
+        "extraPrice": 0
+      },
+      {
+        "id": "buyuk",
+        "name": "Büyük porsiyon",
+        "extraPrice": 65
+      }
+    ],
+    "rating": 3.6,
+    "reviewCount": 173,
+    "calories": 870,
+    "isNew": false,
+    "isPopular": false,
+    "tags": [
+      "tavuklar"
+    ]
+  },
+  {
+    "id": 27,
+    "slug": "feslegenli-tavuk",
+    "name": "Fesleğenli Tavuk",
+    "description": "Taze fesleğen ve domates sosuyla tavuk.",
+    "price": 505,
+    "oldPrice": null,
+    "categoryId": 2,
+    "brandId": 1,
+    "images": [
+      "/img/urunler/tavuklar.svg",
+      "/img/urunler/tavuklar-2.svg"
+    ],
+    "variants": [
+      {
+        "id": "pilav",
+        "name": "Pilav ile",
+        "extraPrice": 0
+      },
+      {
+        "id": "patates",
+        "name": "Patates ile",
+        "extraPrice": 0
+      },
+      {
+        "id": "buyuk",
+        "name": "Büyük porsiyon",
+        "extraPrice": 65
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 35,
+    "calories": 810,
+    "isNew": false,
+    "isPopular": false,
+    "tags": [
+      "tavuklar"
+    ]
+  },
+  {
+    "id": 28,
+    "slug": "tavuk-sis",
+    "name": "Tavuk Şiş",
+    "description": "Şişte pişen marine tavuk parçaları.",
+    "price": 485,
+    "oldPrice": null,
+    "categoryId": 2,
+    "brandId": 1,
+    "images": [
+      "/img/urunler/tavuklar.svg",
+      "/img/urunler/tavuklar-2.svg"
+    ],
+    "variants": [
+      {
+        "id": "pilav",
+        "name": "Pilav ile",
+        "extraPrice": 0
+      },
+      {
+        "id": "patates",
+        "name": "Patates ile",
+        "extraPrice": 0
+      },
+      {
+        "id": "buyuk",
+        "name": "Büyük porsiyon",
+        "extraPrice": 65
+      }
+    ],
+    "rating": 4.2,
+    "reviewCount": 63,
+    "calories": 760,
+    "isNew": false,
+    "isPopular": false,
+    "tags": [
+      "tavuklar"
+    ]
+  },
+  {
+    "id": 29,
+    "slug": "izgara-tavuk-gogsu",
+    "name": "Izgara Tavuk Göğsü",
+    "description": "Sade ızgara tavuk göğsü, hafif bir seçenek.",
+    "price": 475,
+    "oldPrice": null,
+    "categoryId": 2,
+    "brandId": 1,
+    "images": [
+      "/img/urunler/tavuklar.svg",
+      "/img/urunler/tavuklar-2.svg"
+    ],
+    "variants": [
+      {
+        "id": "pilav",
+        "name": "Pilav ile",
+        "extraPrice": 0
+      },
+      {
+        "id": "patates",
+        "name": "Patates ile",
+        "extraPrice": 0
+      },
+      {
+        "id": "buyuk",
+        "name": "Büyük porsiyon",
+        "extraPrice": 65
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 9,
+    "calories": 640,
+    "isNew": false,
+    "isPopular": false,
+    "tags": [
+      "tavuklar"
+    ]
+  },
+  {
+    "id": 30,
+    "slug": "citir-tavuk",
+    "name": "Çıtır Tavuk",
+    "description": "Altın renginde kızarmış çıtır tavuk.",
+    "price": 495,
+    "oldPrice": null,
+    "categoryId": 2,
+    "brandId": 1,
+    "images": [
+      "/img/urunler/tavuklar.svg",
+      "/img/urunler/tavuklar-2.svg"
+    ],
+    "variants": [
+      {
+        "id": "pilav",
+        "name": "Pilav ile",
+        "extraPrice": 0
+      },
+      {
+        "id": "patates",
+        "name": "Patates ile",
+        "extraPrice": 0
+      },
+      {
+        "id": "buyuk",
+        "name": "Büyük porsiyon",
+        "extraPrice": 65
+      }
+    ],
+    "rating": 4.3,
+    "reviewCount": 35,
+    "calories": 990,
+    "isNew": false,
+    "isPopular": false,
+    "tags": [
+      "tavuklar"
+    ]
+  },
+  {
+    "id": 31,
+    "slug": "tavuk-fajita",
+    "name": "Tavuk Fajita",
+    "description": "Renkli biberlerle sotelenmiş fajita tavuk.",
+    "price": 530,
+    "oldPrice": 635,
+    "categoryId": 2,
+    "brandId": 1,
+    "images": [
+      "/img/urunler/tavuklar.svg",
+      "/img/urunler/tavuklar-2.svg"
+    ],
+    "variants": [
+      {
+        "id": "pilav",
+        "name": "Pilav ile",
+        "extraPrice": 0
+      },
+      {
+        "id": "patates",
+        "name": "Patates ile",
+        "extraPrice": 0
+      },
+      {
+        "id": "buyuk",
+        "name": "Büyük porsiyon",
+        "extraPrice": 65
+      }
+    ],
+    "rating": 4.7,
+    "reviewCount": 99,
+    "calories": 890,
+    "isNew": false,
+    "isPopular": true,
+    "tags": [
+      "tavuklar",
+      "indirim"
+    ]
+  },
+  {
+    "id": 32,
+    "slug": "limonlu-tavuk",
+    "name": "Limonlu Tavuk",
+    "description": "Limon ve karabiberle ferah bir lezzet.",
+    "price": 495,
+    "oldPrice": null,
+    "categoryId": 2,
+    "brandId": 1,
+    "images": [
+      "/img/urunler/tavuklar.svg",
+      "/img/urunler/tavuklar-2.svg"
+    ],
+    "variants": [
+      {
+        "id": "pilav",
+        "name": "Pilav ile",
+        "extraPrice": 0
+      },
+      {
+        "id": "patates",
+        "name": "Patates ile",
+        "extraPrice": 0
+      },
+      {
+        "id": "buyuk",
+        "name": "Büyük porsiyon",
+        "extraPrice": 65
+      }
+    ],
+    "rating": 4.1,
+    "reviewCount": 65,
+    "calories": 780,
+    "isNew": false,
+    "isPopular": false,
+    "tags": [
+      "tavuklar"
+    ]
+  },
+  {
+    "id": 33,
+    "slug": "sarimsakli-tavuk",
+    "name": "Sarımsaklı Tavuk",
+    "description": "Sarımsaklı tereyağı sosuyla tavuk.",
+    "price": 505,
+    "oldPrice": null,
+    "categoryId": 2,
+    "brandId": 1,
+    "images": [
+      "/img/urunler/tavuklar.svg",
+      "/img/urunler/tavuklar-2.svg"
+    ],
+    "variants": [
+      {
+        "id": "pilav",
+        "name": "Pilav ile",
+        "extraPrice": 0
+      },
+      {
+        "id": "patates",
+        "name": "Patates ile",
+        "extraPrice": 0
+      },
+      {
+        "id": "buyuk",
+        "name": "Büyük porsiyon",
+        "extraPrice": 65
+      }
+    ],
+    "rating": 4.5,
+    "reviewCount": 54,
+    "calories": 820,
+    "isNew": false,
+    "isPopular": true,
+    "tags": [
+      "tavuklar"
+    ]
+  },
+  {
+    "id": 34,
+    "slug": "izgara-kofte",
+    "name": "Izgara Köfte",
+    "description": "Közde pişen klasik ızgara köfte.",
+    "price": 545,
+    "oldPrice": null,
+    "categoryId": 3,
+    "brandId": 1,
+    "images": [
+      "/img/urunler/kofteler.svg",
+      "/img/urunler/kofteler-2.svg"
+    ],
+    "variants": [
+      {
+        "id": "pilav",
+        "name": "Pilav ile",
+        "extraPrice": 0
+      },
+      {
+        "id": "patates",
+        "name": "Patates ile",
+        "extraPrice": 0
+      },
+      {
+        "id": "buyuk",
+        "name": "Büyük porsiyon",
+        "extraPrice": 65
+      }
+    ],
+    "rating": 3.9,
+    "reviewCount": 163,
+    "calories": 920,
+    "isNew": true,
+    "isPopular": false,
+    "tags": [
+      "köfteler"
+    ]
+  },
+  {
+    "id": 35,
+    "slug": "kasarli-kofte",
+    "name": "Kaşarlı Köfte",
+    "description": "İçinde eriyen kaşarıyla köfte.",
+    "price": 565,
+    "oldPrice": 680,
+    "categoryId": 3,
+    "brandId": 1,
+    "images": [
+      "/img/urunler/kofteler.svg",
+      "/img/urunler/kofteler-2.svg"
+    ],
+    "variants": [
+      {
+        "id": "pilav",
+        "name": "Pilav ile",
+        "extraPrice": 0
+      },
+      {
+        "id": "patates",
+        "name": "Patates ile",
+        "extraPrice": 0
+      },
+      {
+        "id": "buyuk",
+        "name": "Büyük porsiyon",
+        "extraPrice": 65
+      }
+    ],
+    "rating": 4.1,
+    "reviewCount": 58,
+    "calories": 1010,
+    "isNew": true,
+    "isPopular": true,
+    "tags": [
+      "köfteler",
+      "indirim"
+    ]
+  },
+  {
+    "id": 36,
+    "slug": "kremali-mantarli-kofte",
+    "name": "Kremalı Mantarlı Köfte",
+    "description": "Köfte ve kremalı mantar sosunun buluşması.",
+    "price": 575,
+    "oldPrice": null,
+    "categoryId": 3,
+    "brandId": 1,
+    "images": [
+      "/img/urunler/kofteler.svg",
+      "/img/urunler/kofteler-2.svg"
+    ],
+    "variants": [
+      {
+        "id": "pilav",
+        "name": "Pilav ile",
+        "extraPrice": 0
+      },
+      {
+        "id": "patates",
+        "name": "Patates ile",
+        "extraPrice": 0
+      },
+      {
+        "id": "buyuk",
+        "name": "Büyük porsiyon",
+        "extraPrice": 65
+      }
+    ],
+    "rating": 4.6,
+    "reviewCount": 146,
+    "calories": 1050,
+    "isNew": false,
+    "isPopular": false,
+    "tags": [
+      "köfteler"
+    ]
+  },
+  {
+    "id": 37,
+    "slug": "barbeku-kofte",
+    "name": "Barbekü Köfte",
+    "description": "Barbekü soslu ızgara köfte.",
+    "price": 560,
+    "oldPrice": null,
+    "categoryId": 3,
+    "brandId": 1,
+    "images": [
+      "/img/urunler/kofteler.svg",
+      "/img/urunler/kofteler-2.svg"
+    ],
+    "variants": [
+      {
+        "id": "pilav",
+        "name": "Pilav ile",
+        "extraPrice": 0
+      },
+      {
+        "id": "patates",
+        "name": "Patates ile",
+        "extraPrice": 0
+      },
+      {
+        "id": "buyuk",
+        "name": "Büyük porsiyon",
+        "extraPrice": 65
+      }
+    ],
+    "rating": 4.1,
+    "reviewCount": 75,
+    "calories": 990,
+    "isNew": false,
+    "isPopular": false,
+    "tags": [
+      "köfteler"
+    ]
+  },
+  {
+    "id": 38,
+    "slug": "acili-kofte",
+    "name": "Acılı Köfte",
+    "description": "Pul biberli, acı sevenlere köfte.",
+    "price": 555,
+    "oldPrice": null,
+    "categoryId": 3,
+    "brandId": 1,
+    "images": [
+      "/img/urunler/kofteler.svg",
+      "/img/urunler/kofteler-2.svg"
+    ],
+    "variants": [
+      {
+        "id": "pilav",
+        "name": "Pilav ile",
+        "extraPrice": 0
+      },
+      {
+        "id": "patates",
+        "name": "Patates ile",
+        "extraPrice": 0
+      },
+      {
+        "id": "buyuk",
+        "name": "Büyük porsiyon",
+        "extraPrice": 65
+      }
+    ],
+    "rating": 4.2,
+    "reviewCount": 82,
+    "calories": 960,
+    "isNew": false,
+    "isPopular": false,
+    "tags": [
+      "köfteler"
+    ]
+  },
+  {
+    "id": 39,
+    "slug": "peynirli-kofte",
+    "name": "Peynirli Köfte",
+    "description": "Beyaz peynirle zenginleşen köfte.",
+    "price": 565,
+    "oldPrice": 680,
+    "categoryId": 3,
+    "brandId": 1,
+    "images": [
+      "/img/urunler/kofteler.svg",
+      "/img/urunler/kofteler-2.svg"
+    ],
+    "variants": [
+      {
+        "id": "pilav",
+        "name": "Pilav ile",
+        "extraPrice": 0
+      },
+      {
+        "id": "patates",
+        "name": "Patates ile",
+        "extraPrice": 0
+      },
+      {
+        "id": "buyuk",
+        "name": "Büyük porsiyon",
+        "extraPrice": 65
+      }
+    ],
+    "rating": 4.6,
+    "reviewCount": 103,
+    "calories": 1000,
+    "isNew": false,
+    "isPopular": true,
+    "tags": [
+      "köfteler",
+      "indirim"
+    ]
+  },
+  {
+    "id": 40,
+    "slug": "domates-soslu-kofte",
+    "name": "Domates Soslu Köfte",
+    "description": "Ev usulü domates soslu köfte.",
+    "price": 550,
+    "oldPrice": null,
+    "categoryId": 3,
+    "brandId": 1,
+    "images": [
+      "/img/urunler/kofteler.svg",
+      "/img/urunler/kofteler-2.svg"
+    ],
+    "variants": [
+      {
+        "id": "pilav",
+        "name": "Pilav ile",
+        "extraPrice": 0
+      },
+      {
+        "id": "patates",
+        "name": "Patates ile",
+        "extraPrice": 0
+      },
+      {
+        "id": "buyuk",
+        "name": "Büyük porsiyon",
+        "extraPrice": 65
+      }
+    ],
+    "rating": 4.4,
+    "reviewCount": 51,
+    "calories": 940,
+    "isNew": false,
+    "isPopular": false,
+    "tags": [
+      "köfteler"
+    ]
+  },
+  {
+    "id": 41,
+    "slug": "kofte-burger",
+    "name": "Köfte Burger",
+    "description": "Izgara köfteli, bol malzemeli burger.",
+    "price": 495,
+    "oldPrice": null,
+    "categoryId": 3,
+    "brandId": 1,
+    "images": [
+      "/img/urunler/kofteler.svg",
+      "/img/urunler/kofteler-2.svg"
+    ],
+    "variants": [
+      {
+        "id": "pilav",
+        "name": "Pilav ile",
+        "extraPrice": 0
+      },
+      {
+        "id": "patates",
+        "name": "Patates ile",
+        "extraPrice": 0
+      },
+      {
+        "id": "buyuk",
+        "name": "Büyük porsiyon",
+        "extraPrice": 65
+      }
+    ],
+    "rating": 5,
+    "reviewCount": 195,
+    "calories": 1080,
+    "isNew": false,
+    "isPopular": true,
+    "tags": [
+      "köfteler"
+    ]
+  },
+  {
+    "id": 42,
+    "slug": "linguine-alfredo",
+    "name": "Linguine Alfredo",
+    "description": "Kremalı Alfredo sosuyla linguine.",
+    "price": 375,
+    "oldPrice": null,
+    "categoryId": 4,
+    "brandId": 2,
+    "images": [
+      "/img/urunler/makarnalar.svg",
+      "/img/urunler/makarnalar-2.svg"
+    ],
+    "variants": [
+      {
+        "id": "normal",
+        "name": "Normal",
+        "extraPrice": 0
+      },
+      {
+        "id": "buyuk",
+        "name": "Büyük",
+        "extraPrice": 35
+      }
+    ],
+    "rating": 3.9,
+    "reviewCount": 214,
+    "calories": 880,
+    "isNew": false,
+    "isPopular": false,
+    "tags": [
+      "makarnalar"
+    ]
+  },
+  {
+    "id": 43,
+    "slug": "linguine-napoliten",
+    "name": "Linguine Napoliten",
+    "description": "Domates ve fesleğenli klasik sos.",
+    "price": 375,
+    "oldPrice": null,
+    "categoryId": 4,
+    "brandId": 2,
+    "images": [
+      "/img/urunler/makarnalar.svg",
+      "/img/urunler/makarnalar-2.svg"
+    ],
+    "variants": [
+      {
+        "id": "normal",
+        "name": "Normal",
+        "extraPrice": 0
+      },
+      {
+        "id": "buyuk",
+        "name": "Büyük",
+        "extraPrice": 35
+      }
+    ],
+    "rating": 4.5,
+    "reviewCount": 166,
+    "calories": 720,
+    "isNew": false,
+    "isPopular": true,
+    "tags": [
+      "makarnalar"
+    ]
+  },
+  {
+    "id": 44,
+    "slug": "linguine-schnitzel",
+    "name": "Linguine Schnitzel",
+    "description": "Pesto soslu makarna ve çıtır schnitzel.",
+    "price": 375,
+    "oldPrice": null,
+    "categoryId": 4,
+    "brandId": 2,
+    "images": [
+      "/img/urunler/makarnalar.svg",
+      "/img/urunler/makarnalar-2.svg"
+    ],
+    "variants": [
+      {
+        "id": "normal",
+        "name": "Normal",
+        "extraPrice": 0
+      },
+      {
+        "id": "buyuk",
+        "name": "Büyük",
+        "extraPrice": 35
+      }
+    ],
+    "rating": 5,
+    "reviewCount": 239,
+    "calories": 960,
+    "isNew": false,
+    "isPopular": true,
+    "tags": [
+      "makarnalar"
+    ]
+  },
+  {
+    "id": 45,
+    "slug": "penne-arrabbiata",
+    "name": "Penne Arrabbiata",
+    "description": "Acılı domates soslu penne.",
+    "price": 365,
+    "oldPrice": null,
+    "categoryId": 4,
+    "brandId": 2,
+    "images": [
+      "/img/urunler/makarnalar.svg",
+      "/img/urunler/makarnalar-2.svg"
+    ],
+    "variants": [
+      {
+        "id": "normal",
+        "name": "Normal",
+        "extraPrice": 0
+      },
+      {
+        "id": "buyuk",
+        "name": "Büyük",
+        "extraPrice": 35
+      }
+    ],
+    "rating": 3.7,
+    "reviewCount": 135,
+    "calories": 740,
+    "isNew": false,
+    "isPopular": true,
+    "tags": [
+      "makarnalar"
+    ]
+  },
+  {
+    "id": 46,
+    "slug": "penne-pesto",
+    "name": "Penne Pesto",
+    "description": "Fesleğenli pesto sosuyla penne.",
+    "price": 365,
+    "oldPrice": null,
+    "categoryId": 4,
+    "brandId": 2,
+    "images": [
+      "/img/urunler/makarnalar.svg",
+      "/img/urunler/makarnalar-2.svg"
+    ],
+    "variants": [
+      {
+        "id": "normal",
+        "name": "Normal",
+        "extraPrice": 0
+      },
+      {
+        "id": "buyuk",
+        "name": "Büyük",
+        "extraPrice": 35
+      }
+    ],
+    "rating": 3.8,
+    "reviewCount": 195,
+    "calories": 810,
+    "isNew": false,
+    "isPopular": true,
+    "tags": [
+      "makarnalar"
+    ]
+  },
+  {
+    "id": 47,
+    "slug": "mantarli-fettuccine",
+    "name": "Mantarlı Fettuccine",
+    "description": "Kremalı mantar soslu fettuccine.",
+    "price": 385,
+    "oldPrice": null,
+    "categoryId": 4,
+    "brandId": 2,
+    "images": [
+      "/img/urunler/makarnalar.svg",
+      "/img/urunler/makarnalar-2.svg"
+    ],
+    "variants": [
+      {
+        "id": "normal",
+        "name": "Normal",
+        "extraPrice": 0
+      },
+      {
+        "id": "buyuk",
+        "name": "Büyük",
+        "extraPrice": 35
+      }
+    ],
+    "rating": 4.1,
+    "reviewCount": 183,
+    "calories": 850,
+    "isNew": false,
+    "isPopular": false,
+    "tags": [
+      "makarnalar"
+    ]
+  },
+  {
+    "id": 48,
+    "slug": "spagetti-bolonez",
+    "name": "Spagetti Bolonez",
+    "description": "Kıymalı bolonez sosuyla spagetti.",
+    "price": 395,
+    "oldPrice": null,
+    "categoryId": 4,
+    "brandId": 2,
+    "images": [
+      "/img/urunler/makarnalar.svg",
+      "/img/urunler/makarnalar-2.svg"
+    ],
+    "variants": [
+      {
+        "id": "normal",
+        "name": "Normal",
+        "extraPrice": 0
+      },
+      {
+        "id": "buyuk",
+        "name": "Büyük",
+        "extraPrice": 35
+      }
+    ],
+    "rating": 4.4,
+    "reviewCount": 113,
+    "calories": 900,
+    "isNew": false,
+    "isPopular": false,
+    "tags": [
+      "makarnalar"
+    ]
+  },
+  {
+    "id": 49,
+    "slug": "tavuklu-kremali-penne",
+    "name": "Tavuklu Kremalı Penne",
+    "description": "Tavuk parçaları ve kremalı sos.",
+    "price": 395,
+    "oldPrice": null,
+    "categoryId": 4,
+    "brandId": 2,
+    "images": [
+      "/img/urunler/makarnalar.svg",
+      "/img/urunler/makarnalar-2.svg"
+    ],
+    "variants": [
+      {
+        "id": "normal",
+        "name": "Normal",
+        "extraPrice": 0
+      },
+      {
+        "id": "buyuk",
+        "name": "Büyük",
+        "extraPrice": 35
+      }
+    ],
+    "rating": 4.3,
+    "reviewCount": 115,
+    "calories": 920,
+    "isNew": false,
+    "isPopular": true,
+    "tags": [
+      "makarnalar"
+    ]
+  },
+  {
+    "id": 50,
+    "slug": "tavuklu-sezar-salata",
+    "name": "Tavuklu Sezar Salata",
+    "description": "Izgara tavuk, kruton ve sezar sos.",
+    "price": 395,
+    "oldPrice": null,
+    "categoryId": 5,
+    "brandId": 1,
+    "images": [
+      "/img/urunler/salatalar.svg",
+      "/img/urunler/salatalar-2.svg"
+    ],
+    "variants": [],
+    "rating": 3.8,
+    "reviewCount": 142,
+    "calories": 560,
+    "isNew": true,
+    "isPopular": false,
+    "tags": [
+      "salatalar"
+    ]
+  },
+  {
+    "id": 51,
+    "slug": "akdeniz-salata",
+    "name": "Akdeniz Salata",
+    "description": "Zeytin, beyaz peynir ve taze yeşillikler.",
+    "price": 345,
+    "oldPrice": null,
+    "categoryId": 5,
+    "brandId": 1,
+    "images": [
+      "/img/urunler/salatalar.svg",
+      "/img/urunler/salatalar-2.svg"
+    ],
+    "variants": [],
+    "rating": 3.9,
+    "reviewCount": 200,
+    "calories": 380,
+    "isNew": true,
+    "isPopular": false,
+    "tags": [
+      "salatalar"
+    ]
+  },
+  {
+    "id": 52,
+    "slug": "ton-balikli-salata",
+    "name": "Ton Balıklı Salata",
+    "description": "Ton balığı, mısır ve mevsim yeşillikleri.",
+    "price": 385,
+    "oldPrice": null,
+    "categoryId": 5,
+    "brandId": 1,
+    "images": [
+      "/img/urunler/salatalar.svg",
+      "/img/urunler/salatalar-2.svg"
+    ],
+    "variants": [],
+    "rating": 3.7,
+    "reviewCount": 156,
+    "calories": 450,
+    "isNew": false,
+    "isPopular": false,
+    "tags": [
+      "salatalar"
+    ]
+  },
+  {
+    "id": 53,
+    "slug": "kinoali-salata",
+    "name": "Kinoalı Salata",
+    "description": "Kinoa, nar ve taze nane.",
+    "price": 365,
+    "oldPrice": 440,
+    "categoryId": 5,
+    "brandId": 1,
+    "images": [
+      "/img/urunler/salatalar.svg",
+      "/img/urunler/salatalar-2.svg"
+    ],
+    "variants": [],
+    "rating": 4.7,
+    "reviewCount": 56,
+    "calories": 410,
+    "isNew": false,
+    "isPopular": true,
+    "tags": [
+      "salatalar",
+      "indirim"
+    ]
+  },
+  {
+    "id": 54,
+    "slug": "citir-tavuklu-salata",
+    "name": "Çıtır Tavuklu Salata",
+    "description": "Çıtır tavuk parçalarıyla doyurucu salata.",
+    "price": 405,
+    "oldPrice": null,
+    "categoryId": 5,
+    "brandId": 1,
+    "images": [
+      "/img/urunler/salatalar.svg",
+      "/img/urunler/salatalar-2.svg"
+    ],
+    "variants": [],
+    "rating": 4.6,
+    "reviewCount": 236,
+    "calories": 620,
+    "isNew": false,
+    "isPopular": false,
+    "tags": [
+      "salatalar"
+    ]
+  },
+  {
+    "id": 55,
+    "slug": "hellimli-salata",
+    "name": "Hellimli Salata",
+    "description": "Izgara hellim peyniri ve roka.",
+    "price": 395,
+    "oldPrice": 475,
+    "categoryId": 5,
+    "brandId": 1,
+    "images": [
+      "/img/urunler/salatalar.svg",
+      "/img/urunler/salatalar-2.svg"
+    ],
+    "variants": [],
+    "rating": 4.5,
+    "reviewCount": 96,
+    "calories": 520,
+    "isNew": false,
+    "isPopular": false,
+    "tags": [
+      "salatalar",
+      "indirim"
+    ]
+  },
+  {
+    "id": 56,
+    "slug": "mevsim-salata",
+    "name": "Mevsim Salata",
+    "description": "Günün taze sebzeleriyle hafif salata.",
+    "price": 245,
+    "oldPrice": null,
+    "categoryId": 5,
+    "brandId": 1,
+    "images": [
+      "/img/urunler/salatalar.svg",
+      "/img/urunler/salatalar-2.svg"
+    ],
+    "variants": [],
+    "rating": 4.1,
+    "reviewCount": 207,
+    "calories": 180,
+    "isNew": false,
+    "isPopular": false,
+    "tags": [
+      "salatalar"
+    ]
+  },
+  {
+    "id": 57,
+    "slug": "balli-hardalli-tavuk-salata",
+    "name": "Ballı Hardallı Tavuk Salata",
+    "description": "Ballı hardal soslu tavuklu salata.",
+    "price": 405,
+    "oldPrice": null,
+    "categoryId": 5,
+    "brandId": 1,
+    "images": [
+      "/img/urunler/salatalar.svg",
+      "/img/urunler/salatalar-2.svg"
+    ],
+    "variants": [],
+    "rating": 4.4,
+    "reviewCount": 17,
+    "calories": 590,
+    "isNew": false,
+    "isPopular": false,
+    "tags": [
+      "salatalar"
+    ]
+  },
+  {
+    "id": 58,
+    "slug": "domates-corbasi",
+    "name": "Domates Çorbası",
+    "description": "Kremalı ve sıcacık domates çorbası.",
+    "price": 145,
+    "oldPrice": null,
+    "categoryId": 6,
+    "brandId": 1,
+    "images": [
+      "/img/urunler/corbalar.svg",
+      "/img/urunler/corbalar-2.svg"
+    ],
+    "variants": [],
+    "rating": 4.5,
+    "reviewCount": 10,
+    "calories": 210,
+    "isNew": true,
+    "isPopular": false,
+    "tags": [
+      "çorbalar"
+    ]
+  },
+  {
+    "id": 59,
+    "slug": "mercimek-corbasi",
+    "name": "Mercimek Çorbası",
+    "description": "Limonuyla klasik mercimek çorbası.",
+    "price": 145,
+    "oldPrice": null,
+    "categoryId": 6,
+    "brandId": 1,
+    "images": [
+      "/img/urunler/corbalar.svg",
+      "/img/urunler/corbalar-2.svg"
+    ],
+    "variants": [],
+    "rating": 4.1,
+    "reviewCount": 217,
+    "calories": 230,
+    "isNew": false,
+    "isPopular": false,
+    "tags": [
+      "çorbalar"
+    ]
+  },
+  {
+    "id": 60,
+    "slug": "tavuk-suyu-corbasi",
+    "name": "Tavuk Suyu Çorbası",
+    "description": "Şehriyeli tavuk suyu çorbası.",
+    "price": 155,
+    "oldPrice": null,
+    "categoryId": 6,
+    "brandId": 1,
+    "images": [
+      "/img/urunler/corbalar.svg",
+      "/img/urunler/corbalar-2.svg"
+    ],
+    "variants": [],
+    "rating": 4.8,
+    "reviewCount": 10,
+    "calories": 190,
+    "isNew": false,
+    "isPopular": true,
+    "tags": [
+      "çorbalar"
+    ]
+  },
+  {
+    "id": 61,
+    "slug": "ezogelin-corbasi",
+    "name": "Ezogelin Çorbası",
+    "description": "Bulgurlu, naneli ezogelin.",
+    "price": 145,
+    "oldPrice": null,
+    "categoryId": 6,
+    "brandId": 1,
+    "images": [
+      "/img/urunler/corbalar.svg",
+      "/img/urunler/corbalar-2.svg"
+    ],
+    "variants": [],
+    "rating": 4.4,
+    "reviewCount": 102,
+    "calories": 240,
+    "isNew": false,
+    "isPopular": false,
+    "tags": [
+      "çorbalar"
+    ]
+  },
+  {
+    "id": 62,
+    "slug": "mantar-corbasi",
+    "name": "Mantar Çorbası",
+    "description": "Kremalı mantar çorbası.",
+    "price": 155,
+    "oldPrice": null,
+    "categoryId": 6,
+    "brandId": 1,
+    "images": [
+      "/img/urunler/corbalar.svg",
+      "/img/urunler/corbalar-2.svg"
+    ],
+    "variants": [],
+    "rating": 4.4,
+    "reviewCount": 154,
+    "calories": 220,
+    "isNew": false,
+    "isPopular": true,
+    "tags": [
+      "çorbalar"
+    ]
+  },
+  {
+    "id": 63,
+    "slug": "patates-kizartmasi",
+    "name": "Patates Kızartması",
+    "description": "Altın renginde çıtır patates.",
+    "price": 145,
+    "oldPrice": null,
+    "categoryId": 7,
+    "brandId": 1,
+    "images": [
+      "/img/urunler/baslangiclar.svg",
+      "/img/urunler/baslangiclar-2.svg"
+    ],
+    "variants": [
+      {
+        "id": "normal",
+        "name": "Normal",
+        "extraPrice": 0
+      },
+      {
+        "id": "buyuk",
+        "name": "Büyük",
+        "extraPrice": 35
+      }
+    ],
+    "rating": 4.7,
+    "reviewCount": 238,
+    "calories": 420,
+    "isNew": true,
+    "isPopular": true,
+    "tags": [
+      "başlangıçlar"
+    ]
+  },
+  {
+    "id": 64,
+    "slug": "churros-patates",
+    "name": "Churros Patates",
+    "description": "Tırtıklı, baharatlı churros patates.",
+    "price": 175,
+    "oldPrice": null,
+    "categoryId": 7,
+    "brandId": 1,
+    "images": [
+      "/img/urunler/baslangiclar.svg",
+      "/img/urunler/baslangiclar-2.svg"
+    ],
+    "variants": [
+      {
+        "id": "normal",
+        "name": "Normal",
+        "extraPrice": 0
+      },
+      {
+        "id": "buyuk",
+        "name": "Büyük",
+        "extraPrice": 35
+      }
+    ],
+    "rating": 5,
+    "reviewCount": 237,
+    "calories": 480,
+    "isNew": true,
+    "isPopular": false,
+    "tags": [
+      "başlangıçlar"
+    ]
+  },
+  {
+    "id": 65,
+    "slug": "sogan-halkasi",
+    "name": "Soğan Halkası",
+    "description": "Çıtır kaplamalı soğan halkaları.",
+    "price": 165,
+    "oldPrice": null,
+    "categoryId": 7,
+    "brandId": 1,
+    "images": [
+      "/img/urunler/baslangiclar.svg",
+      "/img/urunler/baslangiclar-2.svg"
+    ],
+    "variants": [
+      {
+        "id": "normal",
+        "name": "Normal",
+        "extraPrice": 0
+      },
+      {
+        "id": "buyuk",
+        "name": "Büyük",
+        "extraPrice": 35
+      }
+    ],
+    "rating": 4.7,
+    "reviewCount": 94,
+    "calories": 390,
+    "isNew": false,
+    "isPopular": false,
+    "tags": [
+      "başlangıçlar"
+    ]
+  },
+  {
+    "id": 66,
+    "slug": "citir-tavuk-parcalari",
+    "name": "Çıtır Tavuk Parçaları",
+    "description": "Soslarıyla çıtır tavuk parçaları.",
+    "price": 245,
+    "oldPrice": 295,
+    "categoryId": 7,
+    "brandId": 1,
+    "images": [
+      "/img/urunler/baslangiclar.svg",
+      "/img/urunler/baslangiclar-2.svg"
+    ],
+    "variants": [
+      {
+        "id": "normal",
+        "name": "Normal",
+        "extraPrice": 0
+      },
+      {
+        "id": "buyuk",
+        "name": "Büyük",
+        "extraPrice": 35
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 155,
+    "calories": 560,
+    "isNew": false,
+    "isPopular": false,
+    "tags": [
+      "başlangıçlar",
+      "indirim"
+    ]
+  },
+  {
+    "id": 67,
+    "slug": "mozzarella-stick",
+    "name": "Mozzarella Stick",
+    "description": "İçi eriyen mozzarella çubukları.",
+    "price": 215,
+    "oldPrice": null,
+    "categoryId": 7,
+    "brandId": 1,
+    "images": [
+      "/img/urunler/baslangiclar.svg",
+      "/img/urunler/baslangiclar-2.svg"
+    ],
+    "variants": [
+      {
+        "id": "normal",
+        "name": "Normal",
+        "extraPrice": 0
+      },
+      {
+        "id": "buyuk",
+        "name": "Büyük",
+        "extraPrice": 35
+      }
+    ],
+    "rating": 4.8,
+    "reviewCount": 40,
+    "calories": 470,
+    "isNew": false,
+    "isPopular": false,
+    "tags": [
+      "başlangıçlar"
+    ]
+  },
+  {
+    "id": 68,
+    "slug": "sigara-boregi",
+    "name": "Sigara Böreği",
+    "description": "Peynirli çıtır sigara böreği.",
+    "price": 185,
+    "oldPrice": 220,
+    "categoryId": 7,
+    "brandId": 1,
+    "images": [
+      "/img/urunler/baslangiclar.svg",
+      "/img/urunler/baslangiclar-2.svg"
+    ],
+    "variants": [
+      {
+        "id": "normal",
+        "name": "Normal",
+        "extraPrice": 0
+      },
+      {
+        "id": "buyuk",
+        "name": "Büyük",
+        "extraPrice": 35
+      }
+    ],
+    "rating": 4,
+    "reviewCount": 65,
+    "calories": 410,
+    "isNew": false,
+    "isPopular": false,
+    "tags": [
+      "başlangıçlar",
+      "indirim"
+    ]
+  },
+  {
+    "id": 69,
+    "slug": "humus",
+    "name": "Humus",
+    "description": "Tahinli, zeytinyağlı humus.",
+    "price": 165,
+    "oldPrice": null,
+    "categoryId": 7,
+    "brandId": 1,
+    "images": [
+      "/img/urunler/baslangiclar.svg",
+      "/img/urunler/baslangiclar-2.svg"
+    ],
+    "variants": [
+      {
+        "id": "normal",
+        "name": "Normal",
+        "extraPrice": 0
+      },
+      {
+        "id": "buyuk",
+        "name": "Büyük",
+        "extraPrice": 35
+      }
+    ],
+    "rating": 4.6,
+    "reviewCount": 63,
+    "calories": 330,
+    "isNew": false,
+    "isPopular": false,
+    "tags": [
+      "başlangıçlar"
+    ]
+  },
+  {
+    "id": 70,
+    "slug": "baharatli-patates",
+    "name": "Baharatlı Patates",
+    "description": "Özel baharat karışımlı elma dilim patates.",
+    "price": 155,
+    "oldPrice": null,
+    "categoryId": 7,
+    "brandId": 1,
+    "images": [
+      "/img/urunler/baslangiclar.svg",
+      "/img/urunler/baslangiclar-2.svg"
+    ],
+    "variants": [
+      {
+        "id": "normal",
+        "name": "Normal",
+        "extraPrice": 0
+      },
+      {
+        "id": "buyuk",
+        "name": "Büyük",
+        "extraPrice": 35
+      }
+    ],
+    "rating": 4.5,
+    "reviewCount": 123,
+    "calories": 440,
+    "isNew": false,
+    "isPopular": false,
+    "tags": [
+      "başlangıçlar"
+    ]
+  },
+  {
+    "id": 71,
+    "slug": "nugget-6-li",
+    "name": "Nugget 6'lı",
+    "description": "Altı adet tavuk nugget.",
+    "price": 195,
+    "oldPrice": null,
+    "categoryId": 7,
+    "brandId": 1,
+    "images": [
+      "/img/urunler/baslangiclar.svg",
+      "/img/urunler/baslangiclar-2.svg"
+    ],
+    "variants": [
+      {
+        "id": "normal",
+        "name": "Normal",
+        "extraPrice": 0
+      },
+      {
+        "id": "buyuk",
+        "name": "Büyük",
+        "extraPrice": 35
+      }
+    ],
+    "rating": 4,
+    "reviewCount": 56,
+    "calories": 380,
+    "isNew": false,
+    "isPopular": false,
+    "tags": [
+      "başlangıçlar"
+    ]
+  },
+  {
+    "id": 72,
+    "slug": "nugget-9-lu",
+    "name": "Nugget 9'lu",
+    "description": "Dokuz adet tavuk nugget.",
+    "price": 265,
+    "oldPrice": null,
+    "categoryId": 7,
+    "brandId": 1,
+    "images": [
+      "/img/urunler/baslangiclar.svg",
+      "/img/urunler/baslangiclar-2.svg"
+    ],
+    "variants": [
+      {
+        "id": "normal",
+        "name": "Normal",
+        "extraPrice": 0
+      },
+      {
+        "id": "buyuk",
+        "name": "Büyük",
+        "extraPrice": 35
+      }
+    ],
+    "rating": 4.1,
+    "reviewCount": 63,
+    "calories": 570,
+    "isNew": false,
+    "isPopular": false,
+    "tags": [
+      "başlangıçlar"
+    ]
+  },
+  {
+    "id": 73,
+    "slug": "sufle",
+    "name": "Sufle",
+    "description": "İçi akışkan sıcak çikolatalı sufle.",
+    "price": 195,
+    "oldPrice": 235,
+    "categoryId": 8,
+    "brandId": 8,
+    "images": [
+      "/img/urunler/tatlilar.svg",
+      "/img/urunler/tatlilar-2.svg"
+    ],
+    "variants": [],
+    "rating": 4.4,
+    "reviewCount": 93,
+    "calories": 480,
+    "isNew": true,
+    "isPopular": false,
+    "tags": [
+      "tatlılar",
+      "indirim"
+    ]
+  },
+  {
+    "id": 74,
+    "slug": "cheesecake",
+    "name": "Cheesecake",
+    "description": "Frambuaz soslu cheesecake.",
+    "price": 215,
+    "oldPrice": null,
+    "categoryId": 8,
+    "brandId": 8,
+    "images": [
+      "/img/urunler/tatlilar.svg",
+      "/img/urunler/tatlilar-2.svg"
+    ],
+    "variants": [],
+    "rating": 4.2,
+    "reviewCount": 228,
+    "calories": 450,
+    "isNew": true,
+    "isPopular": true,
+    "tags": [
+      "tatlılar"
+    ]
+  },
+  {
+    "id": 75,
+    "slug": "tiramisu",
+    "name": "Tiramisu",
+    "description": "Kahveli, kakaolu tiramisu.",
+    "price": 215,
+    "oldPrice": null,
+    "categoryId": 8,
+    "brandId": 8,
+    "images": [
+      "/img/urunler/tatlilar.svg",
+      "/img/urunler/tatlilar-2.svg"
+    ],
+    "variants": [],
+    "rating": 4.6,
+    "reviewCount": 208,
+    "calories": 430,
+    "isNew": false,
+    "isPopular": false,
+    "tags": [
+      "tatlılar"
+    ]
+  },
+  {
+    "id": 76,
+    "slug": "brownie",
+    "name": "Brownie",
+    "description": "Cevizli, yoğun çikolatalı brownie.",
+    "price": 185,
+    "oldPrice": 220,
+    "categoryId": 8,
+    "brandId": 8,
+    "images": [
+      "/img/urunler/tatlilar.svg",
+      "/img/urunler/tatlilar-2.svg"
+    ],
+    "variants": [],
+    "rating": 4.7,
+    "reviewCount": 97,
+    "calories": 460,
+    "isNew": false,
+    "isPopular": true,
+    "tags": [
+      "tatlılar",
+      "indirim"
+    ]
+  },
+  {
+    "id": 77,
+    "slug": "waffle",
+    "name": "Waffle",
+    "description": "Meyveli ve çikolatalı waffle.",
+    "price": 235,
+    "oldPrice": 280,
+    "categoryId": 8,
+    "brandId": 8,
+    "images": [
+      "/img/urunler/tatlilar.svg",
+      "/img/urunler/tatlilar-2.svg"
+    ],
+    "variants": [],
+    "rating": 4.1,
+    "reviewCount": 14,
+    "calories": 560,
+    "isNew": false,
+    "isPopular": true,
+    "tags": [
+      "tatlılar",
+      "indirim"
+    ]
+  },
+  {
+    "id": 78,
+    "slug": "profiterol",
+    "name": "Profiterol",
+    "description": "Çikolata soslu profiterol.",
+    "price": 195,
+    "oldPrice": null,
+    "categoryId": 8,
+    "brandId": 8,
+    "images": [
+      "/img/urunler/tatlilar.svg",
+      "/img/urunler/tatlilar-2.svg"
+    ],
+    "variants": [],
+    "rating": 3.9,
+    "reviewCount": 17,
+    "calories": 420,
+    "isNew": false,
+    "isPopular": false,
+    "tags": [
+      "tatlılar"
+    ]
+  },
+  {
+    "id": 79,
+    "slug": "firin-sutlac",
+    "name": "Fırın Sütlaç",
+    "description": "Üzeri kızarmış fırın sütlaç.",
+    "price": 165,
+    "oldPrice": null,
+    "categoryId": 8,
+    "brandId": 8,
+    "images": [
+      "/img/urunler/tatlilar.svg",
+      "/img/urunler/tatlilar-2.svg"
+    ],
+    "variants": [],
+    "rating": 3.7,
+    "reviewCount": 214,
+    "calories": 310,
+    "isNew": false,
+    "isPopular": false,
+    "tags": [
+      "tatlılar"
+    ]
+  },
+  {
+    "id": 80,
+    "slug": "magnolia",
+    "name": "Magnolia",
+    "description": "Muzlu ve bisküvili magnolia.",
+    "price": 185,
+    "oldPrice": null,
+    "categoryId": 8,
+    "brandId": 8,
+    "images": [
+      "/img/urunler/tatlilar.svg",
+      "/img/urunler/tatlilar-2.svg"
+    ],
+    "variants": [],
+    "rating": 4.7,
+    "reviewCount": 242,
+    "calories": 380,
+    "isNew": false,
+    "isPopular": true,
+    "tags": [
+      "tatlılar"
+    ]
+  },
+  {
+    "id": 81,
+    "slug": "pepsi-kutu-33-cl",
+    "name": "Pepsi Kutu (33 cl)",
+    "description": "Soğuk kutu Pepsi.",
+    "price": 65,
+    "oldPrice": null,
+    "categoryId": 9,
+    "brandId": 3,
+    "images": [
+      "/img/urunler/icecekler.svg",
+      "/img/urunler/icecekler-2.svg"
+    ],
+    "variants": [],
+    "rating": 4,
+    "reviewCount": 131,
+    "calories": 140,
+    "isNew": true,
+    "isPopular": true,
+    "tags": [
+      "içecekler"
+    ]
+  },
+  {
+    "id": 82,
+    "slug": "pepsi-1-l",
+    "name": "Pepsi (1 L)",
+    "description": "Paylaşmak için litrelik Pepsi.",
+    "price": 95,
+    "oldPrice": null,
+    "categoryId": 9,
+    "brandId": 3,
+    "images": [
+      "/img/urunler/icecekler.svg",
+      "/img/urunler/icecekler-2.svg"
+    ],
+    "variants": [],
+    "rating": 4.4,
+    "reviewCount": 149,
+    "calories": 420,
+    "isNew": true,
+    "isPopular": false,
+    "tags": [
+      "içecekler"
+    ]
+  },
+  {
+    "id": 83,
+    "slug": "pepsi-max-kutu-33-cl",
+    "name": "Pepsi Max Kutu (33 cl)",
+    "description": "Şekersiz Pepsi Max.",
+    "price": 65,
+    "oldPrice": null,
+    "categoryId": 9,
+    "brandId": 3,
+    "images": [
+      "/img/urunler/icecekler.svg",
+      "/img/urunler/icecekler-2.svg"
+    ],
+    "variants": [],
+    "rating": 4.3,
+    "reviewCount": 126,
+    "calories": 2,
+    "isNew": false,
+    "isPopular": false,
+    "tags": [
+      "içecekler"
+    ]
+  },
+  {
+    "id": 84,
+    "slug": "7up-kutu-33-cl",
+    "name": "7Up Kutu (33 cl)",
+    "description": "Limon aromalı gazlı içecek.",
+    "price": 65,
+    "oldPrice": null,
+    "categoryId": 9,
+    "brandId": 3,
+    "images": [
+      "/img/urunler/icecekler.svg",
+      "/img/urunler/icecekler-2.svg"
+    ],
+    "variants": [],
+    "rating": 4.7,
+    "reviewCount": 215,
+    "calories": 130,
+    "isNew": false,
+    "isPopular": false,
+    "tags": [
+      "içecekler"
+    ]
+  },
+  {
+    "id": 85,
+    "slug": "yedigun-kutu-33-cl",
+    "name": "Yedigün Kutu (33 cl)",
+    "description": "Portakal aromalı gazlı içecek.",
+    "price": 65,
+    "oldPrice": null,
+    "categoryId": 9,
+    "brandId": 4,
+    "images": [
+      "/img/urunler/icecekler.svg",
+      "/img/urunler/icecekler-2.svg"
+    ],
+    "variants": [],
+    "rating": 4,
+    "reviewCount": 39,
+    "calories": 150,
+    "isNew": false,
+    "isPopular": false,
+    "tags": [
+      "içecekler"
+    ]
+  },
+  {
+    "id": 86,
+    "slug": "yedigun-1-l",
+    "name": "Yedigün (1 L)",
+    "description": "Litrelik Yedigün.",
+    "price": 95,
+    "oldPrice": null,
+    "categoryId": 9,
+    "brandId": 4,
+    "images": [
+      "/img/urunler/icecekler.svg",
+      "/img/urunler/icecekler-2.svg"
+    ],
+    "variants": [],
+    "rating": 4.9,
+    "reviewCount": 203,
+    "calories": 450,
+    "isNew": false,
+    "isPopular": false,
+    "tags": [
+      "içecekler"
+    ]
+  },
+  {
+    "id": 87,
+    "slug": "lipton-ice-tea-seftali",
+    "name": "Lipton Ice Tea Şeftali",
+    "description": "Şeftalili soğuk çay.",
+    "price": 70,
+    "oldPrice": null,
+    "categoryId": 9,
+    "brandId": 5,
+    "images": [
+      "/img/urunler/icecekler.svg",
+      "/img/urunler/icecekler-2.svg"
+    ],
+    "variants": [],
+    "rating": 3.6,
+    "reviewCount": 230,
+    "calories": 90,
+    "isNew": false,
+    "isPopular": false,
+    "tags": [
+      "içecekler"
+    ]
+  },
+  {
+    "id": 88,
+    "slug": "lipton-ice-tea-limon",
+    "name": "Lipton Ice Tea Limon",
+    "description": "Limonlu soğuk çay.",
+    "price": 70,
+    "oldPrice": null,
+    "categoryId": 9,
+    "brandId": 5,
+    "images": [
+      "/img/urunler/icecekler.svg",
+      "/img/urunler/icecekler-2.svg"
+    ],
+    "variants": [],
+    "rating": 4.6,
+    "reviewCount": 92,
+    "calories": 90,
+    "isNew": false,
+    "isPopular": false,
+    "tags": [
+      "içecekler"
+    ]
+  },
+  {
+    "id": 89,
+    "slug": "erikli-su-500-ml",
+    "name": "Erikli Su (500 ml)",
+    "description": "Doğal kaynak suyu.",
+    "price": 25,
+    "oldPrice": 30,
+    "categoryId": 9,
+    "brandId": 6,
+    "images": [
+      "/img/urunler/icecekler.svg",
+      "/img/urunler/icecekler-2.svg"
+    ],
+    "variants": [],
+    "rating": 3.8,
+    "reviewCount": 81,
+    "calories": 0,
+    "isNew": false,
+    "isPopular": false,
+    "tags": [
+      "içecekler",
+      "indirim"
+    ]
+  },
+  {
+    "id": 90,
+    "slug": "erikli-su-1-5-l",
+    "name": "Erikli Su (1,5 L)",
+    "description": "Büyük boy kaynak suyu.",
+    "price": 40,
+    "oldPrice": null,
+    "categoryId": 9,
+    "brandId": 6,
+    "images": [
+      "/img/urunler/icecekler.svg",
+      "/img/urunler/icecekler-2.svg"
+    ],
+    "variants": [],
+    "rating": 4.6,
+    "reviewCount": 179,
+    "calories": 0,
+    "isNew": false,
+    "isPopular": false,
+    "tags": [
+      "içecekler"
+    ]
+  },
+  {
+    "id": 91,
+    "slug": "ayran-300-ml",
+    "name": "Ayran (300 ml)",
+    "description": "Köpüklü ayran.",
+    "price": 45,
+    "oldPrice": null,
+    "categoryId": 9,
+    "brandId": 7,
+    "images": [
+      "/img/urunler/icecekler.svg",
+      "/img/urunler/icecekler-2.svg"
+    ],
+    "variants": [],
+    "rating": 4.4,
+    "reviewCount": 159,
+    "calories": 110,
+    "isNew": false,
+    "isPopular": true,
+    "tags": [
+      "içecekler"
+    ]
+  },
+  {
+    "id": 92,
+    "slug": "ayran-1-l",
+    "name": "Ayran (1 L)",
+    "description": "Litrelik ayran.",
+    "price": 85,
+    "oldPrice": null,
+    "categoryId": 9,
+    "brandId": 7,
+    "images": [
+      "/img/urunler/icecekler.svg",
+      "/img/urunler/icecekler-2.svg"
+    ],
+    "variants": [],
+    "rating": 4.5,
+    "reviewCount": 50,
+    "calories": 360,
+    "isNew": false,
+    "isPopular": true,
+    "tags": [
+      "içecekler"
+    ]
+  },
+  {
+    "id": 93,
+    "slug": "limonata",
+    "name": "Limonata",
+    "description": "Ev yapımı taze limonata.",
+    "price": 75,
+    "oldPrice": null,
+    "categoryId": 9,
+    "brandId": 1,
+    "images": [
+      "/img/urunler/icecekler.svg",
+      "/img/urunler/icecekler-2.svg"
+    ],
+    "variants": [],
+    "rating": 4.1,
+    "reviewCount": 208,
+    "calories": 160,
+    "isNew": false,
+    "isPopular": false,
+    "tags": [
+      "içecekler"
+    ]
+  },
+  {
+    "id": 94,
+    "slug": "soda",
+    "name": "Soda",
+    "description": "Sade maden suyu.",
+    "price": 35,
+    "oldPrice": null,
+    "categoryId": 9,
+    "brandId": 1,
+    "images": [
+      "/img/urunler/icecekler.svg",
+      "/img/urunler/icecekler-2.svg"
+    ],
+    "variants": [],
+    "rating": 4.1,
+    "reviewCount": 84,
+    "calories": 0,
+    "isNew": false,
+    "isPopular": true,
+    "tags": [
+      "içecekler"
+    ]
+  },
+  {
+    "id": 95,
+    "slug": "portakal-suyu",
+    "name": "Portakal Suyu",
+    "description": "Taze sıkılmış portakal suyu.",
+    "price": 85,
+    "oldPrice": null,
+    "categoryId": 9,
+    "brandId": 1,
+    "images": [
+      "/img/urunler/icecekler.svg",
+      "/img/urunler/icecekler-2.svg"
+    ],
+    "variants": [],
+    "rating": 4.7,
+    "reviewCount": 198,
+    "calories": 120,
+    "isNew": false,
+    "isPopular": false,
+    "tags": [
+      "içecekler"
+    ]
+  },
+  {
+    "id": 96,
+    "slug": "cocuk-menu-nugget",
+    "name": "Çocuk Menü Nugget",
+    "description": "Nugget, patates, içecek ve sürpriz oyuncak.",
+    "price": 295,
+    "oldPrice": null,
+    "categoryId": 10,
+    "brandId": 1,
+    "images": [
+      "/img/urunler/cocuk-dunyasi.svg",
+      "/img/urunler/cocuk-dunyasi-2.svg"
+    ],
+    "variants": [
+      {
+        "id": "pepsi",
+        "name": "Pepsi",
+        "extraPrice": 0
+      },
+      {
+        "id": "yedigun",
+        "name": "Yedigün",
+        "extraPrice": 0
+      },
+      {
+        "id": "ayran",
+        "name": "Ayran",
+        "extraPrice": 0
+      },
+      {
+        "id": "lipton",
+        "name": "Lipton Ice Tea",
+        "extraPrice": 10
+      }
+    ],
+    "rating": 3.7,
+    "reviewCount": 53,
+    "calories": 620,
+    "isNew": true,
+    "isPopular": false,
+    "tags": [
+      "çocuk dünyası"
+    ]
+  },
+  {
+    "id": 97,
+    "slug": "cocuk-menu-kofte",
+    "name": "Çocuk Menü Köfte",
+    "description": "Mini köfteler, patates ve içecek.",
+    "price": 315,
+    "oldPrice": null,
+    "categoryId": 10,
+    "brandId": 1,
+    "images": [
+      "/img/urunler/cocuk-dunyasi.svg",
+      "/img/urunler/cocuk-dunyasi-2.svg"
+    ],
+    "variants": [
+      {
+        "id": "pepsi",
+        "name": "Pepsi",
+        "extraPrice": 0
+      },
+      {
+        "id": "yedigun",
+        "name": "Yedigün",
+        "extraPrice": 0
+      },
+      {
+        "id": "ayran",
+        "name": "Ayran",
+        "extraPrice": 0
+      },
+      {
+        "id": "lipton",
+        "name": "Lipton Ice Tea",
+        "extraPrice": 10
+      }
+    ],
+    "rating": 4.5,
+    "reviewCount": 190,
+    "calories": 680,
+    "isNew": true,
+    "isPopular": false,
+    "tags": [
+      "çocuk dünyası"
+    ]
+  },
+  {
+    "id": 98,
+    "slug": "cocuk-menu-makarna",
+    "name": "Çocuk Menü Makarna",
+    "description": "Domates soslu makarna ve içecek.",
+    "price": 285,
+    "oldPrice": null,
+    "categoryId": 10,
+    "brandId": 1,
+    "images": [
+      "/img/urunler/cocuk-dunyasi.svg",
+      "/img/urunler/cocuk-dunyasi-2.svg"
+    ],
+    "variants": [
+      {
+        "id": "pepsi",
+        "name": "Pepsi",
+        "extraPrice": 0
+      },
+      {
+        "id": "yedigun",
+        "name": "Yedigün",
+        "extraPrice": 0
+      },
+      {
+        "id": "ayran",
+        "name": "Ayran",
+        "extraPrice": 0
+      },
+      {
+        "id": "lipton",
+        "name": "Lipton Ice Tea",
+        "extraPrice": 10
+      }
+    ],
+    "rating": 3.6,
+    "reviewCount": 99,
+    "calories": 590,
+    "isNew": false,
+    "isPopular": false,
+    "tags": [
+      "çocuk dünyası"
+    ]
+  },
+  {
+    "id": 99,
+    "slug": "cocuk-menu-tavuk",
+    "name": "Çocuk Menü Tavuk",
+    "description": "Mini ızgara tavuk, pilav ve içecek.",
+    "price": 305,
+    "oldPrice": null,
+    "categoryId": 10,
+    "brandId": 1,
+    "images": [
+      "/img/urunler/cocuk-dunyasi.svg",
+      "/img/urunler/cocuk-dunyasi-2.svg"
+    ],
+    "variants": [
+      {
+        "id": "pepsi",
+        "name": "Pepsi",
+        "extraPrice": 0
+      },
+      {
+        "id": "yedigun",
+        "name": "Yedigün",
+        "extraPrice": 0
+      },
+      {
+        "id": "ayran",
+        "name": "Ayran",
+        "extraPrice": 0
+      },
+      {
+        "id": "lipton",
+        "name": "Lipton Ice Tea",
+        "extraPrice": 10
+      }
+    ],
+    "rating": 4.4,
+    "reviewCount": 69,
+    "calories": 640,
+    "isNew": false,
+    "isPopular": false,
+    "tags": [
+      "çocuk dünyası"
+    ]
+  },
+  {
+    "id": 100,
+    "slug": "cocuk-menu-schnitzel",
+    "name": "Çocuk Menü Schnitzel",
+    "description": "Çıtır schnitzel, patates ve içecek.",
+    "price": 315,
+    "oldPrice": null,
+    "categoryId": 10,
+    "brandId": 1,
+    "images": [
+      "/img/urunler/cocuk-dunyasi.svg",
+      "/img/urunler/cocuk-dunyasi-2.svg"
+    ],
+    "variants": [
+      {
+        "id": "pepsi",
+        "name": "Pepsi",
+        "extraPrice": 0
+      },
+      {
+        "id": "yedigun",
+        "name": "Yedigün",
+        "extraPrice": 0
+      },
+      {
+        "id": "ayran",
+        "name": "Ayran",
+        "extraPrice": 0
+      },
+      {
+        "id": "lipton",
+        "name": "Lipton Ice Tea",
+        "extraPrice": 10
+      }
+    ],
+    "rating": 4.6,
+    "reviewCount": 100,
+    "calories": 700,
+    "isNew": false,
+    "isPopular": false,
+    "tags": [
+      "çocuk dünyası"
+    ]
+  }
+]

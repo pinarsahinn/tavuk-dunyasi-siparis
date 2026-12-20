@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "slug": "kadikoy-carsi",
+    "name": "Kadıköy Çarşı",
+    "city": "İstanbul",
+    "district": "Kadıköy",
+    "address": "Örnek Mahallesi, 1. Sokak No:10, Kadıköy / İstanbul",
+    "phone": "0850 000 00 10",
+    "hours": "10:00 - 22:00"
+  },
+  {
+    "id": 2,
+    "slug": "besiktas-meydan",
+    "name": "Beşiktaş Meydan",
+    "city": "İstanbul",
+    "district": "Beşiktaş",
+    "address": "Örnek Mahallesi, 2. Sokak No:13, Beşiktaş / İstanbul",
+    "phone": "0850 000 00 11",
+    "hours": "10:00 - 22:00"
+  },
+  {
+    "id": 3,
+    "slug": "atasehir-cadde",
+    "name": "Ataşehir Cadde",
+    "city": "İstanbul",
+    "district": "Ataşehir",
+    "address": "Örnek Mahallesi, 3. Sokak No:16, Ataşehir / İstanbul",
+    "phone": "0850 000 00 12",
+    "hours": "10:00 - 22:00"
+  },
+  {
+    "id": 4,
+    "slug": "kizilay",
+    "name": "Kızılay",
+    "city": "Ankara",
+    "district": "Çankaya",
+    "address": "Örnek Mahallesi, 4. Sokak No:19, Çankaya / Ankara",
+    "phone": "0850 000 00 13",
+    "hours": "10:00 - 22:00"
+  },
+  {
+    "id": 5,
+    "slug": "bornova-cadde",
+    "name": "Bornova Cadde",
+    "city": "İzmir",
+    "district": "Bornova",
+    "address": "Örnek Mahallesi, 5. Sokak No:22, Bornova / İzmir",
+    "phone": "0850 000 00 14",
+    "hours": "10:00 - 22:00"
+  },
+  {
+    "id": 6,
+    "slug": "nilufer",
+    "name": "Nilüfer",
+    "city": "Bursa",
+    "district": "Nilüfer",
+    "address": "Örnek Mahallesi, 6. Sokak No:25, Nilüfer / Bursa",
+    "phone": "0850 000 00 15",
+    "hours": "10:00 - 22:00"
+  },
+  {
+    "id": 7,
+    "slug": "lara",
+    "name": "Lara",
+    "city": "Antalya",
+    "district": "Muratpaşa",
+    "address": "Örnek Mahallesi, 7. Sokak No:28, Muratpaşa / Antalya",
+    "phone": "0850 000 00 16",
+    "hours": "10:00 - 22:00"
+  },
+  {
+    "id": 8,
+    "slug": "seyhan",
+    "name": "Seyhan",
+    "city": "Adana",
+    "district": "Seyhan",
+    "address": "Örnek Mahallesi, 8. Sokak No:31, Seyhan / Adana",
+    "phone": "0850 000 00 17",
+    "hours": "10:00 - 22:00"
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "image": "/img/bannerlar/banner-1.svg",
+    "title": "Yeni Yıl!",
+    "subtitle": "Yılbaşı menülerinde %20 indirim",
+    "link": "/kampanyalar",
+    "color": "#96004B"
+  },
+  {
+    "id": 2,
+    "image": "/img/bannerlar/banner-2.svg",
+    "title": "Şefin Makarnaları",
+    "subtitle": "Yeni linguine çeşitleri menüde",
+    "link": "/marka/sefin-makarnalari",
+    "color": "#FF3C00"
+  },
+  {
+    "id": 3,
+    "image": "/img/bannerlar/banner-3.svg",
+    "title": "Churros Patates",
+    "subtitle": "Abartıyoruz menüsüyle tanış",
+    "link": "/kategori/menuler",
+    "color": "#5B2A86"
+  },
+  {
+    "id": 4,
+    "image": "/img/bannerlar/banner-4.svg",
+    "title": "Çorba Mevsimi",
+    "subtitle": "Sıcacık çorbalarda %10 indirim",
+    "link": "/kategori/corbalar",
+    "color": "#B3541E"
+  },
+  {
+    "id": 5,
+    "image": "/img/bannerlar/banner-5.svg",
+    "title": "Tatlıya Tatlı",
+    "subtitle": "İkinci tatlıya %50 indirim",
+    "link": "/kategori/tatlilar",
+    "color": "#7A1F3D"
+  }
+]

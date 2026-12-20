@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "slug": "tavuk-dunyasi",
+    "name": "Tavuk Dünyası",
+    "description": "Izgara tavuk tabaklarıyla bilinen restoran zinciri",
+    "logo": "/img/markalar/tavuk-dunyasi.svg"
+  },
+  {
+    "id": 2,
+    "slug": "sefin-makarnalari",
+    "name": "Şefin Makarnaları",
+    "description": "Tavuk Dünyası mutfağının makarna serisi",
+    "logo": "/img/markalar/sefin-makarnalari.svg"
+  },
+  {
+    "id": 3,
+    "slug": "pepsi",
+    "name": "Pepsi",
+    "description": "Gazlı içecekler",
+    "logo": "/img/markalar/pepsi.svg"
+  },
+  {
+    "id": 4,
+    "slug": "yedigun",
+    "name": "Yedigün",
+    "description": "Meyveli gazlı içecekler",
+    "logo": "/img/markalar/yedigun.svg"
+  },
+  {
+    "id": 5,
+    "slug": "lipton",
+    "name": "Lipton",
+    "description": "Soğuk çay çeşitleri",
+    "logo": "/img/markalar/lipton.svg"
+  },
+  {
+    "id": 6,
+    "slug": "erikli",
+    "name": "Erikli",
+    "description": "Doğal kaynak suyu",
+    "logo": "/img/markalar/erikli.svg"
+  },
+  {
+    "id": 7,
+    "slug": "sutas",
+    "name": "Sütaş",
+    "description": "Ayran ve süt ürünleri",
+    "logo": "/img/markalar/sutas.svg"
+  },
+  {
+    "id": 8,
+    "slug": "tatli-dunyasi",
+    "name": "Tatlı Dünyası",
+    "description": "Tavuk Dünyası'nın tatlı serisi",
+    "logo": "/img/markalar/tatli-dunyasi.svg"
+  }
+]

@@ -1,0 +1,70 @@
+[
+  {
+    "id": 1,
+    "slug": "yilbasi-menuleri",
+    "image": "/img/kampanyalar/kampanya-1.svg",
+    "title": "Yılbaşı Menüleri",
+    "description": "Yılbaşına özel menülerde %20 indirim.",
+    "discountPercent": 20,
+    "productIds": [
+      5,
+      3,
+      11
+    ],
+    "validUntil": "2026-12-31"
+  },
+  {
+    "id": 2,
+    "slug": "makarna-gunleri",
+    "image": "/img/kampanyalar/kampanya-2.svg",
+    "title": "Makarna Günleri",
+    "description": "Bütün Şefin Makarnaları'nda %15 indirim.",
+    "discountPercent": 15,
+    "productIds": [
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49
+    ],
+    "validUntil": "2027-01-15"
+  },
+  {
+    "id": 3,
+    "slug": "tatliya-tatli",
+    "image": "/img/kampanyalar/kampanya-3.svg",
+    "title": "Tatlıya Tatlı",
+    "description": "Tatlılarda ikincisine %50 indirim.",
+    "discountPercent": 50,
+    "productIds": [
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80
+    ],
+    "validUntil": "2027-01-31"
+  },
+  {
+    "id": 4,
+    "slug": "corba-mevsimi",
+    "image": "/img/kampanyalar/kampanya-4.svg",
+    "title": "Çorba Mevsimi",
+    "description": "Kış boyunca çorbalarda %10 indirim.",
+    "discountPercent": 10,
+    "productIds": [
+      58,
+      59,
+      60,
+      61,
+      62
+    ],
+    "validUntil": "2027-02-28"
+  }
+]

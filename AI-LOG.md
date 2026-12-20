@@ -1,0 +1,78 @@
+# AI-LOG — Yapay zeka kullanım kaydı
+
+Bu projede **Claude Code** (Anthropic, model: Claude Opus) kodlama ajanı olarak kullanıldı. Yapay zekanın yazdığı commit'lerde `Co-Authored-By: Claude` satırı vardır.
+
+Her kayıtta şunlar yazıyor: ne istendi, yapay zeka ne üretti, nasıl kontrol edildi, neyin düzeltilmesi gerekti.
+
+---
+
+### 1. Gereksinimlerin analizi — 20.12.2026
+- **İstek:** Hocanın gönderdiği gereksinim PDF'ini okuyup önceki projemle (tavukdunyasi.com kopyası, Vue + Vite) karşılaştırması.
+- **Çıktı:** Eksikler listesi: Nuxt, TypeScript, Pinia, Express, Firebase, Atomic Design ve sayfa sayıları önceki projede yoktu.
+- **Karar:** Yeni proje sıfırdan kuruldu. Hedef olarak Tavuk Dünyası Online Sipariş sitesi seçildi, çünkü e-ticaret akışı orada.
+- **Kontrol:** Sitenin gerçekte olmayan özellikleri (favori, yorum, filtre, marka sayfası) README'de "bizim eklediğimiz" diye belirtildi.
+
+### 2. Proje iskeleti — 20.12.2026
+- **İstek:** Nuxt 3 + Pinia + TypeScript strict kurulumu, `routeRules` ile SSR/SSG/CSR ayrımı.
+- **Çıktı:** `package.json`, `nuxt.config.ts`, `tsconfig.json`, `.gitignore`, `.env.example`.
+- **Kontrol:** `npm install` ve `nuxt prepare` hatasız çalıştı.
+
+### 3. Tipler ve veri üretimi — 20.12.2026
+- **İstek:** Merkezi tipler ve en az 100 ürün, 10 kategori, 8 marka.
+- **Çıktı:** `types/index.ts` (24 tip/arayüz), `server-api/scripts/veri-uret.ts` ile JSON verisi.
+- **Kontrol:** Ürün slug'larının benzersiz olduğu ve sayıların tuttuğu script çıktısından doğrulandı.
+- **Not:** Açıklamalar ve fiyatlar uydurmadır, gerçek siteden kopyalanmadı.
+
+### 4. Görseller — 20.12.2026
+- **İstek:** Telif sorunu olmayan ürün/kategori/banner görselleri.
+- **Çıktı:** `server-api/scripts/gorsel-uret.ts` ile basit SVG çizimler ve kendi logomuz.
+- **Kontrol:** Gerçek sitenin logosu veya fotoğrafı kullanılmadı.
+
+### 5. Express API — 20.12.2026
+- **İstek:** En az 12 endpoint, en az 2'si filtre/sıralama/sayfalamalı. json-server yasak.
+- **Çıktı:** `server-api/index.ts`: 16 GET endpoint, tek tip hata yanıtı.
+- **Kontrol:** Her endpoint curl ile denendi; 404 ve 400 durumları da test edildi.
+
+### 6. Atomlar, store'lar, composable'lar, middleware — 20.12.2026
+- **Çıktı:** 18 atom, 6 store, 8 composable, 3 middleware, Firebase eklentisi.
+- **Sorun 1:** `AppButton` atomu `AppSpinner` atomunu kullanıyordu; bu "atom başka bileşen kullanmaz" kuralına aykırı. Dönen çember kendi CSS'iyle yazıldı.
+- **Sorun 2:** `vue-tsc` iki tip hatası verdi (form hata nesnesi, localStorage kaydı). Düzeltildi, tip kontrolü 0 hata.
+
+### 7. Firebase ve demo modu — 20.12.2026
+- **İstek:** Firebase Auth + Firestore. Ama anahtarlar ajana verilmeyecek.
+- **Çıktı:** Firebase ayarı `.env`'den okunuyor. `.env` yoksa veriler localStorage'a yazılıyor (demo modu). Demo modunda şifreler SHA-256 özeti olarak saklanıyor. `firestore.rules`: herkes sadece kendi kaydını görür.
+- **Not:** Firebase projesini öğrenci kendisi oluşturacak; yapay zeka hesap açmadı, anahtar görmedi.
+
+### 8. Moleküller ve organizmalar — 20.12.2026
+- **Çıktı:** 23 molekül (ProductCard, SearchBar, FormField, ModalShell...), 20 organizma (SiteHeader, MiniCart, FilterSidebar, QuickViewModal...).
+- **Kontrol:** Moleküllerin hiçbiri store kullanmıyor (prop/emit). `vue-tsc` 0 hata.
+
+### 9. Sayfalar ve layout'lar — 20.12.2026
+- **Çıktı:** 4 layout, 29 sayfa dosyası; iç içe `/hesabim` rotası; 3 adımlı ödeme.
+- **Sorun:** Kategori sayfası 500 hatası verdi. Kategori bilgisi ve ürün listesi aynı `useFetch` anahtarını kullanıyordu, biri ötekinin verisini eziyordu. Anahtar değiştirildi.
+
+### 10. Tarayıcıda uçtan uca test — 20.12.2026
+- **Yapılan:** Uygulama içi tarayıcıda test edildi: üye ol → varyantlı ürünü sepete ekle → adres ekle → teslimat → test kartıyla ödeme → sipariş onayı → Hesabım'da sipariş, favori, yorum.
+- **Bulunan hatalar:**
+  1. Hızlı önizlemede "Sepete Ekle" çalışmıyordu. Pencere kapanınca seçilen varyant da siliniyordu. Seçim, pencere kapanmadan önce kopyalandı.
+  2. Sayfa değişince mini sepet açık kalıyordu. Sayfa değişiminde pencereler otomatik kapanacak şekilde düzeltildi.
+  3. Sipariş onayı sayfasında butonlar dev boyuttaydı. Sayfanın `.orta` CSS sınıfı butonun `orta` boyut sınıfıyla çakışıyordu; sınıf adları değiştirildi.
+  4. Ana sayfada hidrasyon uyarısı vardı: favori kalpleri sunucuda boş, tarayıcıda dolu çiziliyordu. Kalpler sayfa yüklendikten sonra dolduruluyor.
+  5. Telefonda header 3 satıra bölünüyordu; düzeltildi.
+- **Kontrol:** Kart numarasının localStorage'a yazılmadığı ayrıca kontrol edildi.
+
+### 11. Derleme — 20.12.2026
+- **Yapılan:** `nuxt build` ve `nuxt generate` çalıştırıldı.
+- **Sonuç:** İkisi de başarılı; generate 278 sayfa üretti (API açıkken).
+
+### 12. Dokümantasyon — 20.12.2026
+- **Çıktı:** README (site seçimi, kurulum, klasör yapısı, render tablosu, sayfa listesi, bilinen eksikler), AGENTS.md, bu dosya.
+- **Kontrol:** README'deki sayılar (bileşen, endpoint, tip) dosyalardan sayılarak doğrulandı.
+
+---
+
+## Benim (öğrencinin) yaptıklarım
+
+<!-- Buraya kendi yaptıklarını yaz: hangi kararları verdin, neyi kendin denedin/değiştirdin,
+     sözlü sınav için hangi dosyaları çalıştın. Ör: "Firebase projesini kendim oluşturdum",
+     "ürün kartındaki fiyat rengini değiştirmeyi denedim". -->

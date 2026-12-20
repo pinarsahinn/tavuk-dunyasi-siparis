@@ -1,0 +1,40 @@
+// =========================================================
+// FIRESTORE GÜVENLİK KURALLARI
+// Kural: her kullanıcı yalnızca KENDİ verisini okuyup yazabilir.
+// Firebase konsolunda Firestore → Rules sekmesine yapıştırılır.
+// =========================================================
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function girisli() { return request.auth != null; }
+    function sahibi(uid) { return girisli() && request.auth.uid == uid; }
+
+    // Belge adı = kullanıcının uid'si
+    match /users/{uid}     { allow read, write: if sahibi(uid); }
+    match /carts/{uid}     { allow read, write: if sahibi(uid); }
+    match /favorites/{uid} { allow read, write: if sahibi(uid); }
+
+    // Belgenin içinde userId alanı var
+    match /addresses/{id} {
+      allow read, update, delete: if sahibi(resource.data.userId);
+      allow create: if sahibi(request.resource.data.userId);
+    }
+
+    // Sipariş verildikten sonra değiştirilemez
+    match /orders/{id} {
+      allow read: if sahibi(resource.data.userId);
+      allow create: if sahibi(request.resource.data.userId);
+      allow update, delete: if false;
+    }
+
+    // Yorumları herkes okur; sadece sahibi yazar, puan 1-5 arası olmalı
+    match /reviews/{id} {
+      allow read: if true;
+      allow create: if sahibi(request.resource.data.userId)
+                    && request.resource.data.rating >= 1
+                    && request.resource.data.rating <= 5;
+      allow update, delete: if sahibi(resource.data.userId);
+    }
+  }
+}

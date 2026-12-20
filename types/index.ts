@@ -197,6 +197,7 @@ export interface Order {
 export interface Review {
   id: string;
   productId: number;
+  productSlug: string;
   productName: string;
   userId: string;
   userName: string;

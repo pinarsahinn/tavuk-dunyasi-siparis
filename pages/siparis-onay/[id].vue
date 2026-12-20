@@ -15,7 +15,7 @@ const siparis = computed(() => hesap.siparisler.find(s => s.id === route.params.
 
 <template>
   <div class="kapsayici">
-    <div v-if="yukleniyor" class="orta"><AppSpinner :size="40" /></div>
+    <div v-if="yukleniyor" class="yukleme-alani"><AppSpinner :size="40" /></div>
     <EmptyState v-else-if="!siparis" ikon="sepet" baslik="Sipariş bulunamadı" aciklama="Bu siparişi göremiyoruz. Siparişlerim sayfasından kontrol edebilirsin.">
       <AppButton to="/hesabim/siparislerim">Siparişlerim</AppButton>
     </EmptyState>
@@ -38,7 +38,7 @@ const siparis = computed(() => hesap.siparisler.find(s => s.id === route.params.
 </template>
 
 <style scoped>
-.orta { display: grid; place-items: center; padding: 80px; }
+.yukleme-alani { display: grid; place-items: center; padding: 80px; }
 .onay { max-width: 560px; margin: 40px auto; background: var(--kart); border-radius: 24px; padding: 36px; text-align: center; }
 .tik { width: 86px; height: 86px; margin: 0 auto 14px; border-radius: 50%; background: var(--yesil); color: #fff; display: grid; place-items: center; }
 h1 { font-size: 36px; }

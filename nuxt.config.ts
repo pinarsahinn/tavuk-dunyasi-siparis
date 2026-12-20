@@ -65,6 +65,8 @@ export default defineNuxtConfig({
     "/arama": { ssr: true },
     "/marka/**": { ssr: true },
     "/kampanyalar": { ssr: true },
+    "/kampanyalar/**": { ssr: true },
+    "/subeler": { ssr: true },
 
     // SSG / statik HTML (6)
     "/hakkimizda": { prerender: true },

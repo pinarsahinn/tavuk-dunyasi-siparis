@@ -3,6 +3,7 @@
      Kullanım: <ProductGrid :urunler="liste" :yukleniyor="pending" :hata="error ? 'mesaj' : ''" @tekrar="refresh" /> -->
 <script setup lang="ts">
 import type { Product } from "~/types";
+import type { IconName } from "../atoms/AppIcon.vue";
 
 const props = withDefaults(defineProps<{
   urunler: Product[];
@@ -11,12 +12,18 @@ const props = withDefaults(defineProps<{
   iskeletSayisi?: number;
   bosBaslik?: string;
   bosAciklama?: string;
-}>(), { yukleniyor: false, hata: "", iskeletSayisi: 6, bosBaslik: "Ürün bulunamadı", bosAciklama: "Farklı bir arama ya da filtre deneyin." });
+  bosIkon?: IconName;
+}>(), { bosIkon: "ara", yukleniyor: false, hata: "", iskeletSayisi: 6, bosBaslik: "Ürün bulunamadı", bosAciklama: "Farklı bir arama ya da filtre deneyin." });
 const emit = defineEmits<{ tekrar: [] }>();
 
 const favoriler = useFavoritesStore();
 const ui = useUiStore();
 const { sepeteEkle } = useCart();
+
+// Favoriler sadece tarayıcıda bilinir. Sunucudaki HTML ile ilk çizim aynı olsun diye
+// (hidrasyon uyuşmazlığı olmasın) kalpleri sayfa yüklendikten SONRA dolduruyoruz.
+const tarayicida = ref(false);
+onMounted(() => { tarayicida.value = true; });
 </script>
 
 <template>
@@ -27,11 +34,11 @@ const { sepeteEkle } = useCart();
       <div class="ic"><AppSkeleton width="70%" :height="22" /><AppSkeleton :height="14" /><AppSkeleton width="40%" :height="32" /></div>
     </div>
   </div>
-  <EmptyState v-else-if="props.urunler.length === 0" ikon="ara" :baslik="props.bosBaslik" :aciklama="props.bosAciklama" />
+  <EmptyState v-else-if="props.urunler.length === 0" :ikon="props.bosIkon" :baslik="props.bosBaslik" :aciklama="props.bosAciklama" />
   <div v-else class="urun-izgarasi">
     <ProductCard
       v-for="u in props.urunler" :key="u.id" :urun="u"
-      :favori="favoriler.favoriMi(u.id)"
+      :favori="tarayicida && favoriler.favoriMi(u.id)"
       @sepete-ekle="sepeteEkle(u)"
       @favori="favoriler.degistir(u.id)"
       @hizli-bak="ui.hizliBak(u)"

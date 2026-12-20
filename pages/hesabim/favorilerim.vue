@@ -33,7 +33,7 @@ const gorunen = computed(() => urunler.value.filter(u => favoriler.favoriMi(u.id
     <h1>Favorilerim</h1>
     <ProductGrid
       :urunler="gorunen" :yukleniyor="yukleniyor" :hata="hata" :iskelet-sayisi="3"
-      bos-baslik="Favori ürünün yok" bos-aciklama="Beğendiğin ürünlerdeki kalbe basarak buraya ekleyebilirsin."
+      bos-ikon="kalp" bos-baslik="Favori ürünün yok" bos-aciklama="Beğendiğin ürünlerdeki kalbe basarak buraya ekleyebilirsin."
       @tekrar="yukle"
     />
   </div>

@@ -8,8 +8,6 @@ const emit = defineEmits<{ kapat: [] }>();
 const tus = (e: KeyboardEvent) => { if (e.key === "Escape" && props.acik) emit("kapat"); };
 onMounted(() => window.addEventListener("keydown", tus));
 onBeforeUnmount(() => window.removeEventListener("keydown", tus));
-// Pencere açıkken arkadaki sayfa kaymasın
-watch(() => props.acik, acik => { document.body.style.overflow = acik ? "hidden" : ""; });
 </script>
 
 <template>

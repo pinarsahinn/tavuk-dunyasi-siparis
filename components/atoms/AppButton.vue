@@ -15,7 +15,7 @@ defineEmits<{ click: [event: MouseEvent] }>();
 </script>
 
 <template>
-  <NuxtLink v-if="props.to" :to="props.to" class="buton" :class="[props.variant, props.size, { blok: props.block }]">
+  <NuxtLink v-if="props.to" :to="props.to" class="buton" :class="[props.variant, props.size, { blok: props.block }]" @click="$emit('click', $event)">
     <slot />
   </NuxtLink>
   <button

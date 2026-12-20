@@ -1,0 +1,8 @@
+{
+  // Nuxt kendi tip ayarlarını .nuxt/tsconfig.json içinde üretir, biz onu genişletiyoruz
+  "extends": "./.nuxt/tsconfig.json",
+  "compilerOptions": {
+    "strict": true,
+    "noImplicitAny": true
+  }
+}

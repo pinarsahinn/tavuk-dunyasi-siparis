@@ -49,7 +49,7 @@ export async function belgeYaz<T extends object>(k: Koleksiyon, id: string, veri
   const fb = firebaseBaglantisi();
   if (!fb) {
     const hepsi = yerelOku(k);
-    hepsi[id] = { ...veri };
+    hepsi[id] = { ...veri } as Record<string, unknown>;
     return yerelYaz(k, hepsi);
   }
   await setDoc(doc(fb.db, k, id), veri, { merge: true });
@@ -74,7 +74,7 @@ export async function kayitEkle<T extends object>(k: Koleksiyon, veri: T): Promi
   if (!fb) {
     const id = yeniId();
     const hepsi = yerelOku(k);
-    hepsi[id] = { ...veri };
+    hepsi[id] = { ...veri } as Record<string, unknown>;
     yerelYaz(k, hepsi);
     return id;
   }

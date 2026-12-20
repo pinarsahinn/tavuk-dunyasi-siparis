@@ -49,18 +49,19 @@ export function useFormValidation<T extends Record<string, unknown>>(
   form: T,
   kuralListesi: Partial<Record<keyof T, Kural[]>>
 ) {
-  const hatalar = reactive({} as Record<keyof T, string>);
+  // Alan adı → hata mesajı (hata yoksa o alan hiç yok)
+  const hatalar = reactive<Record<string, string>>({});
 
   /** Tek alanı kontrol eder (ör. alandan çıkınca: @blur) */
   function alanDogrula(alan: keyof T): boolean {
     for (const kural of kuralListesi[alan] ?? []) {
       const mesaj = kural(form[alan], form);
       if (mesaj) {
-        hatalar[alan] = mesaj;
+        hatalar[String(alan)] = mesaj;
         return false;
       }
     }
-    delete hatalar[alan];
+    delete hatalar[String(alan)];
     return true;
   }
 
@@ -74,7 +75,7 @@ export function useFormValidation<T extends Record<string, unknown>>(
   }
 
   function temizle() {
-    for (const k of Object.keys(hatalar)) delete hatalar[k as keyof T];
+    for (const k of Object.keys(hatalar)) delete hatalar[k];
   }
 
   return { hatalar, dogrula, alanDogrula, temizle };

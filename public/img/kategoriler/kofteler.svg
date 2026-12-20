@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Köfteler">
+  <rect width="400" height="300" rx="24" fill="#7A3B1E" opacity=".12"/>
+  <ellipse cx="200" cy="165" rx="130" ry="70" fill="#FFFFFF"/>
+  <g fill="#7A3B1E"><ellipse cx="150" cy="150" rx="30" ry="20"/><ellipse cx="205" cy="140" rx="30" ry="20"/><ellipse cx="255" cy="155" rx="30" ry="20"/></g><g fill="#3E8E41"><circle cx="175" cy="195" r="9"/><circle cx="230" cy="192" r="9"/></g>
+</svg>

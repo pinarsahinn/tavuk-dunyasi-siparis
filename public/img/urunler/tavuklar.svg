@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Yer tutucu ürün görseli">
+  <rect width="400" height="300" fill="#F7F1F4"/>
+  <ellipse cx="200" cy="170" rx="150" ry="80" fill="#FFFFFF" stroke="#E5DDE1" stroke-width="3"/>
+  <ellipse cx="200" cy="165" rx="115" ry="58" fill="#FAF7F8"/>
+  <ellipse cx="200" cy="150" rx="70" ry="38" fill="#C8741E"/><path d="M150 140 q50 -25 100 0" stroke="#8A4A10" stroke-width="6" fill="none"/><path d="M150 160 q50 -25 100 0" stroke="#8A4A10" stroke-width="6" fill="none"/><ellipse cx="200" cy="200" rx="60" ry="14" fill="#F5F0E1"/>
+</svg>

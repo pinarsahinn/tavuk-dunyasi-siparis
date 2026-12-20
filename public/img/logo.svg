@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 60" role="img" aria-label="Tavuk Dünyası Online Sipariş">
+  <circle cx="30" cy="30" r="24" fill="#96004B"/>
+  <path d="M20 34 q10 -18 20 0 q-10 8 -20 0z" fill="#FDFCFD"/>
+  <circle cx="34" cy="24" r="3" fill="#FF3C00"/>
+  <text x="64" y="30" font-family="Arial, sans-serif" font-weight="700" font-size="22" fill="#96004B">Tavuk Dünyası</text>
+  <text x="64" y="50" font-family="Arial, sans-serif" font-size="13" fill="#FF3C00">online sipariş</text>
+</svg>

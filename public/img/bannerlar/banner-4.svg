@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 450" role="img" aria-label="Çorba Mevsimi">
+  <rect width="1400" height="450" fill="#B3541E"/>
+  <circle cx="1120" cy="225" r="260" fill="#FFFFFF" opacity=".08"/>
+  <circle cx="1120" cy="225" r="170" fill="#FFFFFF" opacity=".12"/>
+  <ellipse cx="1120" cy="240" rx="150" ry="80" fill="#FFFFFF"/>
+  <ellipse cx="1120" cy="232" rx="95" ry="48" fill="#C8741E"/>
+  <text x="110" y="200" font-family="Arial, sans-serif" font-weight="700" font-size="88" fill="#FFFFFF">Çorba Mevsimi</text>
+  <text x="114" y="270" font-family="Arial, sans-serif" font-size="38" fill="#FFFFFF" opacity=".9">Sıcacık çorbalarda %10 indirim</text>
+</svg>

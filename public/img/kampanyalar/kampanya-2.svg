@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340" role="img" aria-label="Makarna Günleri">
+  <rect width="600" height="340" rx="24" fill="#96004B"/>
+  <circle cx="480" cy="170" r="120" fill="#FF3C00"/>
+  <text x="480" y="190" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="64" fill="#FFFFFF">%15</text>
+  <text x="40" y="150" font-family="Arial, sans-serif" font-weight="700" font-size="36" fill="#FFFFFF">Makarna Günleri</text>
+  <text x="40" y="195" font-family="Arial, sans-serif" font-size="20" fill="#FFFFFF" opacity=".85">İndirim fırsatı</text>
+</svg>

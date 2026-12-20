@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Çocuk Dünyası">
+  <rect width="400" height="300" rx="24" fill="#5B2A86" opacity=".12"/>
+  <ellipse cx="200" cy="165" rx="130" ry="70" fill="#FFFFFF"/>
+  <g fill="#F2C14E"><rect x="140" y="130" width="36" height="26" rx="10"/><rect x="185" y="125" width="36" height="26" rx="10"/><rect x="230" y="132" width="36" height="26" rx="10"/></g><polygon points="200,165 210,185 232,185 214,198 220,220 200,207 180,220 186,198 168,185 190,185" fill="#5B2A86"/>
+</svg>

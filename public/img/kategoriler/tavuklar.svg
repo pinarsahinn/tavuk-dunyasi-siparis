@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Tavuklar">
+  <rect width="400" height="300" rx="24" fill="#C8741E" opacity=".12"/>
+  <ellipse cx="200" cy="165" rx="130" ry="70" fill="#FFFFFF"/>
+  <ellipse cx="200" cy="150" rx="70" ry="38" fill="#C8741E"/><path d="M150 140 q50 -25 100 0" stroke="#8A4A10" stroke-width="6" fill="none"/><path d="M150 160 q50 -25 100 0" stroke="#8A4A10" stroke-width="6" fill="none"/><ellipse cx="200" cy="200" rx="60" ry="14" fill="#F5F0E1"/>
+</svg>

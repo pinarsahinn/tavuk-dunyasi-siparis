@@ -28,4 +28,12 @@ const { cikis } = useAuth();
 .avatar { width: 46px; height: 46px; border-radius: 50%; background: var(--bordo); color: #fff; display: grid; place-items: center; font-weight: 700; font-size: 20px; flex-shrink: 0; }
 nav { display: grid; gap: 4px; }
 .cikis { justify-self: start; }
+/* Tablet ve telefonda menü yatay şerit olur */
+@media (max-width: 1024px) {
+  .yan-menu { padding: 12px; gap: 10px; }
+  .kim { padding-bottom: 10px; }
+  nav { display: flex; overflow-x: auto; gap: 6px; scrollbar-width: none; }
+  nav :deep(.link) { white-space: nowrap; padding: 9px 12px; }
+  .cikis { display: none; }
+}
 </style>

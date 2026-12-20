@@ -14,9 +14,11 @@ const fiyat = computed(() => (urun.value?.price ?? 0) + (secilen.value?.extraPri
 
 async function ekle() {
   if (!urun.value) return;
-  const u = urun.value;
+  // Pencereyi kapatmadan ÖNCE seçimleri kopyala: kapatınca ürün sıfırlanıyor,
+  // "secilen" de onunla birlikte boşalır.
+  const u = urun.value, varyant = secilen.value, n = adet.value;
   ui.modalKapat();
-  await sepeteEkle(u, secilen.value, adet.value);
+  await sepeteEkle(u, varyant, n);
 }
 </script>
 

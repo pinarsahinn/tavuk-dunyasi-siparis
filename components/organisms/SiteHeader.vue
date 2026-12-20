@@ -48,7 +48,7 @@ const ui = useUiStore();
 .hesap { display: flex; align-items: center; gap: 6px; font-weight: 700; color: var(--bordo); padding: 0 10px; }
 .sepet { position: relative; }
 .rozet { position: absolute; top: -4px; right: -4px; }
-@media (max-width: 1024px) {
+@media (max-width: 768px) {
   .masaustu { display: none; }
 }
 @media (max-width: 640px) {

@@ -12,8 +12,8 @@ const ui = useUiStore();
 </template>
 
 <style scoped>
-.bildirimler { position: fixed; right: 20px; bottom: 20px; z-index: 200; display: flex; flex-direction: column; gap: 10px; align-items: flex-end; }
+.bildirimler { position: fixed; right: 20px; top: 84px; z-index: 200; display: flex; flex-direction: column; gap: 10px; align-items: flex-end; }
 .toast-enter-active, .toast-leave-active { transition: all 0.25s; }
 .toast-enter-from, .toast-leave-to { opacity: 0; transform: translateX(30px); }
-@media (max-width: 640px) { .bildirimler { left: 14px; right: 14px; bottom: 14px; align-items: stretch; } }
+@media (max-width: 640px) { .bildirimler { left: 14px; right: 14px; top: 70px; align-items: stretch; } }
 </style>

@@ -23,4 +23,5 @@ const deger = computed({ get: () => model.value, set: (v: string) => { model.val
 
 <style scoped>
 .siralama { min-width: 230px; }
+@media (max-width: 640px) { .siralama { min-width: 0; flex: 1; } }
 </style>

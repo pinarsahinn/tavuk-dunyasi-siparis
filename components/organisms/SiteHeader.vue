@@ -53,6 +53,8 @@ const ui = useUiStore();
 }
 @media (max-width: 640px) {
   .ic { flex-wrap: wrap; gap: 10px; }
+  .logo :deep(img) { height: 34px !important; }
+  .sag { gap: 6px; }
   .arama { order: 3; flex-basis: 100%; max-width: none; }
   .sag { margin-left: auto; }
   .hesap span { display: none; }

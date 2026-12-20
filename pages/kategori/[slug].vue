@@ -50,7 +50,7 @@ useSayfaSeo(() => kat.value?.data.name ?? "Kategori", () => kat.value?.data.desc
 .baslik-satiri { display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; flex-wrap: wrap; }
 .sayfa-basligi { margin-bottom: 4px; }
 .aciklama { margin: 0 0 18px; color: var(--yazi-soluk); }
-.araclar { display: flex; gap: 10px; align-items: center; margin-bottom: 18px; }
+.araclar { display: flex; gap: 10px; align-items: center; margin-bottom: 18px; max-width: 100%; }
 .duzen { display: grid; grid-template-columns: 240px 1fr; gap: 26px; align-items: start; }
 .masaustu-filtre { background: var(--kart); border-radius: var(--yaricap); padding: 20px; position: sticky; top: 96px; }
 .sonuc { margin: 0 0 12px; color: var(--yazi-soluk); font-size: 14px; }
@@ -61,4 +61,5 @@ useSayfaSeo(() => kat.value?.data.name ?? "Kategori", () => kat.value?.data.desc
   .masaustu-filtre { display: none; }
   .mobil-filtre { display: inline-flex; }
 }
+@media (max-width: 640px) { .araclar { width: 100%; } }
 </style>

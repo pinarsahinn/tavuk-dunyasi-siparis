@@ -72,6 +72,7 @@ function sorguyuOku(req: Request): ProductQuery {
     category: metin(q.category),
     brand: metin(q.brand),
     q: metin(q.q),
+    ids: metin(q.ids)?.split(",").map(Number).filter(n => Number.isInteger(n) && n > 0),
     minPrice: sayi(q.minPrice),
     maxPrice: sayi(q.maxPrice),
     sort: sort && (SIRALAMALAR as string[]).includes(sort) ? (sort as SortOption) : "onerilen",
@@ -91,6 +92,10 @@ function listele(kaynak: Product[], s: ProductQuery): PaginatedResponse<Product>
   if (s.brand) {
     const b = brands.find(x => x.slug === s.brand);
     liste = liste.filter(p => p.brandId === b?.id);
+  }
+  if (s.ids) {
+    const istenen = new Set(s.ids);
+    liste = liste.filter(p => istenen.has(p.id));
   }
   if (s.q) {
     const aranan = sade(s.q);

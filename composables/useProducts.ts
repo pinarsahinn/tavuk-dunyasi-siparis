@@ -49,11 +49,11 @@ export function useProducts() {
     $fetch<ApiResponse<{ name: string; slug: string; price: number }[]>>(url("/search/suggestions"), { query: { q } });
 
   /** Hesabım sayfalarında id listesiyle ürünleri getirir (favoriler) */
-  const tumUrunler = () =>
-    $fetch<PaginatedResponse<Product>>(url("/products"), { query: { limit: 48, page: 1 } });
+  const idIleUrunler = (ids: number[]) =>
+    $fetch<PaginatedResponse<Product>>(url("/products"), { query: { ids: ids.join(","), limit: 48 } });
 
   return {
     urunListesi, urun, benzerUrunler, kategori, kategoriler, marka, markalar,
-    kampanyalar, kampanya, bannerlar, subeler, aramaOnerileri, tumUrunler
+    kampanyalar, kampanya, bannerlar, subeler, aramaOnerileri, idIleUrunler
   };
 }

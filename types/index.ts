@@ -101,6 +101,8 @@ export interface ProductQuery {
   category?: string;
   brand?: string;
   q?: string;
+  /** Sadece bu id'lerdeki ürünler (favoriler sayfası için) */
+  ids?: number[];
   minPrice?: number;
   maxPrice?: number;
   sort?: SortOption;

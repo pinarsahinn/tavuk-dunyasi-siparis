@@ -20,6 +20,7 @@ function gonder() {
 function kapat() {
   model.value = "";
   acik.value = false;
+  (document.activeElement as HTMLElement | null)?.blur();
 }
 function sec(slug: string) {
   emit("sec", slug);
@@ -65,8 +66,8 @@ input { flex: 1; min-width: 0; height: 100%; border: 0; background: transparent;
 input::-webkit-search-cancel-button { display: none; }
 .kapat { border: 0; background: none; padding: 4px; display: grid; place-items: center; color: var(--yazi); }
 
-/* Açıkken: sola doğru 652px genişler (sağ kenar yerinde kalır) */
-.genis { position: absolute; right: 0; top: 0; width: min(652px, calc(100vw - 32px)); z-index: 60; }
+/* Açıkken: kutuyu saran alan (SiteHeader) logoya kadar genişler, kutu da onu doldurur */
+.genis { width: 100%; z-index: 60; }
 .liste { border-radius: 22px 22px 0 0; }
 
 .sonuclar {
@@ -87,7 +88,6 @@ input::-webkit-search-cancel-button { display: none; }
 
 @media (max-width: 640px) {
   .arama { width: 100%; }
-  .genis { position: relative; width: 100%; }
   .satir { padding: 12px 16px; }
   .satir img { width: 90px; height: 57px; }
   .yazi strong { font-size: 17px; line-height: 22px; }

@@ -139,6 +139,12 @@ Her kayıtta şunlar yazıyor: ne istendi, yapay zeka ne üretti, nasıl kontrol
   - Fare üstüne gelince kart hafifçe büyüyor.
 - **Çıktı:** Gerçek sitenin CSS kuralları tarayıcıda okunup aynı kırılımlar uygulandı (`ProductCard.vue`, `main.css`).
 - **Kontrol:** 1280, 1440 ve 375 genişlikte iki site yan yana ölçüldü. Kartların konumu ve boyutu aynı çıktı (örneğin 1280'de ikisi de 554×500).
+
+### 21. Arama kutusu taşması — 22.12.2026
+- **İstek:** Öğrenci açılan arama kutusunun kesik göründüğünü, gerçek sitedeki gibi olmadığını söyledi.
+- **Yapay zekânın hatası:** Kutu açılınca her ekranda sabit 652px'e genişliyordu. Dar ekranda logonun üstüne biniyor ve solda ekranın dışına taşıyordu. Yapay zekâ sadece geniş ekranda denemişti.
+- **Çıktı:** Gerçek sitedeki gibi, kutu açılınca en fazla 652px genişliyor ama logonun yanında duruyor. Çarpıya basınca kutu eski boyutuna dönüyor.
+- **Kontrol:** 1000 ve 1280 genişlikte denendi.
 ---
 
 ## Benim (öğrencinin) yaptıklarım

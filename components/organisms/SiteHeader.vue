@@ -51,7 +51,10 @@ const anaSayfa = computed(() => route.path === "/");
 .logo { flex-shrink: 0; display: block; }
 .logo :deep(img) { width: 140px !important; height: 74px !important; object-fit: contain; }
 /* Arama kutusu sağa yaslı; açılınca sola doğru genişler (SearchBar içinde) */
-.arama-yeri { position: relative; width: 250px; height: 44px; margin-left: auto; }
+.arama-yeri { position: relative; flex: 0 1 250px; min-width: 0; height: 44px; margin-left: auto; transition: flex-basis 0.2s; }
+/* Arama kutusuna tıklanınca gerçek sitedeki gibi sola doğru en fazla 652px genişler,
+   ama logonun üstüne binmez (boşluk kadar büyür) */
+.arama-yeri:focus-within { flex-basis: 652px; }
 .sag { display: flex; align-items: center; gap: 8px; }
 .hesap { display: flex; align-items: center; gap: 6px; font-family: var(--font-baslik); font-weight: 700; font-size: 20px; color: #fff; padding: 0 10px; }
 .sag .giris, .sag .uye { height: 48px; padding: 5px 34px; font-size: 20px; }
@@ -75,7 +78,7 @@ const anaSayfa = computed(() => route.path === "/");
   .ic { flex-wrap: wrap; gap: 10px; padding: 10px 14px; }
   .logo :deep(img) { width: 88px !important; height: 46px !important; }
   .sag { gap: 6px; margin-left: auto; }
-  .arama-yeri { order: 3; flex-basis: 100%; width: 100%; margin-left: 0; }
+  .arama-yeri, .arama-yeri:focus-within { order: 3; flex-basis: 100%; width: 100%; margin-left: 0; }
   .hesap span { display: none; }
   .sag .sepet, .sag .hamburger { width: 44px; height: 44px; }
 }

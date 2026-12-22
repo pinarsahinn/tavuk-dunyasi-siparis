@@ -203,7 +203,7 @@ Hatalar tek biçimde döner: `{ "success": false, "error": { "code": "NOT_FOUND"
 - Demo modunda "Şifremi unuttum" e-posta göndermez; sadece başarı ekranı gösterir. Gerçek e-posta Firebase bağlıyken gider.
 - Sipariş durumu "Alındı" olarak kalır; hazırlanıyor/yolda adımlarını ilerletecek bir yönetim paneli yok.
 - Gerçek ödeme yok; kart formu yalnızca doğrulama içindir.
-- Gerçek sitede 86 ürün var, gereksinim en az 100 ürün istiyor. Aradaki 14 ürün bizim eklediğimiz "… Menü" ürünleridir (ör. "Peynirlim Menü" = Peynirlim tabağı + içecek) ve o yemeğin fotoğrafını kullanır. Sitenin özel yazı tipi (Baton) lisanslı olduğu için kopyalanmadı; yerine benzer, dar ve kalın bir sistem yazı tipi (Avenir Next Condensed / Arial Narrow) kullanılır.
+- Gerçek sitede 86 ürün var, gereksinim en az 100 ürün istiyor. Aradaki 14 ürün bizim eklediğimiz "… Menü" ürünleridir (ör. "Peynirlim Menü" = Peynirlim tabağı + içecek) ve o yemeğin fotoğrafını kullanır. Gerçek sitede filtre, sıralama, favori ve hızlı bakış yok; hoca belgede istediği için var ama göze batmasın diye kategori sayfasında "Filtrele / Sırala" butonunun açtığı çekmecede ve ürün kartında fare üstüne gelince çıkan düğmelerde duruyor. Sitenin özel yazı tipi (Baton) lisanslı olduğu için kopyalanmadı; yerine benzer, dar ve kalın bir sistem yazı tipi (Avenir Next Condensed / Arial Narrow) kullanılır.
 - `npm run generate` için API'nin çalışıyor olması gerekir.
 - Favoriler sayfası en fazla 48 ürünü listeler (API sayfa sınırı).
 - İletişim formu bir yere gönderilmez.

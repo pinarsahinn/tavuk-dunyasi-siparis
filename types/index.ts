@@ -39,6 +39,9 @@ export interface ProductVariant {
   extraPrice: number;
 }
 
+/** Ürün kartındaki etiket türü */
+export type ProductBadge = "yeni" | "populer";
+
 /** Ürün */
 export interface Product {
   id: number;
@@ -58,6 +61,8 @@ export interface Product {
   calories: number;
   isNew: boolean;
   isPopular: boolean;
+  /** Kartın sağ üstündeki turuncu etiket; yoksa null */
+  badge: ProductBadge | null;
   tags: string[];
 }
 

@@ -1,4 +1,7 @@
-<!-- MOLECULE: ürün kartı (sitedeki gibi: görsel, ad, açıklama, turuncu fiyat, "Sepete Ekle").
+<!-- MOLECULE: ürün kartı (gerçek sitedeki gibi: büyük görsel, ad, açıklama, turuncu fiyat, "Sepete Ekle").
+     Sağ üstte turuncu etiket ("yeni" / "popüler") sadece gerçek sitede etiketi olan ürünlerde çıkar.
+     Favori ve hızlı bakış düğmeleri gerçek sitede yok; hocanın belgesi istediği için duruyorlar,
+     ama sadece fare kartın üstüne gelince görünürler.
      Store'a dokunmaz: favori durumu prop ile gelir, tıklamalar emit ile bildirilir.
      Kullanım: <ProductCard :urun="u" :favori="fav.favoriMi(u.id)" @sepete-ekle="..." @favori="..." @hizli-bak="..." /> -->
 <script setup lang="ts">
@@ -6,17 +9,16 @@ import type { Product } from "~/types";
 
 const props = withDefaults(defineProps<{ urun: Product; favori?: boolean }>(), { favori: false });
 const emit = defineEmits<{ "sepete-ekle": [urun: Product]; favori: [urun: Product]; "hizli-bak": [urun: Product] }>();
+
+const etiketYazisi = computed(() => (props.urun.badge === "populer" ? "popüler" : props.urun.badge));
 </script>
 
 <template>
   <article class="kart">
-    <NuxtLink :to="`/urun/${props.urun.slug}`" class="gorsel-link" :aria-label="props.urun.name">
-      <AppImage :src="props.urun.images[0] ?? ''" :alt="props.urun.name" />
-      <div class="etiketler">
-        <AppTag v-if="props.urun.isNew" tur="yeni">yeni</AppTag>
-        <AppTag v-if="props.urun.oldPrice" tur="indirim">indirim</AppTag>
-      </div>
-    </NuxtLink>
+    <div v-if="etiketYazisi" class="rozet">
+      <img src="/img/rozet.svg" width="90" height="64" alt="">
+      <span>{{ etiketYazisi }}</span>
+    </div>
     <div class="ust-butonlar">
       <AppIconButton :etiket="props.favori ? 'Favorilerden çıkar' : 'Favorilere ekle'" :aktif="props.favori" @click="emit('favori', props.urun)">
         <AppIcon :name="props.favori ? 'kalp-dolu' : 'kalp'" :size="20" />
@@ -25,30 +27,45 @@ const emit = defineEmits<{ "sepete-ekle": [urun: Product]; favori: [urun: Produc
         <AppIcon name="goz" :size="20" />
       </AppIconButton>
     </div>
-    <div class="govde">
-      <NuxtLink :to="`/urun/${props.urun.slug}`"><h3 class="ad">{{ props.urun.name }}</h3></NuxtLink>
+    <NuxtLink :to="`/urun/${props.urun.slug}`" class="ust">
+      <AppImage :src="props.urun.images[0] ?? ''" :alt="props.urun.name" oran="392/238" />
+      <h3 class="ad">{{ props.urun.name }}</h3>
       <p class="aciklama">{{ props.urun.description }}</p>
-      <div class="puan"><AppRating :value="props.urun.rating" :boyut="14" /> <span>({{ props.urun.reviewCount }})</span></div>
-    </div>
+    </NuxtLink>
     <div class="alt">
-      <ProductPrice :fiyat="props.urun.price" :eski-fiyat="props.urun.oldPrice" />
-      <AppButton size="kucuk" @click="emit('sepete-ekle', props.urun)">Sepete Ekle <AppIcon name="arti" :size="18" /></AppButton>
+      <ProductPrice :fiyat="props.urun.price" :eski-fiyat="props.urun.oldPrice" boyut="buyuk" />
+      <AppButton class="sepete" @click="emit('sepete-ekle', props.urun)">Sepete Ekle <AppIcon name="arti" :size="22" /></AppButton>
     </div>
   </article>
 </template>
 
 <style scoped>
+/* Ölçüler gerçek sitedeki karttan alındı: 16px iç boşluk, 16px köşe, hafif gölge */
 .kart {
-  position: relative; display: flex; flex-direction: column; background: var(--kart); border-radius: var(--yaricap);
-  overflow: hidden; transition: box-shadow 0.2s, transform 0.2s;
+  position: relative; display: flex; flex-direction: column; gap: 16px;
+  background: var(--kart); border-radius: 16px; padding: 16px; box-shadow: 1px 1px 7px #f1f1f1;
 }
-.kart:hover { box-shadow: var(--golge); transform: translateY(-2px); }
-.gorsel-link { position: relative; display: block; }
-.etiketler { position: absolute; top: 12px; left: 12px; display: flex; gap: 6px; }
-.ust-butonlar { position: absolute; top: 12px; right: 12px; display: flex; flex-direction: column; gap: 8px; }
-.govde { padding: 16px 18px 0; flex: 1; }
-.ad { font-size: 21px; line-height: 1.2; }
-.aciklama { color: var(--bordo); font-size: 13.5px; margin: 6px 0 8px; line-height: 1.4; }
-.puan { display: flex; align-items: center; gap: 6px; font-size: 12px; color: var(--yazi-soluk); }
-.alt { display: flex; align-items: flex-end; justify-content: space-between; gap: 10px; padding: 14px 18px 18px; }
+.ust { display: block; flex: 1; }
+.ust :deep(.gorsel) { background: transparent; margin-bottom: 16px; }
+.ust :deep(img) { object-fit: contain; }
+.ad { font-size: 22px; line-height: 28px; color: var(--bordo); margin: 0 0 8px; }
+.aciklama { color: var(--bordo); font-size: 16px; line-height: 24px; margin: 0; }
+.alt { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.alt .sepete { height: 48px; padding: 0 20px; font-size: 18px; }
+
+/* Turuncu etiket: kartın sağ kenarından 8px taşar (gerçek sitedeki kıvrım) */
+.rozet { position: absolute; top: 16px; right: -8px; width: 90px; height: 64px; z-index: 2; pointer-events: none; }
+.rozet img { display: block; }
+.rozet span {
+  position: absolute; top: 19px; left: 6px; right: 8px; text-align: center;
+  color: #fff; font-family: Georgia, "Times New Roman", serif; font-style: italic; font-weight: 700; font-size: 19px; letter-spacing: 0.3px;
+}
+
+/* Favori ve hızlı bakış: sadece fare üstündeyken (veya klavyeyle odaklanınca) görünür */
+.ust-butonlar {
+  position: absolute; top: 24px; left: 24px; z-index: 2; display: flex; flex-direction: column; gap: 8px;
+  opacity: 0; transition: opacity 0.15s;
+}
+.kart:hover .ust-butonlar, .kart:focus-within .ust-butonlar { opacity: 1; }
+@media (hover: none) { .ust-butonlar { display: none; } }
 </style>

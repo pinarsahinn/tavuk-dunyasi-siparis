@@ -13,10 +13,12 @@ const props = withDefaults(defineProps<{ kategori: Category; aktif?: boolean }>(
 </template>
 
 <style scoped>
-.kategori { display: flex; flex-direction: column; align-items: center; gap: 10px; padding: 6px 4px; border-radius: 14px; transition: transform 0.15s; }
+.kategori { display: flex; flex-direction: column; align-items: center; gap: 10px; padding: 6px 4px; transition: transform 0.15s; }
+/* Seçili kategorinin altındaki kırmızı çizgi (gerçek sitede 4px, #B40000) */
+.kategori::after { content: ""; width: 140px; max-width: 80%; height: 4px; border-radius: 4px; margin-top: 2px; background: transparent; }
+.secili::after { background: #b40000; }
 .kategori:hover { transform: translateY(-3px); }
 img { width: 174px; max-width: 100%; height: 70px; object-fit: contain; }
-.ad { font-family: var(--font-baslik); font-weight: 700; font-size: 20px; color: var(--yazi); white-space: nowrap; }
-.secili .ad { color: var(--bordo); text-decoration: underline; text-underline-offset: 6px; }
+.ad { font-family: var(--font-baslik); font-weight: 700; font-size: 22px; line-height: 28px; color: var(--yazi); white-space: nowrap; }
 @media (max-width: 640px) { img { width: 120px; height: 48px; } .ad { font-size: 16px; } }
 </style>

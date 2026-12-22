@@ -8,7 +8,7 @@ const props = defineProps<{ items: { ad: string; link?: string }[] }>();
   <nav class="yol" aria-label="Bulunduğunuz yer">
     <NuxtLink to="/">Ana Sayfa</NuxtLink>
     <template v-for="(item, i) in props.items" :key="i">
-      <AppIcon name="sag" :size="14" />
+      <span class="ayrac" aria-hidden="true">/</span>
       <NuxtLink v-if="item.link" :to="item.link">{{ item.ad }}</NuxtLink>
       <span v-else aria-current="page">{{ item.ad }}</span>
     </template>
@@ -16,7 +16,8 @@ const props = defineProps<{ items: { ad: string; link?: string }[] }>();
 </template>
 
 <style scoped>
-.yol { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-size: 13px; color: var(--yazi-soluk); padding: 18px 0 0; }
-a:hover { color: var(--bordo); text-decoration: underline; }
-span { color: var(--bordo); font-weight: 600; }
+/* Gerçek sitedeki gibi: dar kalın yazı, 20px, bordo, araya "/" */
+.yol { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding: 24px 0 0;
+  font-family: var(--font-baslik); font-weight: 700; font-size: 20px; color: var(--bordo); }
+a:hover { text-decoration: underline; }
 </style>

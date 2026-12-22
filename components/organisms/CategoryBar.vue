@@ -1,42 +1,58 @@
-<!-- ORGANISM: kategori şeridi (gerçek sitedeki gibi beyaz zemin, tabak resimleri, iki yanda oklar).
-     Kategoriler catalog store'dan gelir (app.vue'da bir kere yüklenir).
-     Ana sayfada slider'ın altında, kategori sayfasında başlığın altında kullanılır. -->
+<!-- ORGANISM: tabak resimli kategori şeridi (gerçek sitedeki gibi).
+     Geniş ekranda 6 kategori görünür; oklar ve alttaki noktalar şeridi kaydırır.
+     Seçili kategorinin altında kırmızı çizgi olur (CategoryCard içinde). -->
 <script setup lang="ts">
 const catalog = useCatalogStore();
 const route = useRoute();
 const serit = ref<HTMLElement | null>(null);
+/** Şeritte en solda görünen kategorinin sırası (aktif nokta) */
+const ilkGorunen = ref(0);
 
-// Oklar şeridi görünen genişlik kadar kaydırır
-const kaydir = (yon: 1 | -1) => {
-  const el = serit.value;
-  if (el) el.scrollBy({ left: yon * el.clientWidth * 0.8, behavior: "smooth" });
-};
+const ogeGenisligi = () => (serit.value?.firstElementChild as HTMLElement | null)?.offsetWidth ?? 1;
+
+// Oklar şeridi bir kategori kadar kaydırır
+const kaydir = (yon: 1 | -1) => serit.value?.scrollBy({ left: yon * ogeGenisligi(), behavior: "smooth" });
+// Noktaya basınca o kategori en sola gelir
+const git = (i: number) => serit.value?.scrollTo({ left: i * ogeGenisligi(), behavior: "smooth" });
+// Kaydırıldıkça hangi noktanın koyu olacağını hesapla
+const kaydirildi = () => { if (serit.value) ilkGorunen.value = Math.round(serit.value.scrollLeft / ogeGenisligi()); };
 </script>
 
 <template>
   <nav class="kategori-seridi" aria-label="Kategoriler">
     <div class="kapsayici ic">
       <button type="button" class="ok" aria-label="Önceki kategoriler" @click="kaydir(-1)"><AppIcon name="sol" :size="34" /></button>
-      <ul ref="serit">
+      <ul ref="serit" @scroll.passive="kaydirildi">
         <li v-for="k in catalog.categories" :key="k.id">
           <CategoryCard :kategori="k" :aktif="route.path === `/kategori/${k.slug}`" />
         </li>
       </ul>
       <button type="button" class="ok" aria-label="Sonraki kategoriler" @click="kaydir(1)"><AppIcon name="sag" :size="34" /></button>
     </div>
+    <div class="noktalar">
+      <button
+        v-for="(k, i) in catalog.categories" :key="k.id" type="button"
+        :class="{ aktif: i === ilkGorunen }" :aria-label="`${k.name} kategorisine kaydır`" @click="git(i)"
+      />
+    </div>
   </nav>
 </template>
 
 <style scoped>
-.kategori-seridi { background: var(--kart); padding: 26px 0 22px; }
+.kategori-seridi { background: var(--kart); padding: 26px 0 0; }
 .ic { display: flex; align-items: center; gap: 8px; }
 ul {
-  flex: 1; display: flex; gap: 12px; list-style: none; margin: 0; padding: 0;
+  flex: 1; display: flex; list-style: none; margin: 0; padding: 0;
   overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none;
 }
 ul::-webkit-scrollbar { display: none; }
-li { flex: 0 0 calc((100% - 4 * 12px) / 5); scroll-snap-align: start; }
+li { flex: 0 0 calc(100% / 6); scroll-snap-align: start; }
 .ok { flex-shrink: 0; width: 40px; height: 40px; border: 0; background: none; color: var(--bordo); display: grid; place-items: center; }
-@media (max-width: 1024px) { li { flex-basis: calc((100% - 3 * 12px) / 4); } }
-@media (max-width: 640px) { li { flex-basis: calc((100% - 2 * 12px) / 3); } .ok { width: 28px; } .kategori-seridi { padding: 16px 0; } }
+/* Şeridin altındaki noktalar (gerçek sitede gri zeminin üstünde) */
+.noktalar { display: flex; justify-content: center; gap: 0; padding: 14px 0 4px; background: var(--zemin); }
+.noktalar button { width: 20px; height: 20px; padding: 6px; border: 0; background: none; }
+.noktalar button::before { content: ""; display: block; width: 8px; height: 8px; border-radius: 50%; background: #c9c5c8; }
+.noktalar button.aktif::before { background: var(--yazi); }
+@media (max-width: 1024px) { li { flex-basis: calc(100% / 4); } }
+@media (max-width: 640px) { li { flex-basis: calc(100% / 3); } .ok { width: 28px; } .kategori-seridi { padding-top: 16px; } }
 </style>

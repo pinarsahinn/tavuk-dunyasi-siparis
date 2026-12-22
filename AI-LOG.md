@@ -107,6 +107,16 @@ Her kayıtta şunlar yazıyor: ne istendi, yapay zeka ne üretti, nasıl kontrol
   - Footer iki banttan oluşuyor. Üstte bordo bant var: solda "En Sevilen" resmi, ortada büyük harfli linkler. Altta koyu bordo bant var: telif yazısı, telefon ve sosyal medya ikonları.
 - **Kasıtlı fark:** Gerçek sitenin sağ köşesindeki ETBİS karekodu bir şirkete ait resmî kayıt olduğu için kopyalanmadı. Yerine "eğitim projesidir" notu konuldu.
 - **Kontrol:** Tip kontrolü geçti. Masaüstünde ve telefonda bakıldı. Kırık resim yok.
+
+### 18. Kategori sayfası ve ürün kartları — 22.12.2026
+- **İstek:** Öğrenci iki siteyi yan yana koyup farkları buldu: kategori şeridi farklı, kartlarda göz ikonu var, kart ve buton boyutları farklı, "yeni" etiketi farklı görünüyor ve yeni olmayan ürünlerde de çıkıyor (rastgele verilmiş), gerçek sitede "Önerilen" kutusu ve soldaki kategori kutusu yok.
+- **Öğrencinin yakaladığı hata:** "yeni" etiketleri veri betiğinde rastgele dağıtılmıştı. Yapay zekâ bunu fark etmemişti.
+- **Çıktı:**
+  - Gerçek sitedeki 4 "yeni" ve 5 "popüler" etiketi tek tek bakılarak veriye yazıldı; rastgele etiket ve rastgele indirimler kaldırıldı. Yeni tip: `ProductBadge`.
+  - Kart ölçüleri gerçek siteden alındı (3 sütun, 16px boşluk, 22px ad, 42px fiyat, 48px buton); etiket gerçek sitedeki turuncu kıvrımlı şekilde.
+  - Kategori şeridi 6'lı oldu; seçilinin altında kırmızı çizgi, altında noktalar var.
+  - Soldaki filtre kutusu ve "Önerilen" kutusu kaldırıldı. Hocanın istediği filtre ve sıralama, "Filtrele / Sırala" butonunun açtığı çekmeceye taşındı. Kalp ve göz düğmeleri sadece fare kartın üstüne gelince görünüyor.
+- **Kontrol:** Tip kontrolü geçti. Masaüstü (1440px, 1280px) ve telefonda (375px) bakıldı, çekmece açılıyor, konsolda hata yok.
 ---
 
 ## Benim (öğrencinin) yaptıklarım

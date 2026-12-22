@@ -22,7 +22,7 @@
   --yaricap: 16px;
   --font-baslik: "Avenir Next Condensed", "Arial Narrow", "Roboto Condensed", "Helvetica Neue", Arial, sans-serif;
   --font-govde: "Helvetica Neue", Arial, system-ui, sans-serif;
-  --genislik: 1200px;
+  --genislik: 1320px;
 }
 
 *, *::before, *::after { box-sizing: border-box; }
@@ -48,7 +48,8 @@ h1, h2, h3, h4 { font-family: var(--font-baslik); font-weight: 700; margin: 0; c
 }
 
 /* Ürün kartları ızgarası: masaüstü 3-4, tablet 2, mobil 1 sütun */
-.urun-izgarasi { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 22px; }
+/* Gerçek sitedeki gibi geniş ekranda 3 sütun, kartlar arası 24px */
+.urun-izgarasi { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 24px; }
 
 /* Sayfa geçişi (nuxt.config.ts → pageTransition) */
 .sayfa-enter-active, .sayfa-leave-active { transition: opacity 0.18s ease; }

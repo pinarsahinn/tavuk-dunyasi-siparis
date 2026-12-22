@@ -5,7 +5,7 @@
     "name": "Churros Patates'i Abartıyoruz Menüsü",
     "description": "Tavuk tabağı, churros patates ve kutu içecek bir arada.",
     "price": 765,
-    "oldPrice": 920,
+    "oldPrice": null,
     "categoryId": 1,
     "brandId": 1,
     "images": [
@@ -33,14 +33,14 @@
         "extraPrice": 10
       }
     ],
-    "rating": 4.3,
-    "reviewCount": 181,
+    "rating": 3.6,
+    "reviewCount": 130,
     "calories": 1450,
-    "isNew": true,
+    "isNew": false,
+    "badge": null,
     "isPopular": true,
     "tags": [
-      "menüler",
-      "indirim"
+      "menüler"
     ]
   },
   {
@@ -77,10 +77,11 @@
         "extraPrice": 10
       }
     ],
-    "rating": 3.9,
-    "reviewCount": 239,
+    "rating": 4.6,
+    "reviewCount": 68,
     "calories": 2600,
-    "isNew": true,
+    "isNew": false,
+    "badge": null,
     "isPopular": true,
     "tags": [
       "menüler"
@@ -120,10 +121,11 @@
         "extraPrice": 10
       }
     ],
-    "rating": 4,
-    "reviewCount": 30,
+    "rating": 4.1,
+    "reviewCount": 52,
     "calories": 3500,
     "isNew": false,
+    "badge": null,
     "isPopular": false,
     "tags": [
       "menüler"
@@ -163,10 +165,11 @@
         "extraPrice": 10
       }
     ],
-    "rating": 4.9,
-    "reviewCount": 113,
+    "rating": 5,
+    "reviewCount": 127,
     "calories": 4800,
     "isNew": false,
+    "badge": null,
     "isPopular": true,
     "tags": [
       "menüler"
@@ -206,10 +209,11 @@
         "extraPrice": 10
       }
     ],
-    "rating": 3.9,
-    "reviewCount": 50,
+    "rating": 4.3,
+    "reviewCount": 66,
     "calories": 2300,
     "isNew": false,
+    "badge": null,
     "isPopular": true,
     "tags": [
       "menüler"
@@ -250,9 +254,10 @@
       }
     ],
     "rating": 3.7,
-    "reviewCount": 198,
+    "reviewCount": 200,
     "calories": 1200,
     "isNew": false,
+    "badge": null,
     "isPopular": false,
     "tags": [
       "menüler"
@@ -292,10 +297,11 @@
         "extraPrice": 10
       }
     ],
-    "rating": 4.8,
-    "reviewCount": 181,
+    "rating": 4.9,
+    "reviewCount": 113,
     "calories": 2900,
     "isNew": false,
+    "badge": null,
     "isPopular": false,
     "tags": [
       "menüler"
@@ -307,7 +313,7 @@
     "name": "Mucidinden Menü",
     "description": "Mucidinden soslu tavuk, yanında içecek.",
     "price": 590,
-    "oldPrice": 710,
+    "oldPrice": null,
     "categoryId": 1,
     "brandId": 1,
     "images": [
@@ -335,14 +341,14 @@
         "extraPrice": 10
       }
     ],
-    "rating": 4.4,
-    "reviewCount": 36,
+    "rating": 3.9,
+    "reviewCount": 64,
     "calories": 1250,
     "isNew": false,
+    "badge": null,
     "isPopular": false,
     "tags": [
-      "menüler",
-      "indirim"
+      "menüler"
     ]
   },
   {
@@ -379,10 +385,11 @@
         "extraPrice": 10
       }
     ],
-    "rating": 4.3,
-    "reviewCount": 118,
+    "rating": 3.9,
+    "reviewCount": 82,
     "calories": 1350,
     "isNew": false,
+    "badge": null,
     "isPopular": false,
     "tags": [
       "menüler"
@@ -422,10 +429,11 @@
         "extraPrice": 10
       }
     ],
-    "rating": 3.9,
-    "reviewCount": 7,
+    "rating": 3.7,
+    "reviewCount": 198,
     "calories": 1300,
     "isNew": false,
+    "badge": null,
     "isPopular": false,
     "tags": [
       "menüler"
@@ -437,7 +445,7 @@
     "name": "Çocuk Dünyası Menüleri Lipton Ice Tea ile",
     "description": "Minik tavuk tabağı, oyuncak ve Lipton Ice Tea.",
     "price": 340,
-    "oldPrice": 410,
+    "oldPrice": null,
     "categoryId": 1,
     "brandId": 1,
     "images": [
@@ -465,14 +473,14 @@
         "extraPrice": 10
       }
     ],
-    "rating": 5,
-    "reviewCount": 224,
+    "rating": 4.3,
+    "reviewCount": 207,
     "calories": 720,
     "isNew": false,
+    "badge": null,
     "isPopular": false,
     "tags": [
-      "menüler",
-      "indirim"
+      "menüler"
     ]
   },
   {
@@ -509,10 +517,11 @@
         "extraPrice": 10
       }
     ],
-    "rating": 4.4,
-    "reviewCount": 189,
+    "rating": 4.6,
+    "reviewCount": 23,
     "calories": 700,
     "isNew": false,
+    "badge": null,
     "isPopular": false,
     "tags": [
       "menüler"
@@ -552,10 +561,11 @@
         "extraPrice": 10
       }
     ],
-    "rating": 4.1,
-    "reviewCount": 95,
+    "rating": 4.4,
+    "reviewCount": 36,
     "calories": 1050,
     "isNew": false,
+    "badge": null,
     "isPopular": false,
     "tags": [
       "menüler"
@@ -595,10 +605,11 @@
         "extraPrice": 10
       }
     ],
-    "rating": 4.1,
-    "reviewCount": 158,
+    "rating": 4.8,
+    "reviewCount": 116,
     "calories": 1140,
     "isNew": false,
+    "badge": null,
     "isPopular": false,
     "tags": [
       "menüler"
@@ -638,10 +649,11 @@
         "extraPrice": 10
       }
     ],
-    "rating": 3.7,
-    "reviewCount": 131,
+    "rating": 4.3,
+    "reviewCount": 113,
     "calories": 1090,
     "isNew": false,
+    "badge": null,
     "isPopular": false,
     "tags": [
       "menüler"
@@ -653,7 +665,7 @@
     "name": "Kekiklim Menü",
     "description": "Kekiklim tabağı ve kutu içecek.",
     "price": 585,
-    "oldPrice": 700,
+    "oldPrice": null,
     "categoryId": 1,
     "brandId": 1,
     "images": [
@@ -681,14 +693,14 @@
         "extraPrice": 10
       }
     ],
-    "rating": 4.2,
-    "reviewCount": 84,
+    "rating": 3.9,
+    "reviewCount": 7,
     "calories": 1030,
     "isNew": false,
+    "badge": null,
     "isPopular": false,
     "tags": [
-      "menüler",
-      "indirim"
+      "menüler"
     ]
   },
   {
@@ -725,10 +737,11 @@
         "extraPrice": 10
       }
     ],
-    "rating": 3.7,
-    "reviewCount": 241,
+    "rating": 3.6,
+    "reviewCount": 243,
     "calories": 1180,
     "isNew": false,
+    "badge": null,
     "isPopular": false,
     "tags": [
       "menüler"
@@ -768,10 +781,11 @@
         "extraPrice": 10
       }
     ],
-    "rating": 3.7,
-    "reviewCount": 243,
+    "rating": 4.9,
+    "reviewCount": 193,
     "calories": 1110,
     "isNew": false,
+    "badge": null,
     "isPopular": false,
     "tags": [
       "menüler"
@@ -811,10 +825,11 @@
         "extraPrice": 10
       }
     ],
-    "rating": 4.6,
-    "reviewCount": 49,
+    "rating": 4.4,
+    "reviewCount": 189,
     "calories": 1060,
     "isNew": false,
+    "badge": null,
     "isPopular": false,
     "tags": [
       "menüler"
@@ -854,10 +869,11 @@
         "extraPrice": 10
       }
     ],
-    "rating": 5,
-    "reviewCount": 50,
+    "rating": 4.5,
+    "reviewCount": 87,
     "calories": 1120,
     "isNew": false,
+    "badge": null,
     "isPopular": false,
     "tags": [
       "menüler"
@@ -897,10 +913,11 @@
         "extraPrice": 10
       }
     ],
-    "rating": 4.2,
-    "reviewCount": 110,
+    "rating": 4.1,
+    "reviewCount": 69,
     "calories": 1070,
     "isNew": false,
+    "badge": null,
     "isPopular": false,
     "tags": [
       "menüler"
@@ -940,10 +957,11 @@
         "extraPrice": 10
       }
     ],
-    "rating": 3.8,
-    "reviewCount": 199,
+    "rating": 4.1,
+    "reviewCount": 158,
     "calories": 1130,
     "isNew": false,
+    "badge": null,
     "isPopular": false,
     "tags": [
       "menüler"
@@ -983,10 +1001,11 @@
         "extraPrice": 10
       }
     ],
-    "rating": 3.7,
-    "reviewCount": 12,
+    "rating": 4.1,
+    "reviewCount": 17,
     "calories": 1250,
     "isNew": false,
+    "badge": null,
     "isPopular": false,
     "tags": [
       "menüler"
@@ -998,7 +1017,7 @@
     "name": "Kendini Beğenmiş Köfte Menü",
     "description": "Kendini Beğenmiş Köfte tabağı ve kutu içecek.",
     "price": 625,
-    "oldPrice": 750,
+    "oldPrice": null,
     "categoryId": 1,
     "brandId": 1,
     "images": [
@@ -1026,14 +1045,14 @@
         "extraPrice": 10
       }
     ],
-    "rating": 4.5,
-    "reviewCount": 96,
+    "rating": 4.3,
+    "reviewCount": 42,
     "calories": 1290,
     "isNew": false,
+    "badge": null,
     "isPopular": false,
     "tags": [
-      "menüler",
-      "indirim"
+      "menüler"
     ]
   },
   {
@@ -1070,10 +1089,11 @@
         "extraPrice": 10
       }
     ],
-    "rating": 4.3,
-    "reviewCount": 130,
+    "rating": 4.2,
+    "reviewCount": 84,
     "calories": 1180,
     "isNew": false,
+    "badge": null,
     "isPopular": false,
     "tags": [
       "menüler"
@@ -1085,7 +1105,7 @@
     "name": "Penne Napoliten Menü",
     "description": "Penne Napoliten ve kutu içecek.",
     "price": 540,
-    "oldPrice": 650,
+    "oldPrice": null,
     "categoryId": 1,
     "brandId": 2,
     "images": [
@@ -1113,14 +1133,14 @@
         "extraPrice": 10
       }
     ],
-    "rating": 5,
-    "reviewCount": 88,
+    "rating": 3.9,
+    "reviewCount": 20,
     "calories": 1080,
     "isNew": false,
+    "badge": null,
     "isPopular": false,
     "tags": [
-      "menüler",
-      "indirim"
+      "menüler"
     ]
   },
   {
@@ -1152,10 +1172,11 @@
         "extraPrice": 65
       }
     ],
-    "rating": 4,
-    "reviewCount": 164,
+    "rating": 5,
+    "reviewCount": 136,
     "calories": 820,
-    "isNew": false,
+    "isNew": true,
+    "badge": "yeni",
     "isPopular": true,
     "tags": [
       "tavuklar"
@@ -1190,10 +1211,11 @@
         "extraPrice": 65
       }
     ],
-    "rating": 4.2,
-    "reviewCount": 226,
+    "rating": 3.7,
+    "reviewCount": 243,
     "calories": 860,
-    "isNew": true,
+    "isNew": false,
+    "badge": null,
     "isPopular": true,
     "tags": [
       "tavuklar"
@@ -1228,10 +1250,11 @@
         "extraPrice": 65
       }
     ],
-    "rating": 4,
-    "reviewCount": 195,
+    "rating": 4.2,
+    "reviewCount": 173,
     "calories": 910,
     "isNew": false,
+    "badge": null,
     "isPopular": true,
     "tags": [
       "tavuklar"
@@ -1266,10 +1289,11 @@
         "extraPrice": 65
       }
     ],
-    "rating": 4.6,
-    "reviewCount": 138,
+    "rating": 3.9,
+    "reviewCount": 135,
     "calories": 930,
     "isNew": false,
+    "badge": null,
     "isPopular": false,
     "tags": [
       "tavuklar"
@@ -1304,10 +1328,11 @@
         "extraPrice": 65
       }
     ],
-    "rating": 4.3,
-    "reviewCount": 78,
+    "rating": 5,
+    "reviewCount": 50,
     "calories": 980,
     "isNew": false,
+    "badge": null,
     "isPopular": true,
     "tags": [
       "tavuklar"
@@ -1342,10 +1367,11 @@
         "extraPrice": 65
       }
     ],
-    "rating": 4,
-    "reviewCount": 112,
+    "rating": 4.6,
+    "reviewCount": 100,
     "calories": 840,
     "isNew": false,
+    "badge": null,
     "isPopular": false,
     "tags": [
       "tavuklar"
@@ -1380,10 +1406,11 @@
         "extraPrice": 65
       }
     ],
-    "rating": 4.5,
-    "reviewCount": 20,
+    "rating": 4.2,
+    "reviewCount": 184,
     "calories": 890,
     "isNew": false,
+    "badge": null,
     "isPopular": false,
     "tags": [
       "tavuklar"
@@ -1418,10 +1445,11 @@
         "extraPrice": 65
       }
     ],
-    "rating": 4.2,
-    "reviewCount": 7,
+    "rating": 3.8,
+    "reviewCount": 199,
     "calories": 880,
     "isNew": false,
+    "badge": null,
     "isPopular": true,
     "tags": [
       "tavuklar"
@@ -1456,10 +1484,11 @@
         "extraPrice": 65
       }
     ],
-    "rating": 4.1,
-    "reviewCount": 112,
+    "rating": 4.7,
+    "reviewCount": 28,
     "calories": 900,
     "isNew": false,
+    "badge": null,
     "isPopular": false,
     "tags": [
       "tavuklar"
@@ -1494,10 +1523,11 @@
         "extraPrice": 65
       }
     ],
-    "rating": 3.8,
-    "reviewCount": 107,
+    "rating": 3.6,
+    "reviewCount": 37,
     "calories": 900,
     "isNew": false,
+    "badge": null,
     "isPopular": true,
     "tags": [
       "tavuklar"
@@ -1532,10 +1562,11 @@
         "extraPrice": 65
       }
     ],
-    "rating": 4.2,
-    "reviewCount": 63,
+    "rating": 4.5,
+    "reviewCount": 96,
     "calories": 870,
     "isNew": false,
+    "badge": null,
     "isPopular": false,
     "tags": [
       "tavuklar"
@@ -1570,10 +1601,11 @@
         "extraPrice": 65
       }
     ],
-    "rating": 4.6,
-    "reviewCount": 229,
+    "rating": 3.9,
+    "reviewCount": 126,
     "calories": 880,
     "isNew": false,
+    "badge": null,
     "isPopular": false,
     "tags": [
       "tavuklar"
@@ -1585,7 +1617,7 @@
     "name": "Fülfül (Süper Acı)",
     "description": "Acıyı sevenlere süper acı soslu tavuk.",
     "price": 525,
-    "oldPrice": 630,
+    "oldPrice": null,
     "categoryId": 3,
     "brandId": 1,
     "images": [
@@ -1609,13 +1641,13 @@
       }
     ],
     "rating": 4.3,
-    "reviewCount": 202,
+    "reviewCount": 29,
     "calories": 860,
     "isNew": false,
+    "badge": null,
     "isPopular": true,
     "tags": [
-      "tavuklar",
-      "indirim"
+      "tavuklar"
     ]
   },
   {
@@ -1647,10 +1679,11 @@
         "extraPrice": 65
       }
     ],
-    "rating": 3.8,
-    "reviewCount": 101,
+    "rating": 5,
+    "reviewCount": 88,
     "calories": 790,
     "isNew": false,
+    "badge": null,
     "isPopular": true,
     "tags": [
       "tavuklar"
@@ -1662,7 +1695,7 @@
     "name": "Kendini Beğenmiş Tavuk (Çok Acı)",
     "description": "Çok acı, kendinden emin bir tavuk tabağı.",
     "price": 535,
-    "oldPrice": 640,
+    "oldPrice": null,
     "categoryId": 3,
     "brandId": 1,
     "images": [
@@ -1686,13 +1719,13 @@
       }
     ],
     "rating": 4.7,
-    "reviewCount": 99,
+    "reviewCount": 68,
     "calories": 880,
     "isNew": false,
+    "badge": null,
     "isPopular": false,
     "tags": [
-      "tavuklar",
-      "indirim"
+      "tavuklar"
     ]
   },
   {
@@ -1701,7 +1734,7 @@
     "name": "Közlüce",
     "description": "Közlenmiş biber ve domatesle tavuk.",
     "price": 525,
-    "oldPrice": 630,
+    "oldPrice": null,
     "categoryId": 3,
     "brandId": 1,
     "images": [
@@ -1724,14 +1757,14 @@
         "extraPrice": 65
       }
     ],
-    "rating": 4.4,
-    "reviewCount": 85,
+    "rating": 4.5,
+    "reviewCount": 224,
     "calories": 850,
     "isNew": false,
+    "badge": null,
     "isPopular": true,
     "tags": [
-      "tavuklar",
-      "indirim"
+      "tavuklar"
     ]
   },
   {
@@ -1763,10 +1796,11 @@
         "extraPrice": 65
       }
     ],
-    "rating": 4.1,
-    "reviewCount": 80,
+    "rating": 4.3,
+    "reviewCount": 110,
     "calories": 950,
     "isNew": false,
+    "badge": null,
     "isPopular": true,
     "tags": [
       "tavuklar"
@@ -1801,10 +1835,11 @@
         "extraPrice": 65
       }
     ],
-    "rating": 3.9,
-    "reviewCount": 73,
+    "rating": 4.9,
+    "reviewCount": 117,
     "calories": 830,
     "isNew": false,
+    "badge": null,
     "isPopular": true,
     "tags": [
       "tavuklar"
@@ -1839,10 +1874,11 @@
         "extraPrice": 65
       }
     ],
-    "rating": 3.9,
-    "reviewCount": 163,
+    "rating": 5,
+    "reviewCount": 81,
     "calories": 890,
     "isNew": false,
+    "badge": null,
     "isPopular": false,
     "tags": [
       "tavuklar"
@@ -1878,9 +1914,10 @@
       }
     ],
     "rating": 4.7,
-    "reviewCount": 35,
+    "reviewCount": 212,
     "calories": 870,
     "isNew": false,
+    "badge": null,
     "isPopular": false,
     "tags": [
       "tavuklar"
@@ -1915,10 +1952,11 @@
         "extraPrice": 65
       }
     ],
-    "rating": 3.9,
-    "reviewCount": 76,
+    "rating": 4.6,
+    "reviewCount": 138,
     "calories": 960,
     "isNew": false,
+    "badge": null,
     "isPopular": false,
     "tags": [
       "tavuklar"
@@ -1930,7 +1968,7 @@
     "name": "Kendini Beğenmiş Köfte",
     "description": "Acılı sosla servis edilen ızgara köfte.",
     "price": 565,
-    "oldPrice": 680,
+    "oldPrice": null,
     "categoryId": 4,
     "brandId": 1,
     "images": [
@@ -1953,14 +1991,14 @@
         "extraPrice": 65
       }
     ],
-    "rating": 4.9,
-    "reviewCount": 179,
+    "rating": 4.8,
+    "reviewCount": 132,
     "calories": 1010,
-    "isNew": true,
+    "isNew": false,
+    "badge": null,
     "isPopular": false,
     "tags": [
-      "köfteler",
-      "indirim"
+      "köfteler"
     ]
   },
   {
@@ -1992,10 +2030,11 @@
         "extraPrice": 65
       }
     ],
-    "rating": 4.3,
-    "reviewCount": 92,
+    "rating": 4,
+    "reviewCount": 87,
     "calories": 990,
-    "isNew": true,
+    "isNew": false,
+    "badge": null,
     "isPopular": false,
     "tags": [
       "köfteler"
@@ -2025,10 +2064,11 @@
         "extraPrice": 35
       }
     ],
-    "rating": 4.2,
-    "reviewCount": 108,
+    "rating": 4,
+    "reviewCount": 112,
     "calories": 880,
-    "isNew": true,
+    "isNew": false,
+    "badge": null,
     "isPopular": true,
     "tags": [
       "makarnalar"
@@ -2058,10 +2098,11 @@
         "extraPrice": 35
       }
     ],
-    "rating": 3.8,
-    "reviewCount": 179,
+    "rating": 4.4,
+    "reviewCount": 161,
     "calories": 760,
-    "isNew": true,
+    "isNew": false,
+    "badge": null,
     "isPopular": true,
     "tags": [
       "makarnalar"
@@ -2073,7 +2114,7 @@
     "name": "Linguine Schnitzel",
     "description": "Domates soslu linguine ve çıtır schnitzel.",
     "price": 525,
-    "oldPrice": 630,
+    "oldPrice": null,
     "categoryId": 2,
     "brandId": 2,
     "images": [
@@ -2091,14 +2132,14 @@
         "extraPrice": 35
       }
     ],
-    "rating": 4.1,
-    "reviewCount": 133,
+    "rating": 3.7,
+    "reviewCount": 122,
     "calories": 980,
     "isNew": false,
+    "badge": null,
     "isPopular": true,
     "tags": [
-      "makarnalar",
-      "indirim"
+      "makarnalar"
     ]
   },
   {
@@ -2125,10 +2166,11 @@
         "extraPrice": 35
       }
     ],
-    "rating": 4.8,
-    "reviewCount": 224,
+    "rating": 4.2,
+    "reviewCount": 7,
     "calories": 870,
     "isNew": false,
+    "badge": null,
     "isPopular": false,
     "tags": [
       "makarnalar"
@@ -2158,10 +2200,11 @@
         "extraPrice": 35
       }
     ],
-    "rating": 4.7,
-    "reviewCount": 60,
+    "rating": 4.6,
+    "reviewCount": 98,
     "calories": 750,
     "isNew": false,
+    "badge": null,
     "isPopular": false,
     "tags": [
       "makarnalar"
@@ -2191,10 +2234,11 @@
         "extraPrice": 35
       }
     ],
-    "rating": 3.9,
-    "reviewCount": 214,
+    "rating": 4.2,
+    "reviewCount": 229,
     "calories": 970,
     "isNew": false,
+    "badge": null,
     "isPopular": false,
     "tags": [
       "makarnalar"
@@ -2213,10 +2257,11 @@
       "/img/urunler/citir-tavuklum.png"
     ],
     "variants": [],
-    "rating": 5,
-    "reviewCount": 87,
+    "rating": 3.8,
+    "reviewCount": 107,
     "calories": 620,
-    "isNew": true,
+    "isNew": false,
+    "badge": "populer",
     "isPopular": false,
     "tags": [
       "salatalar"
@@ -2235,10 +2280,11 @@
       "/img/urunler/humuslu-falafel-salata.png"
     ],
     "variants": [],
-    "rating": 4.8,
-    "reviewCount": 34,
+    "rating": 4,
+    "reviewCount": 103,
     "calories": 590,
-    "isNew": true,
+    "isNew": false,
+    "badge": null,
     "isPopular": false,
     "tags": [
       "salatalar"
@@ -2257,10 +2303,11 @@
       "/img/urunler/schnitzel-salata.png"
     ],
     "variants": [],
-    "rating": 5,
-    "reviewCount": 36,
+    "rating": 3.9,
+    "reviewCount": 92,
     "calories": 650,
     "isNew": false,
+    "badge": null,
     "isPopular": false,
     "tags": [
       "salatalar"
@@ -2279,10 +2326,11 @@
       "/img/urunler/sezarim-tavuklum.png"
     ],
     "variants": [],
-    "rating": 3.7,
-    "reviewCount": 135,
+    "rating": 4.6,
+    "reviewCount": 229,
     "calories": 610,
     "isNew": false,
+    "badge": null,
     "isPopular": false,
     "tags": [
       "salatalar"
@@ -2294,21 +2342,21 @@
     "name": "Şefin Salatası",
     "description": "Şefin seçtiği mevsim yeşillikleri.",
     "price": 425,
-    "oldPrice": 510,
+    "oldPrice": null,
     "categoryId": 5,
     "brandId": 1,
     "images": [
       "/img/urunler/sefin-salatasi.png"
     ],
     "variants": [],
-    "rating": 4.3,
-    "reviewCount": 42,
+    "rating": 3.6,
+    "reviewCount": 119,
     "calories": 480,
     "isNew": false,
+    "badge": null,
     "isPopular": false,
     "tags": [
-      "salatalar",
-      "indirim"
+      "salatalar"
     ]
   },
   {
@@ -2324,10 +2372,11 @@
       "/img/urunler/domates-corbasi.png"
     ],
     "variants": [],
-    "rating": 4,
-    "reviewCount": 56,
+    "rating": 4.8,
+    "reviewCount": 132,
     "calories": 190,
-    "isNew": true,
+    "isNew": false,
+    "badge": null,
     "isPopular": false,
     "tags": [
       "çorbalar"
@@ -2346,10 +2395,11 @@
       "/img/urunler/mercimek-corbasi.png"
     ],
     "variants": [],
-    "rating": 4.2,
-    "reviewCount": 234,
+    "rating": 3.8,
+    "reviewCount": 101,
     "calories": 210,
-    "isNew": true,
+    "isNew": false,
+    "badge": null,
     "isPopular": false,
     "tags": [
       "çorbalar"
@@ -2368,10 +2418,11 @@
       "/img/urunler/tavuk-suyu-corbasi.png"
     ],
     "variants": [],
-    "rating": 4.5,
-    "reviewCount": 229,
+    "rating": 3.8,
+    "reviewCount": 199,
     "calories": 180,
     "isNew": false,
+    "badge": "populer",
     "isPopular": false,
     "tags": [
       "çorbalar"
@@ -2401,10 +2452,11 @@
         "extraPrice": 35
       }
     ],
-    "rating": 4.2,
-    "reviewCount": 25,
+    "rating": 4.1,
+    "reviewCount": 23,
     "calories": 420,
-    "isNew": false,
+    "isNew": true,
+    "badge": "yeni",
     "isPopular": false,
     "tags": [
       "başlangıçlar"
@@ -2416,7 +2468,7 @@
     "name": "Falafel",
     "description": "Nohuttan çıtır falafel topları.",
     "price": 175,
-    "oldPrice": 210,
+    "oldPrice": null,
     "categoryId": 7,
     "brandId": 1,
     "images": [
@@ -2435,13 +2487,13 @@
       }
     ],
     "rating": 4.4,
-    "reviewCount": 150,
+    "reviewCount": 85,
     "calories": 360,
-    "isNew": true,
+    "isNew": false,
+    "badge": null,
     "isPopular": false,
     "tags": [
-      "başlangıçlar",
-      "indirim"
+      "başlangıçlar"
     ]
   },
   {
@@ -2468,10 +2520,11 @@
         "extraPrice": 35
       }
     ],
-    "rating": 3.9,
-    "reviewCount": 200,
+    "rating": 4,
+    "reviewCount": 97,
     "calories": 280,
     "isNew": false,
+    "badge": null,
     "isPopular": false,
     "tags": [
       "başlangıçlar"
@@ -2501,10 +2554,11 @@
         "extraPrice": 35
       }
     ],
-    "rating": 4.5,
-    "reviewCount": 127,
+    "rating": 4,
+    "reviewCount": 152,
     "calories": 430,
     "isNew": false,
+    "badge": null,
     "isPopular": false,
     "tags": [
       "başlangıçlar"
@@ -2516,7 +2570,7 @@
     "name": "Peynirli Patates Topları",
     "description": "İçi cheddarlı patates topları.",
     "price": 175,
-    "oldPrice": 210,
+    "oldPrice": null,
     "categoryId": 7,
     "brandId": 1,
     "images": [
@@ -2534,14 +2588,14 @@
         "extraPrice": 35
       }
     ],
-    "rating": 4.5,
-    "reviewCount": 166,
+    "rating": 3.9,
+    "reviewCount": 73,
     "calories": 410,
     "isNew": false,
+    "badge": "populer",
     "isPopular": false,
     "tags": [
-      "başlangıçlar",
-      "indirim"
+      "başlangıçlar"
     ]
   },
   {
@@ -2550,7 +2604,7 @@
     "name": "Çıtır Tavuk Küpleri",
     "description": "Lokmalık çıtır tavuk küpleri.",
     "price": 195,
-    "oldPrice": 235,
+    "oldPrice": null,
     "categoryId": 7,
     "brandId": 1,
     "images": [
@@ -2568,14 +2622,14 @@
         "extraPrice": 35
       }
     ],
-    "rating": 4.7,
-    "reviewCount": 56,
+    "rating": 5,
+    "reviewCount": 52,
     "calories": 450,
     "isNew": false,
+    "badge": "populer",
     "isPopular": false,
     "tags": [
-      "başlangıçlar",
-      "indirim"
+      "başlangıçlar"
     ]
   },
   {
@@ -2584,7 +2638,7 @@
     "name": "Karışık Başlangıç Tabağı",
     "description": "Birkaç başlangıcın bir arada olduğu paylaşım tabağı.",
     "price": 345,
-    "oldPrice": 415,
+    "oldPrice": null,
     "categoryId": 7,
     "brandId": 1,
     "images": [
@@ -2602,14 +2656,14 @@
         "extraPrice": 35
       }
     ],
-    "rating": 4.2,
-    "reviewCount": 182,
+    "rating": 4.5,
+    "reviewCount": 128,
     "calories": 880,
     "isNew": false,
+    "badge": null,
     "isPopular": false,
     "tags": [
-      "başlangıçlar",
-      "indirim"
+      "başlangıçlar"
     ]
   },
   {
@@ -2636,10 +2690,11 @@
         "extraPrice": 35
       }
     ],
-    "rating": 4.3,
-    "reviewCount": 15,
+    "rating": 4.7,
+    "reviewCount": 35,
     "calories": 260,
     "isNew": false,
+    "badge": null,
     "isPopular": false,
     "tags": [
       "başlangıçlar"
@@ -2670,9 +2725,10 @@
       }
     ],
     "rating": 4.1,
-    "reviewCount": 124,
+    "reviewCount": 58,
     "calories": 290,
     "isNew": false,
+    "badge": null,
     "isPopular": false,
     "tags": [
       "başlangıçlar"
@@ -2702,10 +2758,11 @@
         "extraPrice": 35
       }
     ],
-    "rating": 4.1,
-    "reviewCount": 207,
+    "rating": 4,
+    "reviewCount": 45,
     "calories": 480,
     "isNew": false,
+    "badge": null,
     "isPopular": false,
     "tags": [
       "başlangıçlar"
@@ -2736,9 +2793,10 @@
       }
     ],
     "rating": 4.9,
-    "reviewCount": 137,
+    "reviewCount": 179,
     "calories": 340,
     "isNew": false,
+    "badge": null,
     "isPopular": false,
     "tags": [
       "başlangıçlar"
@@ -2750,7 +2808,7 @@
     "name": "Klasik Patates (Büyük)",
     "description": "Klasik patates kızartması, büyük boy.",
     "price": 145,
-    "oldPrice": 175,
+    "oldPrice": null,
     "categoryId": 7,
     "brandId": 1,
     "images": [
@@ -2768,14 +2826,14 @@
         "extraPrice": 35
       }
     ],
-    "rating": 4.6,
-    "reviewCount": 67,
+    "rating": 4.4,
+    "reviewCount": 129,
     "calories": 460,
     "isNew": false,
+    "badge": null,
     "isPopular": false,
     "tags": [
-      "başlangıçlar",
-      "indirim"
+      "başlangıçlar"
     ]
   },
   {
@@ -2802,10 +2860,11 @@
         "extraPrice": 35
       }
     ],
-    "rating": 3.6,
-    "reviewCount": 117,
+    "rating": 4.3,
+    "reviewCount": 92,
     "calories": 320,
     "isNew": false,
+    "badge": null,
     "isPopular": false,
     "tags": [
       "başlangıçlar"
@@ -2824,10 +2883,11 @@
       "/img/urunler/pastel-de-nata.png"
     ],
     "variants": [],
-    "rating": 4.8,
-    "reviewCount": 85,
+    "rating": 4,
+    "reviewCount": 98,
     "calories": 290,
-    "isNew": false,
+    "isNew": true,
+    "badge": "yeni",
     "isPopular": false,
     "tags": [
       "tatlılar"
@@ -2847,9 +2907,10 @@
     ],
     "variants": [],
     "rating": 4.2,
-    "reviewCount": 120,
+    "reviewCount": 108,
     "calories": 310,
     "isNew": false,
+    "badge": null,
     "isPopular": false,
     "tags": [
       "tatlılar"
@@ -2861,21 +2922,21 @@
     "name": "Tiramisu",
     "description": "Kahveli, mascarponeli İtalyan tatlısı.",
     "price": 165,
-    "oldPrice": 200,
+    "oldPrice": null,
     "categoryId": 9,
     "brandId": 8,
     "images": [
       "/img/urunler/tiramisu.png"
     ],
     "variants": [],
-    "rating": 3.7,
-    "reviewCount": 120,
+    "rating": 4.1,
+    "reviewCount": 89,
     "calories": 380,
-    "isNew": false,
+    "isNew": true,
+    "badge": "yeni",
     "isPopular": false,
     "tags": [
-      "tatlılar",
-      "indirim"
+      "tatlılar"
     ]
   },
   {
@@ -2891,10 +2952,11 @@
       "/img/urunler/portakal-suyu.png"
     ],
     "variants": [],
-    "rating": 4.2,
-    "reviewCount": 135,
+    "rating": 3.8,
+    "reviewCount": 179,
     "calories": 110,
-    "isNew": true,
+    "isNew": false,
+    "badge": "populer",
     "isPopular": false,
     "tags": [
       "içecekler"
@@ -2913,10 +2975,11 @@
       "/img/urunler/limonata.png"
     ],
     "variants": [],
-    "rating": 4.5,
-    "reviewCount": 36,
+    "rating": 4.2,
+    "reviewCount": 7,
     "calories": 120,
     "isNew": false,
+    "badge": null,
     "isPopular": false,
     "tags": [
       "içecekler"
@@ -2935,10 +2998,11 @@
       "/img/urunler/karadut-suyu.png"
     ],
     "variants": [],
-    "rating": 5,
-    "reviewCount": 108,
+    "rating": 4.1,
+    "reviewCount": 133,
     "calories": 120,
     "isNew": false,
+    "badge": null,
     "isPopular": false,
     "tags": [
       "içecekler"
@@ -2950,21 +3014,21 @@
     "name": "Çilekli Limonata",
     "description": "Çilekli ev yapımı limonata.",
     "price": 95,
-    "oldPrice": 115,
+    "oldPrice": null,
     "categoryId": 10,
     "brandId": 1,
     "images": [
       "/img/urunler/cilekli-limonata.png"
     ],
     "variants": [],
-    "rating": 4.2,
-    "reviewCount": 240,
+    "rating": 3.9,
+    "reviewCount": 213,
     "calories": 130,
     "isNew": false,
+    "badge": null,
     "isPopular": false,
     "tags": [
-      "içecekler",
-      "indirim"
+      "içecekler"
     ]
   },
   {
@@ -2980,10 +3044,11 @@
       "/img/urunler/karadutlu-limonata.png"
     ],
     "variants": [],
-    "rating": 4.2,
-    "reviewCount": 84,
+    "rating": 4.9,
+    "reviewCount": 236,
     "calories": 130,
     "isNew": false,
+    "badge": null,
     "isPopular": false,
     "tags": [
       "içecekler"
@@ -3003,9 +3068,10 @@
     ],
     "variants": [],
     "rating": 4.7,
-    "reviewCount": 94,
+    "reviewCount": 60,
     "calories": 420,
     "isNew": false,
+    "badge": null,
     "isPopular": false,
     "tags": [
       "içecekler"
@@ -3024,10 +3090,11 @@
       "/img/urunler/7up-33-cl.png"
     ],
     "variants": [],
-    "rating": 3.7,
-    "reviewCount": 228,
+    "rating": 4.3,
+    "reviewCount": 52,
     "calories": 140,
     "isNew": false,
+    "badge": null,
     "isPopular": false,
     "tags": [
       "içecekler"
@@ -3046,10 +3113,11 @@
       "/img/urunler/ayran.jpg"
     ],
     "variants": [],
-    "rating": 4.9,
-    "reviewCount": 183,
+    "rating": 4.8,
+    "reviewCount": 199,
     "calories": 70,
     "isNew": false,
+    "badge": null,
     "isPopular": false,
     "tags": [
       "içecekler"
@@ -3068,10 +3136,11 @@
       "/img/urunler/damla-soda-20-cl.png"
     ],
     "variants": [],
-    "rating": 3.8,
-    "reviewCount": 119,
+    "rating": 5,
+    "reviewCount": 87,
     "calories": 0,
     "isNew": false,
+    "badge": null,
     "isPopular": false,
     "tags": [
       "içecekler"
@@ -3083,21 +3152,21 @@
     "name": "Damla Su (50 cl)",
     "description": "Kaynak suyu.",
     "price": 20,
-    "oldPrice": 25,
+    "oldPrice": null,
     "categoryId": 10,
     "brandId": 6,
     "images": [
       "/img/urunler/damla-su-50-cl.png"
     ],
     "variants": [],
-    "rating": 4,
-    "reviewCount": 65,
+    "rating": 4.5,
+    "reviewCount": 166,
     "calories": 0,
     "isNew": false,
+    "badge": null,
     "isPopular": false,
     "tags": [
-      "içecekler",
-      "indirim"
+      "içecekler"
     ]
   },
   {
@@ -3113,10 +3182,11 @@
       "/img/urunler/lipton-ice-tea-limon-33-cl.png"
     ],
     "variants": [],
-    "rating": 4.6,
-    "reviewCount": 178,
+    "rating": 4.8,
+    "reviewCount": 34,
     "calories": 100,
     "isNew": false,
+    "badge": null,
     "isPopular": false,
     "tags": [
       "içecekler"
@@ -3135,10 +3205,11 @@
       "/img/urunler/lipton-ice-tea-mango-33-cl.png"
     ],
     "variants": [],
-    "rating": 4.2,
-    "reviewCount": 194,
+    "rating": 4.6,
+    "reviewCount": 244,
     "calories": 105,
     "isNew": false,
+    "badge": null,
     "isPopular": false,
     "tags": [
       "içecekler"
@@ -3157,10 +3228,11 @@
       "/img/urunler/lipton-ice-tea-seftali-33-cl.png"
     ],
     "variants": [],
-    "rating": 4.3,
-    "reviewCount": 197,
+    "rating": 5,
+    "reviewCount": 36,
     "calories": 105,
     "isNew": false,
+    "badge": null,
     "isPopular": false,
     "tags": [
       "içecekler"
@@ -3179,10 +3251,11 @@
       "/img/urunler/pepsi-1-l.png"
     ],
     "variants": [],
-    "rating": 4,
-    "reviewCount": 56,
+    "rating": 4.1,
+    "reviewCount": 14,
     "calories": 430,
     "isNew": false,
+    "badge": null,
     "isPopular": false,
     "tags": [
       "içecekler"
@@ -3201,10 +3274,11 @@
       "/img/urunler/pepsi-33-cl.png"
     ],
     "variants": [],
-    "rating": 3.9,
-    "reviewCount": 96,
+    "rating": 4.4,
+    "reviewCount": 46,
     "calories": 140,
     "isNew": false,
+    "badge": null,
     "isPopular": false,
     "tags": [
       "içecekler"
@@ -3223,10 +3297,11 @@
       "/img/urunler/pepsi-zero-sugar-1-l.png"
     ],
     "variants": [],
-    "rating": 4.5,
-    "reviewCount": 33,
+    "rating": 4.3,
+    "reviewCount": 42,
     "calories": 5,
     "isNew": false,
+    "badge": null,
     "isPopular": false,
     "tags": [
       "içecekler"
@@ -3245,10 +3320,11 @@
       "/img/urunler/pepsi-zero-sugar-33-cl.png"
     ],
     "variants": [],
-    "rating": 4.1,
-    "reviewCount": 35,
+    "rating": 4.7,
+    "reviewCount": 65,
     "calories": 2,
     "isNew": false,
+    "badge": null,
     "isPopular": false,
     "tags": [
       "içecekler"
@@ -3267,10 +3343,11 @@
       "/img/urunler/tropicana-karisik-33-cl.png"
     ],
     "variants": [],
-    "rating": 4.1,
-    "reviewCount": 99,
+    "rating": 3.9,
+    "reviewCount": 86,
     "calories": 150,
     "isNew": false,
+    "badge": null,
     "isPopular": false,
     "tags": [
       "içecekler"
@@ -3289,10 +3366,11 @@
       "/img/urunler/citir-citir-tavuklum.png"
     ],
     "variants": [],
-    "rating": 3.6,
-    "reviewCount": 28,
+    "rating": 4.6,
+    "reviewCount": 104,
     "calories": 640,
-    "isNew": true,
+    "isNew": false,
+    "badge": null,
     "isPopular": false,
     "tags": [
       "çocuk dünyası"
@@ -3311,10 +3389,11 @@
       "/img/urunler/neseli-tavuklum.png"
     ],
     "variants": [],
-    "rating": 4.8,
-    "reviewCount": 131,
+    "rating": 4.9,
+    "reviewCount": 143,
     "calories": 600,
-    "isNew": true,
+    "isNew": false,
+    "badge": null,
     "isPopular": false,
     "tags": [
       "çocuk dünyası"
@@ -3333,10 +3412,11 @@
       "/img/urunler/sevimli-koftem.png"
     ],
     "variants": [],
-    "rating": 4.1,
-    "reviewCount": 36,
+    "rating": 4.2,
+    "reviewCount": 157,
     "calories": 650,
     "isNew": false,
+    "badge": null,
     "isPopular": false,
     "tags": [
       "çocuk dünyası"

@@ -7,7 +7,7 @@
 // şube adresleri bu proje için uydurulmuş örnek verilerdir.
 // =========================================================
 import { writeFileSync, mkdirSync } from "node:fs";
-import type { Category, Brand, Product, ProductVariant, Campaign, Banner, Store } from "../../types";
+import type { Category, Brand, Product, ProductBadge, ProductVariant, Campaign, Banner, Store } from "../../types";
 
 const KLASOR = new URL("../data/", import.meta.url);
 mkdirSync(KLASOR, { recursive: true });
@@ -263,11 +263,17 @@ const ONE_CIKANLAR = new Set(["The Tavuk", "Linguine Alfredo", "Linguine Napolit
   "Bi'Köri", "Café de Paris Soslu Tavuk", "Dört Dörtlük Menü", "Fülfül (Süper Acı)", "Kekiklim", "Közlüce", "Kremantar",
   "Labiate", "Lezzet İkilisi Menü"]);
 
+// Gerçek sitede kartın sağ üstünde turuncu etiket olan ürünler (22.12.2026'da bakıldı)
+const ETIKETLER: Record<string, ProductBadge> = {
+  "The Tavuk": "yeni", "Churros Patates": "yeni", "Pastel de Nata": "yeni", "Tiramisu": "yeni",
+  "Peynirli Patates Topları": "populer", "Çıtır Tavuk Küpleri": "populer", "Tavuk Suyu Çorbası": "populer",
+  "Portakal Suyu": "populer", "Çıtır Tavuklum": "populer"
+};
+
 const urunler: Product[] = [];
 for (const [kategoriAdi, { varyant, satirlar }] of Object.entries(URUNLER)) {
   const k = kat(kategoriAdi);
-  satirlar.forEach(([name, price, calories, description, markaAdi, dosya], i) => {
-    const indirimli = rastgele() < 0.18;
+  satirlar.forEach(([name, price, calories, description, markaAdi, dosya]) => {
     const puan = Math.round((3.6 + rastgele() * 1.4) * 10) / 10;
     urunler.push({
       id: urunler.length + 1,
@@ -275,7 +281,7 @@ for (const [kategoriAdi, { varyant, satirlar }] of Object.entries(URUNLER)) {
       name,
       description,
       price,
-      oldPrice: indirimli ? Math.round(price * 1.2 / 5) * 5 : null,
+      oldPrice: null, // gerçek sitede üstü çizili fiyat yok; indirimler kampanya sayfasında
       categoryId: k.id,
       brandId: marka(markaAdi ?? "Tavuk Dünyası").id,
       images: [foto(dosya)],
@@ -283,9 +289,10 @@ for (const [kategoriAdi, { varyant, satirlar }] of Object.entries(URUNLER)) {
       rating: puan,
       reviewCount: Math.floor(5 + rastgele() * 240),
       calories,
-      isNew: i < 2 && rastgele() < 0.7,
+      isNew: ETIKETLER[name] === "yeni",
+      badge: ETIKETLER[name] ?? null,
       isPopular: ONE_CIKANLAR.has(name), // gerçek sitenin ana sayfasındaki ürünler
-      tags: [k.name.toLocaleLowerCase("tr"), ...(indirimli ? ["indirim"] : [])]
+      tags: [k.name.toLocaleLowerCase("tr")]
     });
   });
 }

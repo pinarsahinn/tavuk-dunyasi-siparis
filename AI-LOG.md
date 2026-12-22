@@ -81,6 +81,12 @@ Her kayıtta şunlar yazıyor: ne istendi, yapay zeka ne üretti, nasıl kontrol
 - **Çıktı:** Eksik 11 fotoğraf da indirildi; gerçek sitedeki 86 ürünün hepsi ad + fotoğraf olarak eklendi. 100'e tamamlamak için 14 "… Menü" ürünü eklendi. Markalar gerçek ürünlere göre değişti (Yedigün, Erikli, Sütaş yerine 7Up, Damla, Tropicana). Her ürün artık yalnızca kendi fotoğrafını gösteriyor.
 - **Not:** Açıklamalar, fiyatlar ve kaloriler yine bizim yazdığımız uydurma değerlerdir.
 - **Kontrol:** 12 sayfa 200 döndü, 72 resim adresinde kırık yok, tip kontrolü geçti.
+
+### 15. Firebase bağlantısı — 22.12.2026
+- **İstek:** Siteyi demo modundan çıkarıp gerçek Firebase'e bağlamak.
+- **Yapılan:** Firebase projesini (Spark, ücretsiz plan), web uygulamasını, Email/Password girişini ve Firestore veritabanını öğrenci kendi hesabında açtı; `firestore.rules` kurallarını kendisi yapıştırıp yayınladı. Ajan her adımı tarif etti.
+- **Dürüst not:** Öğrenci yapılandırma ekranının fotoğrafını yanlışlıkla sohbete gönderdi, sonra `.env` dosyasını ajanın doldurmasını istedi. Ajan değerleri panodan okuyup `.env`'ye yazdı. `.env` git'e eklenmez. Bu web anahtarı zaten tarayıcıya giden, herkese açık bir değerdir; asıl koruma Firestore kurallarıdır.
+- **Kontrol:** Site açılışta Firebase projesini görüyor (demo modu mesajı yok). Öğrenci deneme üyeliği oluşturdu.
 ---
 
 ## Benim (öğrencinin) yaptıklarım

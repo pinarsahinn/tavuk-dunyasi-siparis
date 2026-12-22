@@ -69,6 +69,12 @@ Her kayıtta şunlar yazıyor: ne istendi, yapay zeka ne üretti, nasıl kontrol
 - **Çıktı:** README (site seçimi, kurulum, klasör yapısı, render tablosu, sayfa listesi, bilinen eksikler), AGENTS.md, bu dosya.
 - **Kontrol:** README'deki sayılar (bileşen, endpoint, tip) dosyalardan sayılarak doğrulandı.
 
+### 13. Gerçek fotoğraflar — 22.12.2026
+- **İstek:** SVG çizimler kötü görünüyordu. Hoca sınıf grubunda "web sitesindeki resimleri veya benzerlerini almalısınız" dedi; orijinal fotoğrafların kullanılması istendi.
+- **Önce denenen:** Wikimedia Commons'tan ücretsiz lisanslı benzer fotoğraflar arandı. Hocanın mesajından sonra bu yoldan vazgeçildi.
+- **Çıktı:** Tarayıcıda gerçek sitenin kategori sayfaları açıldı, resim adresleri toplandı, 75 ürün fotoğrafı ve 5 slider resmi bir kez indirildi (~10 MB). `veri-uret.ts` her ürüne fotoğraf atıyor: adı birebir aynıysa o ürünün fotoğrafı, değilse kendi kategorisinden sıradaki fotoğraf. Kategori ve kampanya resimleri de bu fotoğraflardan seçildi.
+- **Kontrol:** 3 fotoğrafın adresi özel karakter yüzünden inmedi, onlar listeden çıkarıldı. Sitenin beyaz logosu beyaz başlıkta görünmediği için kendi logomuz kaldı. Sayfalarda kırık resim kalmadı (`og:image` varsayılanı da düzeltildi). Tip kontrolü geçti.
+
 ---
 
 ## Benim (öğrencinin) yaptıklarım

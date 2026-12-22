@@ -2,7 +2,7 @@
 
 Web Programlama dersi dönem projesi. Nuxt 3 + Vue 3 (`<script setup lang="ts">`) + TypeScript (strict) + Pinia + Express + Firebase.
 
-> **Eğitim projesidir.** Gerçek sipariş alınmaz, ödeme yapılmaz. Hedef sitenin logosu, ürün fotoğrafları ve metinleri kopyalanmamıştır: logo ve tüm ürün görselleri projede üretilen basit SVG çizimlerdir, ürün açıklamaları ve fiyatlar bize aittir. Hedef sitenin API'lerine hiçbir istek atılmaz; bütün veri kendi Express API'mizden gelir.
+> **Eğitim projesidir.** Gerçek sipariş alınmaz, ödeme yapılmaz. **Görseller:** Ders hocası sınıf grubunda "web sitesindeki resimleri veya benzerlerini almalısınız" dediği için ürün fotoğrafları ve ana sayfa slider resimleri gerçek Tavuk Dünyası Online Sipariş sitesinden alınmıştır. Bu resimlerin hakları Tavuk Dünyası'na aittir ve burada yalnızca eğitim amacıyla kullanılmıştır. Logo, marka logoları, ürün açıklamaları ve fiyatlar bize aittir. Resimler bir kez indirilip `public/img/` klasörüne konmuştur. Site çalışırken hedef siteye hiçbir istek atılmaz; bütün veri kendi Express API'mizden gelir.
 
 ---
 
@@ -97,7 +97,7 @@ tavuk-dunyasi-siparis/
 │   ├── index.ts            # 16 endpoint
 │   ├── data/*.json         # 100 ürün, 10 kategori, 8 marka, kampanya, banner, şube
 │   └── scripts/            # veri-uret.ts, gorsel-uret.ts
-├── public/img/             # Projede üretilen SVG görseller
+├── public/img/             # Ürün/slider fotoğrafları (gerçek siteden) + kendi SVG logolarımız
 ├── firestore.rules         # Firestore güvenlik kuralları
 ├── .env.example
 ├── AGENTS.md               # Yapay zeka ajanı için proje kuralları
@@ -203,7 +203,7 @@ Hatalar tek biçimde döner: `{ "success": false, "error": { "code": "NOT_FOUND"
 - Demo modunda "Şifremi unuttum" e-posta göndermez; sadece başarı ekranı gösterir. Gerçek e-posta Firebase bağlıyken gider.
 - Sipariş durumu "Alındı" olarak kalır; hazırlanıyor/yolda adımlarını ilerletecek bir yönetim paneli yok.
 - Gerçek ödeme yok; kart formu yalnızca doğrulama içindir.
-- Görseller basit SVG çizimlerdir, gerçek ürün fotoğrafı yoktur. Sitenin özel yazı tipi (Baton) yerine sistem yazı tipi kullanılır.
+- Gerçek sitede 75 ürün fotoğrafı var, bizde 100 ürün: fotoğrafı birebir olmayan ürünler kendi kategorisindeki bir fotoğrafı kullanır (ör. her köfte ürününde 2 köfte fotoğrafından biri görünür). Sitenin özel yazı tipi (Baton) yerine sistem yazı tipi kullanılır.
 - `npm run generate` için API'nin çalışıyor olması gerekir.
 - Favoriler sayfası en fazla 48 ürünü listeler (API sayfa sınırı).
 - İletişim formu bir yere gönderilmez.

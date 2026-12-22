@@ -37,7 +37,7 @@ Yığın: Nuxt 3, Vue 3 `<script setup lang="ts">`, TypeScript strict, Pinia, Ex
 
 - `.env` dosyasını **okuma, yazma, commit etme**. Gizli anahtar ajanın bağlamına konmaz. Örnek değerler yalnızca `.env.example` içindedir.
 - Kart bilgisi hiçbir yere kaydedilmez ve gönderilmez.
-- Hedef sitenin logosu, fotoğrafları ve metinleri kopyalanmaz. Hedef sitenin API'lerine istek atılmaz (scraping yasak).
+- Hedef sitenin logosu ve metinleri kopyalanmaz. Ürün fotoğrafları hocanın izniyle bir kez alınıp `public/img/urunler` ve `public/img/bannerlar` klasörlerine kondu; yenisi eklenecekse kullanıcı onaylamalı. Site çalışırken hedef siteye istek atılmaz (scraping yasak).
 - json-server kullanılmaz. API `server-api/index.ts` içindeki Express uygulamasıdır.
 
 ## Commit

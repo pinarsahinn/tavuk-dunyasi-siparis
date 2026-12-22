@@ -22,10 +22,10 @@
   },
   {
     "id": 4,
-    "slug": "yedigun",
-    "name": "Yedigün",
-    "description": "Meyveli gazlı içecekler",
-    "logo": "/img/markalar/yedigun.svg"
+    "slug": "7up",
+    "name": "7Up",
+    "description": "Limon aromalı gazlı içecekler",
+    "logo": "/img/markalar/7up.svg"
   },
   {
     "id": 5,
@@ -36,17 +36,17 @@
   },
   {
     "id": 6,
-    "slug": "erikli",
-    "name": "Erikli",
-    "description": "Doğal kaynak suyu",
-    "logo": "/img/markalar/erikli.svg"
+    "slug": "damla",
+    "name": "Damla",
+    "description": "Kaynak suyu ve maden suyu",
+    "logo": "/img/markalar/damla.svg"
   },
   {
     "id": 7,
-    "slug": "sutas",
-    "name": "Sütaş",
-    "description": "Ayran ve süt ürünleri",
-    "logo": "/img/markalar/sutas.svg"
+    "slug": "tropicana",
+    "name": "Tropicana",
+    "description": "Meyve suları",
+    "logo": "/img/markalar/tropicana.svg"
   },
   {
     "id": 8,

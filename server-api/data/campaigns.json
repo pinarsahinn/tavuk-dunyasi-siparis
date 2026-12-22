@@ -7,9 +7,9 @@
     "description": "Yılbaşına özel menülerde %20 indirim.",
     "discountPercent": 20,
     "productIds": [
+      4,
       5,
-      3,
-      11
+      3
     ],
     "validUntil": "2026-12-31"
   },
@@ -21,14 +21,14 @@
     "description": "Bütün Şefin Makarnaları'nda %15 indirim.",
     "discountPercent": 15,
     "productIds": [
-      42,
-      43,
-      44,
-      45,
-      46,
-      47,
-      48,
-      49
+      25,
+      26,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55
     ],
     "validUntil": "2027-01-15"
   },
@@ -40,14 +40,9 @@
     "description": "Tatlılarda ikincisine %50 indirim.",
     "discountPercent": 50,
     "productIds": [
-      73,
-      74,
-      75,
-      76,
       77,
       78,
-      79,
-      80
+      79
     ],
     "validUntil": "2027-01-31"
   },
@@ -59,11 +54,9 @@
     "description": "Kış boyunca çorbalarda %10 indirim.",
     "discountPercent": 10,
     "productIds": [
-      58,
-      59,
-      60,
       61,
-      62
+      62,
+      63
     ],
     "validUntil": "2027-02-28"
   }

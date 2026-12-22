@@ -42,21 +42,8 @@ const KATEGORI_LISTESI: [string, string][] = [
   ["Çocuk Dünyası", "Minikler için özel hazırlanmış menüler"]
 ];
 // ---------------- Fotoğraflar ----------------
-// Hoca "sitedeki resimleri veya benzerlerini kullanın" dedi. Bu yüzden ürün
-// fotoğrafları gerçek Tavuk Dünyası Online Sipariş sitesinden alındı ve
-// public/img/urunler/ klasörüne kondu. Liste: kategori → [gerçek ürün adı, dosya adı]
-const FOTOGRAFLAR: Record<string, [ad: string, dosya: string][]> = {
-  "menuler": [["Churros Patates'i Abartıyoruz Menüsü", "churros-patates-i-abartiyoruz-menusu.png"], ["Churros Patates'i Daha Da Abartıyoruz Menüsü", "churros-patates-i-daha-da-abartiyoruz-menusu.png"], ["Akılalmaz Lezzet Üçlüsü Menü", "akilalmaz-lezzet-uclusu-menu.png"], ["Dört Dörtlük Menü", "dort-dortluk-menu.png"], ["Lezzet İkilisi Menü", "lezzet-i-kilisi-menu.png"], ["Lezzette Tek Menü", "lezzette-tek-menu.png"], ["Maç Menüsü", "mac-menusu.png"], ["Mucidinden Menü", "mucidinden-menu.png"], ["Schnitzel Menü", "schnitzel-menu.png"], ["Şefin Menüsü", "sefin-menusu.png"]],
-  "makarnalar": [["Linguine Alfredo", "linguine-alfredo.png"], ["Linguine Napoliten", "linguine-napoliten.png"], ["Linguine Schnitzel", "linguine-schnitzel.png"], ["Penne Alfredo", "penne-alfredo.png"], ["Penne Napoliten", "penne-napoliten.png"], ["Penne Schnitzel", "penne-schnitzel.png"]],
-  "tavuklar": [["The Tavuk", "the-tavuk.png"], ["Tavuk Teriyaki", "tavuk-teriyaki.png"], ["Peynirlim", "peynirlim.png"], ["Alinazik Tavuk", "alinazik-tavuk.png"], ["Bademli Çıtır Schnitzel", "bademli-citir-schnitzel.png"], ["Baharatlım", "baharatlim.png"], ["Barbeküs", "barbekus.png"], ["Café de Paris Soslu Tavuk", "cafe-de-paris-soslu-tavuk.png"], ["Chili Lokumu", "chili-lokumu.png"], ["Efsane Buffalo", "efsane-buffalo.png"], ["Fülfül", "fulful.png"], ["Kekiklim", "kekiklim.png"], ["Kendini Beğenmiş Tavuk", "kendini-begenmis-tavuk.png"], ["Közlüce", "kozluce.png"], ["Kremantar", "kremantar.png"], ["Labiate", "labiate.png"], ["Mucidinden Soslu Tavuk", "mucidinden-soslu-tavuk.png"], ["Sriracha Soslu Tavuk", "sriracha-soslu-tavuk.png"], ["Şefin Tavası", "sefin-tavasi.png"]],
-  "kofteler": [["Kendini Beğenmiş Köfte", "kendini-begenmis-kofte.png"], ["Mangal Köfte", "mangal-kofte.png"]],
-  "salatalar": [["Çıtır Tavuklum", "citir-tavuklum.png"], ["Humuslu Falafel Salata", "humuslu-falafel-salata.png"], ["Schnitzel Salata", "schnitzel-salata.png"], ["Sezarım Tavuklum", "sezarim-tavuklum.png"], ["Şefin Salatası", "sefin-salatasi.png"]],
-  "baslangiclar": [["Churros Patates", "churros-patates.png"], ["Falafel", "falafel.png"], ["Humus", "humus.png"], ["Peynir Çubukları", "peynir-cubuklari.png"], ["Peynirli Patates Topları", "peynirli-patates-toplari.png"], ["Çıtır Tavuk Küpleri", "citir-tavuk-kupleri.png"], ["Karışık Başlangıç Tabağı", "karisik-baslangic-tabagi.png"], ["Alinazik", "alinazik.png"], ["Beğendi", "begendi.png"], ["Beş Baharatlı Patates", "bes-baharatli-patates.png"], ["Klasik Patates", "klasik-patates.png"]],
-  "corbalar": [["Domates Çorbası", "domates-corbasi.png"], ["Mercimek Çorbası", "mercimek-corbasi.png"], ["Tavuk Suyu Çorbası", "tavuk-suyu-corbasi.png"]],
-  "tatlilar": [["Pastel de Nata", "pastel-de-nata.png"], ["Fındıklı Fırın Sütlaç", "findikli-firin-sutlac.png"], ["Tiramisu", "tiramisu.png"]],
-  "icecekler": [["Portakal Suyu", "portakal-suyu.png"], ["Limonata", "limonata.png"], ["Karadut Suyu", "karadut-suyu.png"], ["Çilekli Limonata", "cilekli-limonata.png"], ["7up", "7up.png"], ["Ayran", "ayran.jpg"], ["Soda", "soda.png"], ["Su", "su.png"], ["Lipton Ice Tea Limon", "lipton-ice-tea-limon.png"], ["Lipton Ice Tea Şeftali", "lipton-ice-tea-seftali.png"], ["Pepsi 1 L", "pepsi-1-l.png"], ["Pepsi Kutu", "pepsi-kutu.png"], ["Pepsi Zero", "pepsi-zero.png"], ["Tropicana", "tropicana.png"]],
-  "cocuk-dunyasi": [["Neşeli Tavuklum", "neseli-tavuklum.png"], ["Sevimli Köftem", "sevimli-koftem.png"]],
-};
+// Hoca "sitedeki resimleri veya benzerlerini kullanın" dedi. Fotoğraflar gerçek
+// siteden bir kez alınıp public/img/urunler/ klasörüne kondu.
 const foto = (dosya: string) => `/img/urunler/${dosya}`;
 
 const kategoriler: Category[] = KATEGORI_LISTESI.map(([name, description], i) => ({
@@ -64,7 +51,7 @@ const kategoriler: Category[] = KATEGORI_LISTESI.map(([name, description], i) =>
   slug: slugYap(name),
   name,
   description,
-  image: foto(FOTOGRAFLAR[slugYap(name)]![0]![1]),
+  image: "", // aşağıda, ürün listesinden sonra doldurulur
   order: i + 1
 }));
 const kat = (ad: string) => kategoriler.find(k => k.name === ad)!;
@@ -74,10 +61,10 @@ const MARKA_LISTESI: [string, string][] = [
   ["Tavuk Dünyası", "Izgara tavuk tabaklarıyla bilinen restoran zinciri"],
   ["Şefin Makarnaları", "Tavuk Dünyası mutfağının makarna serisi"],
   ["Pepsi", "Gazlı içecekler"],
-  ["Yedigün", "Meyveli gazlı içecekler"],
+  ["7Up", "Limon aromalı gazlı içecekler"],
   ["Lipton", "Soğuk çay çeşitleri"],
-  ["Erikli", "Doğal kaynak suyu"],
-  ["Sütaş", "Ayran ve süt ürünleri"],
+  ["Damla", "Kaynak suyu ve maden suyu"],
+  ["Tropicana", "Meyve suları"],
   ["Tatlı Dünyası", "Tavuk Dünyası'nın tatlı serisi"]
 ];
 const markalar: Brand[] = MARKA_LISTESI.map(([name, description], i) => ({
@@ -97,7 +84,7 @@ const YAN_URUN: ProductVariant[] = [
 ];
 const ICECEK_SECIMI: ProductVariant[] = [
   { id: "pepsi", name: "Pepsi", extraPrice: 0 },
-  { id: "yedigun", name: "Yedigün", extraPrice: 0 },
+  { id: "7up", name: "7up", extraPrice: 0 },
   { id: "ayran", name: "Ayran", extraPrice: 0 },
   { id: "lipton", name: "Lipton Ice Tea", extraPrice: 10 }
 ];
@@ -107,169 +94,171 @@ const BOY: ProductVariant[] = [
 ];
 
 // ---------------- Ürünler (100) ----------------
-// [ad, fiyat, kalori, kısa açıklama, marka]
-type Satir = [string, number, number, string, string?];
+// Adlar ve fotoğraflar gerçek Tavuk Dünyası Online Sipariş sitesindeki ürünlerden.
+// Fiyat, kalori ve açıklamalar bize ait (uydurma). Gerçek sitede 86 ürün var;
+// 100'e tamamlamak için 14 tane "… Menü" (tabak + içecek) eklendi.
+// [ad, fiyat, kalori, kısa açıklama, marka (boşsa Tavuk Dünyası), fotoğraf dosyası]
+type Satir = [string, number, number, string, string | null, string];
 const URUNLER: Record<string, { varyant: ProductVariant[]; satirlar: Satir[] }> = {
-  Menüler: {
+  "Menüler": {
     varyant: ICECEK_SECIMI,
     satirlar: [
-      ["Churros Patates'i Abartıyoruz Menüsü", 765, 1450, "Tavuk tabağı, churros patates ve kutu içecek bir arada."],
-      ["Churros Patates'i Daha Da Abartıyoruz Menüsü", 1156, 2600, "İki tavuk tabağı, churros patates ve litrelik içecek."],
-      ["Dört Dörtlük Menü", 2100, 4800, "Dört kişilik tavuk keyfi ve litrelik içecek."],
-      ["İkili Menü", 1080, 2300, "İki tabak tavuk, iki içecek; paylaşmanın en lezzetli hali."],
-      ["Aile Menüsü", 1890, 4200, "Kalabalık sofralar için tavuk, köfte ve başlangıçlar."],
-      ["Öğle Menüsü Tavuk", 450, 980, "Öğle arasına hızlı ve doyurucu bir tavuk tabağı."],
-      ["Öğle Menüsü Köfte", 470, 1020, "Izgara köfte, pilav ve içecekle öğle molası."],
-      ["Makarna Menü", 520, 1150, "Dilediğin makarna, yanında salata ve içecek."],
-      ["Salata Menü", 440, 690, "Hafif bir öğün isteyenlere salata ve ayran."],
-      ["Doyuran Menü", 690, 1600, "Büyük porsiyon tavuk, patates ve içecek."],
-      ["Paylaşım Menüsü", 980, 2100, "Başlangıç tabağı ve iki ana yemekten oluşan menü."],
-      ["Öğrenci Menüsü", 390, 900, "Uygun fiyatlı tavuk tabağı ve içecek."],
-      ["Hafta Sonu Menüsü", 1250, 2800, "Hafta sonuna özel tavuk, köfte ve tatlı üçlüsü."]
+      ["Churros Patates'i Abartıyoruz Menüsü", 765, 1450, "Tavuk tabağı, churros patates ve kutu içecek bir arada.", null, "churros-patates-i-abartiyoruz-menusu.png"],
+      ["Churros Patates'i Daha Da Abartıyoruz Menüsü", 1156, 2600, "İki tavuk tabağı, bol churros patates ve litrelik içecek.", null, "churros-patates-i-daha-da-abartiyoruz-menusu.png"],
+      ["Akılalmaz Lezzet Üçlüsü Menü", 1590, 3500, "Üç farklı tavuk tabağı ve içecekleri; kalabalık sofralar için.", null, "akilalmaz-lezzet-uclusu-menu.png"],
+      ["Dört Dörtlük Menü", 2100, 4800, "Dört kişilik tavuk keyfi ve litrelik içecek.", null, "dort-dortluk-menu.png"],
+      ["Lezzet İkilisi Menü", 1080, 2300, "İki tabak tavuk ve iki içecek; paylaşmanın lezzetli hali.", null, "lezzet-ikilisi-menu.png"],
+      ["Lezzette Tek Menü", 560, 1200, "Tek kişilik tavuk tabağı ve kutu içecek.", null, "lezzette-tek-menu.png"],
+      ["Maç Menüsü", 1250, 2900, "Maç keyfine eşlik eden tavuk tabakları ve atıştırmalıklar.", null, "mac-menusu.png"],
+      ["Mucidinden Menü", 590, 1250, "Mucidinden soslu tavuk, yanında içecek.", null, "mucidinden-menu.png"],
+      ["Schnitzel Menü", 610, 1350, "Çıtır schnitzel tabağı ve kutu içecek.", null, "schnitzel-menu.png"],
+      ["Şefin Menüsü", 640, 1300, "Şefin seçtiği tavuk tabağı ve içecek.", null, "sefin-menusu.png"],
+      ["Çocuk Dünyası Menüleri Lipton Ice Tea ile", 340, 720, "Minik tavuk tabağı, oyuncak ve Lipton Ice Tea.", null, "cocuk-dunyasi-menuleri-lipton-ice-tea-ile.png"],
+      ["Çocuk Dünyası Menüleri Tropicana ile", 340, 700, "Minik tavuk tabağı, oyuncak ve Tropicana meyve suyu.", null, "cocuk-dunyasi-menuleri-tropicana-ile.png"],
+      ["The Tavuk Menü", 585, 1050, "The Tavuk tabağı ve kutu içecek.", null, "the-tavuk.png"],
+      ["Peynirlim Menü", 585, 1140, "Peynirlim tabağı ve kutu içecek.", null, "peynirlim.png"],
+      ["Tavuk Teriyaki Menü", 585, 1090, "Tavuk Teriyaki tabağı ve kutu içecek.", null, "tavuk-teriyaki.png"],
+      ["Kekiklim Menü", 585, 1030, "Kekiklim tabağı ve kutu içecek.", null, "kekiklim.png"],
+      ["Kremantar Menü", 585, 1180, "Kremantar tabağı ve kutu içecek.", null, "kremantar.png"],
+      ["Bi'Köri Menü", 585, 1110, "Bi'Köri tabağı ve kutu içecek.", null, "bi-kori.png"],
+      ["Közlüce Menü", 585, 1060, "Közlüce tabağı ve kutu içecek.", null, "kozluce.png"],
+      ["Barbeküs Menü", 585, 1120, "Barbeküs tabağı ve kutu içecek.", null, "barbekus.png"],
+      ["Labiate Menü", 585, 1070, "Labiate tabağı ve kutu içecek.", null, "labiate.png"],
+      ["Café de Paris Menü", 585, 1130, "Café de Paris soslu tavuk ve kutu içecek.", null, "cafe-de-paris-soslu-tavuk.png"],
+      ["Mangal Köfte Menü", 615, 1250, "Mangal Köfte tabağı ve kutu içecek.", null, "mangal-kofte.png"],
+      ["Kendini Beğenmiş Köfte Menü", 625, 1290, "Kendini Beğenmiş Köfte tabağı ve kutu içecek.", null, "kendini-begenmis-kofte.png"],
+      ["Linguine Alfredo Menü", 560, 1180, "Linguine Alfredo ve kutu içecek.", "Şefin Makarnaları", "linguine-alfredo.png"],
+      ["Penne Napoliten Menü", 540, 1080, "Penne Napoliten ve kutu içecek.", "Şefin Makarnaları", "penne-napoliten.png"]
     ]
   },
-  Tavuklar: {
+  "Tavuklar": {
     varyant: YAN_URUN,
     satirlar: [
-      ["The Tavuk", 525, 820, "Sadeliği sevenler için baharatlı ızgara tavuk."],
-      ["Peynirlim", 525, 910, "Üzerinde eriyen peynirlerle ızgara tavuk."],
-      ["Tavuk Teriyaki", 525, 860, "Tatlı ve tuzlu teriyaki sosuyla Uzak Doğu esintisi."],
-      ["Bi'Köri", 525, 880, "Köri soslu, yumuşacık tavuk parçaları."],
-      ["Café de Paris Soslu Tavuk", 525, 900, "Tereyağlı ve otlu Fransız sosuyla tavuk."],
-      ["Bademli Çıtır Schnitzel", 535, 980, "Bademli kaplamasıyla çıtır çıtır tavuk göğsü."],
-      ["Kekikli Tavuk", 495, 790, "Kekik ve zeytinyağıyla marine edilmiş tavuk."],
-      ["Barbekü Soslu Tavuk", 510, 870, "İsli barbekü sosuyla ızgara tavuk."],
-      ["Mantarlı Tavuk", 515, 850, "Sotelenmiş mantarlı sosla tavuk."],
-      ["Kremalı Tavuk", 515, 940, "Kremalı beyaz sosla yumuşak tavuk."],
-      ["Acılı Tavuk", 505, 830, "Acı sevenler için kırmızı biberli sos."],
-      ["Ballı Hardallı Tavuk", 515, 860, "Bal ve hardalın tatlı-ekşi uyumu."],
-      ["Meksika Soslu Tavuk", 520, 870, "Biber, mısır ve fasulyeli Meksika sosu."],
-      ["Fesleğenli Tavuk", 505, 810, "Taze fesleğen ve domates sosuyla tavuk."],
-      ["Tavuk Şiş", 485, 760, "Şişte pişen marine tavuk parçaları."],
-      ["Izgara Tavuk Göğsü", 475, 640, "Sade ızgara tavuk göğsü, hafif bir seçenek."],
-      ["Çıtır Tavuk", 495, 990, "Altın renginde kızarmış çıtır tavuk."],
-      ["Tavuk Fajita", 530, 890, "Renkli biberlerle sotelenmiş fajita tavuk."],
-      ["Limonlu Tavuk", 495, 780, "Limon ve karabiberle ferah bir lezzet."],
-      ["Sarımsaklı Tavuk", 505, 820, "Sarımsaklı tereyağı sosuyla tavuk."]
+      ["The Tavuk", 525, 820, "Sadeliği sevenler için baharatlı ızgara tavuk.", null, "the-tavuk.png"],
+      ["Tavuk Teriyaki", 525, 860, "Tatlı ve tuzlu teriyaki sosuyla Uzak Doğu esintisi.", null, "tavuk-teriyaki.png"],
+      ["Peynirlim", 525, 910, "Üzerinde eriyen peynirlerle ızgara tavuk.", null, "peynirlim.png"],
+      ["Alinazik Tavuk", 545, 930, "Közlenmiş patlıcanlı yoğurt yatağında tavuk.", null, "alinazik-tavuk.png"],
+      ["Bademli Çıtır Schnitzel", 535, 980, "Bademli kaplamasıyla çıtır çıtır tavuk göğsü.", null, "bademli-citir-schnitzel.png"],
+      ["Baharatlım", 515, 840, "Bol baharatla marine edilmiş ızgara tavuk.", null, "baharatlim.png"],
+      ["Barbeküs", 525, 890, "Barbekü soslu, isli lezzette tavuk.", null, "barbekus.png"],
+      ["Bi'Köri", 525, 880, "Köri soslu, yumuşacık tavuk parçaları.", null, "bi-kori.png"],
+      ["Bi'Margarita", 535, 900, "Domates, mozzarella ve fesleğenle tavuk.", null, "bi-margarita.png"],
+      ["Café de Paris Soslu Tavuk", 525, 900, "Tereyağlı ve otlu Fransız sosuyla tavuk.", null, "cafe-de-paris-soslu-tavuk.png"],
+      ["Chili Lokumu (Hafif Acı)", 525, 870, "Hafif acı chili soslu lokum gibi tavuk.", null, "chili-lokumu-hafif-aci.png"],
+      ["Efsane Buffalo (Orta Acı)", 525, 880, "Orta acı buffalo soslu tavuk.", null, "efsane-buffalo-orta-aci.png"],
+      ["Fülfül (Süper Acı)", 525, 860, "Acıyı sevenlere süper acı soslu tavuk.", null, "fulful-super-aci.png"],
+      ["Kekiklim", 495, 790, "Kekik ve zeytinyağıyla marine edilmiş tavuk.", null, "kekiklim.png"],
+      ["Kendini Beğenmiş Tavuk (Çok Acı)", 535, 880, "Çok acı, kendinden emin bir tavuk tabağı.", null, "kendini-begenmis-tavuk-cok-aci.png"],
+      ["Közlüce", 525, 850, "Közlenmiş biber ve domatesle tavuk.", null, "kozluce.png"],
+      ["Kremantar", 525, 950, "Kremalı mantar soslu tavuk.", null, "kremantar.png"],
+      ["Labiate", 525, 830, "Nane ve kekik gibi otlarla tavuk.", null, "labiate.png"],
+      ["Mucidinden Soslu Tavuk", 525, 890, "Markanın imza sosuyla tavuk.", null, "mucidinden-soslu-tavuk.png"],
+      ["Sriracha Soslu Tavuk (Çok Acı)", 525, 870, "Sriracha sosuyla çok acı tavuk.", null, "sriracha-soslu-tavuk-cok-aci.png"],
+      ["Şefin Tavası", 565, 960, "Şefin özel tavasında sebzeli tavuk.", null, "sefin-tavasi.png"]
     ]
   },
-  Köfteler: {
+  "Köfteler": {
     varyant: YAN_URUN,
     satirlar: [
-      ["Izgara Köfte", 545, 920, "Közde pişen klasik ızgara köfte."],
-      ["Kaşarlı Köfte", 565, 1010, "İçinde eriyen kaşarıyla köfte."],
-      ["Kremalı Mantarlı Köfte", 575, 1050, "Köfte ve kremalı mantar sosunun buluşması."],
-      ["Barbekü Köfte", 560, 990, "Barbekü soslu ızgara köfte."],
-      ["Acılı Köfte", 555, 960, "Pul biberli, acı sevenlere köfte."],
-      ["Peynirli Köfte", 565, 1000, "Beyaz peynirle zenginleşen köfte."],
-      ["Domates Soslu Köfte", 550, 940, "Ev usulü domates soslu köfte."],
-      ["Köfte Burger", 495, 1080, "Izgara köfteli, bol malzemeli burger."]
+      ["Kendini Beğenmiş Köfte", 565, 1010, "Acılı sosla servis edilen ızgara köfte.", null, "kendini-begenmis-kofte.png"],
+      ["Mangal Köfte", 555, 990, "Mangalda pişmiş gibi lezzetli ızgara köfte.", null, "mangal-kofte.png"]
     ]
   },
-  Makarnalar: {
+  "Makarnalar": {
     varyant: BOY,
     satirlar: [
-      ["Linguine Alfredo", 375, 880, "Kremalı Alfredo sosuyla linguine.", "Şefin Makarnaları"],
-      ["Linguine Napoliten", 375, 720, "Domates ve fesleğenli klasik sos.", "Şefin Makarnaları"],
-      ["Linguine Schnitzel", 375, 960, "Pesto soslu makarna ve çıtır schnitzel.", "Şefin Makarnaları"],
-      ["Penne Arrabbiata", 365, 740, "Acılı domates soslu penne.", "Şefin Makarnaları"],
-      ["Penne Pesto", 365, 810, "Fesleğenli pesto sosuyla penne.", "Şefin Makarnaları"],
-      ["Mantarlı Fettuccine", 385, 850, "Kremalı mantar soslu fettuccine.", "Şefin Makarnaları"],
-      ["Spagetti Bolonez", 395, 900, "Kıymalı bolonez sosuyla spagetti.", "Şefin Makarnaları"],
-      ["Tavuklu Kremalı Penne", 395, 920, "Tavuk parçaları ve kremalı sos.", "Şefin Makarnaları"]
+      ["Linguine Alfredo", 495, 880, "Kremalı alfredo soslu linguine.", "Şefin Makarnaları", "linguine-alfredo.png"],
+      ["Linguine Napoliten", 475, 760, "Domates soslu linguine.", "Şefin Makarnaları", "linguine-napoliten.png"],
+      ["Linguine Schnitzel", 525, 980, "Domates soslu linguine ve çıtır schnitzel.", "Şefin Makarnaları", "linguine-schnitzel.png"],
+      ["Penne Alfredo", 495, 870, "Kremalı alfredo soslu penne.", "Şefin Makarnaları", "penne-alfredo.png"],
+      ["Penne Napoliten", 475, 750, "Domates soslu penne.", "Şefin Makarnaları", "penne-napoliten.png"],
+      ["Penne Schnitzel", 525, 970, "Domates soslu penne ve çıtır schnitzel.", "Şefin Makarnaları", "penne-schnitzel.png"]
     ]
   },
-  Salatalar: {
+  "Salatalar": {
     varyant: [],
     satirlar: [
-      ["Tavuklu Sezar Salata", 395, 560, "Izgara tavuk, kruton ve sezar sos."],
-      ["Akdeniz Salata", 345, 380, "Zeytin, beyaz peynir ve taze yeşillikler."],
-      ["Ton Balıklı Salata", 385, 450, "Ton balığı, mısır ve mevsim yeşillikleri."],
-      ["Kinoalı Salata", 365, 410, "Kinoa, nar ve taze nane."],
-      ["Çıtır Tavuklu Salata", 405, 620, "Çıtır tavuk parçalarıyla doyurucu salata."],
-      ["Hellimli Salata", 395, 520, "Izgara hellim peyniri ve roka."],
-      ["Mevsim Salata", 245, 180, "Günün taze sebzeleriyle hafif salata."],
-      ["Ballı Hardallı Tavuk Salata", 405, 590, "Ballı hardal soslu tavuklu salata."]
+      ["Çıtır Tavuklum", 445, 620, "Yeşillikler üzerinde çıtır tavuk parçaları.", null, "citir-tavuklum.png"],
+      ["Humuslu Falafel Salata", 435, 590, "Humus ve falafelle doyurucu salata.", null, "humuslu-falafel-salata.png"],
+      ["Schnitzel Salata", 455, 650, "Yeşillikler ve dilimlenmiş schnitzel.", null, "schnitzel-salata.png"],
+      ["Sezarım Tavuklum", 445, 610, "Sezar soslu, ızgara tavuklu salata.", null, "sezarim-tavuklum.png"],
+      ["Şefin Salatası", 425, 480, "Şefin seçtiği mevsim yeşillikleri.", null, "sefin-salatasi.png"]
     ]
   },
-  Çorbalar: {
+  "Çorbalar": {
     varyant: [],
     satirlar: [
-      ["Domates Çorbası", 145, 210, "Kremalı ve sıcacık domates çorbası."],
-      ["Mercimek Çorbası", 145, 230, "Limonuyla klasik mercimek çorbası."],
-      ["Tavuk Suyu Çorbası", 155, 190, "Şehriyeli tavuk suyu çorbası."],
-      ["Ezogelin Çorbası", 145, 240, "Bulgurlu, naneli ezogelin."],
-      ["Mantar Çorbası", 155, 220, "Kremalı mantar çorbası."]
+      ["Domates Çorbası", 135, 190, "Kremalı domates çorbası.", null, "domates-corbasi.png"],
+      ["Mercimek Çorbası", 135, 210, "Limon ve kırmızı biberle mercimek çorbası.", null, "mercimek-corbasi.png"],
+      ["Tavuk Suyu Çorbası", 145, 180, "Şehriyeli, tavuk etli çorba.", null, "tavuk-suyu-corbasi.png"]
     ]
   },
-  Başlangıçlar: {
+  "Başlangıçlar": {
     varyant: BOY,
     satirlar: [
-      ["Patates Kızartması", 145, 420, "Altın renginde çıtır patates."],
-      ["Churros Patates", 175, 480, "Tırtıklı, baharatlı churros patates."],
-      ["Soğan Halkası", 165, 390, "Çıtır kaplamalı soğan halkaları."],
-      ["Çıtır Tavuk Parçaları", 245, 560, "Soslarıyla çıtır tavuk parçaları."],
-      ["Mozzarella Stick", 215, 470, "İçi eriyen mozzarella çubukları."],
-      ["Sigara Böreği", 185, 410, "Peynirli çıtır sigara böreği."],
-      ["Humus", 165, 330, "Tahinli, zeytinyağlı humus."],
-      ["Baharatlı Patates", 155, 440, "Özel baharat karışımlı elma dilim patates."],
-      ["Nugget 6'lı", 195, 380, "Altı adet tavuk nugget."],
-      ["Nugget 9'lu", 265, 570, "Dokuz adet tavuk nugget."]
+      ["Churros Patates", 165, 420, "Yıldız şeklinde, çıtır churros patates.", null, "churros-patates.png"],
+      ["Falafel", 175, 360, "Nohuttan çıtır falafel topları.", null, "falafel.png"],
+      ["Humus", 145, 280, "Tahinli, zeytinyağlı humus.", null, "humus.png"],
+      ["Peynir Çubukları", 185, 430, "Eriyen peynirli çıtır çubuklar.", null, "peynir-cubuklari.png"],
+      ["Peynirli Patates Topları", 175, 410, "İçi cheddarlı patates topları.", null, "peynirli-patates-toplari.png"],
+      ["Çıtır Tavuk Küpleri", 195, 450, "Lokmalık çıtır tavuk küpleri.", null, "citir-tavuk-kupleri.png"],
+      ["Karışık Başlangıç Tabağı", 345, 880, "Birkaç başlangıcın bir arada olduğu paylaşım tabağı.", null, "karisik-baslangic-tabagi.png"],
+      ["Alinazik", 155, 260, "Közlenmiş patlıcan ve sarımsaklı yoğurt.", null, "alinazik.png"],
+      ["Beğendi", 155, 290, "Kremalı patlıcan beğendi.", null, "begendi.png"],
+      ["Beş Baharatlı Patates (Büyük)", 155, 480, "Beş çeşit baharatla patates, büyük boy.", null, "bes-baharatli-patates-buyuk.png"],
+      ["Beş Baharatlı Patates (Orta)", 120, 340, "Beş çeşit baharatla patates, orta boy.", null, "bes-baharatli-patates-orta.png"],
+      ["Klasik Patates (Büyük)", 145, 460, "Klasik patates kızartması, büyük boy.", null, "klasik-patates-buyuk.png"],
+      ["Klasik Patates (Orta)", 110, 320, "Klasik patates kızartması, orta boy.", null, "klasik-patates-orta.png"]
     ]
   },
-  Tatlılar: {
+  "Tatlılar": {
     varyant: [],
     satirlar: [
-      ["Sufle", 195, 480, "İçi akışkan sıcak çikolatalı sufle.", "Tatlı Dünyası"],
-      ["Cheesecake", 215, 450, "Frambuaz soslu cheesecake.", "Tatlı Dünyası"],
-      ["Tiramisu", 215, 430, "Kahveli, kakaolu tiramisu.", "Tatlı Dünyası"],
-      ["Brownie", 185, 460, "Cevizli, yoğun çikolatalı brownie.", "Tatlı Dünyası"],
-      ["Waffle", 235, 560, "Meyveli ve çikolatalı waffle.", "Tatlı Dünyası"],
-      ["Profiterol", 195, 420, "Çikolata soslu profiterol.", "Tatlı Dünyası"],
-      ["Fırın Sütlaç", 165, 310, "Üzeri kızarmış fırın sütlaç.", "Tatlı Dünyası"],
-      ["Magnolia", 185, 380, "Muzlu ve bisküvili magnolia.", "Tatlı Dünyası"]
+      ["Pastel de Nata", 145, 290, "Portekiz usulü kremalı tart.", "Tatlı Dünyası", "pastel-de-nata.png"],
+      ["Fındıklı Fırın Sütlaç", 135, 310, "Üzeri fındıklı fırın sütlaç.", "Tatlı Dünyası", "findikli-firin-sutlac.png"],
+      ["Tiramisu", 165, 380, "Kahveli, mascarponeli İtalyan tatlısı.", "Tatlı Dünyası", "tiramisu.png"]
     ]
   },
-  İçecekler: {
+  "İçecekler": {
     varyant: [],
     satirlar: [
-      ["Pepsi Kutu (33 cl)", 65, 140, "Soğuk kutu Pepsi.", "Pepsi"],
-      ["Pepsi (1 L)", 95, 420, "Paylaşmak için litrelik Pepsi.", "Pepsi"],
-      ["Pepsi Max Kutu (33 cl)", 65, 2, "Şekersiz Pepsi Max.", "Pepsi"],
-      ["7Up Kutu (33 cl)", 65, 130, "Limon aromalı gazlı içecek.", "Pepsi"],
-      ["Yedigün Kutu (33 cl)", 65, 150, "Portakal aromalı gazlı içecek.", "Yedigün"],
-      ["Yedigün (1 L)", 95, 450, "Litrelik Yedigün.", "Yedigün"],
-      ["Lipton Ice Tea Şeftali", 70, 90, "Şeftalili soğuk çay.", "Lipton"],
-      ["Lipton Ice Tea Limon", 70, 90, "Limonlu soğuk çay.", "Lipton"],
-      ["Erikli Su (500 ml)", 25, 0, "Doğal kaynak suyu.", "Erikli"],
-      ["Erikli Su (1,5 L)", 40, 0, "Büyük boy kaynak suyu.", "Erikli"],
-      ["Ayran (300 ml)", 45, 110, "Köpüklü ayran.", "Sütaş"],
-      ["Ayran (1 L)", 85, 360, "Litrelik ayran.", "Sütaş"],
-      ["Limonata", 75, 160, "Ev yapımı taze limonata."],
-      ["Soda", 35, 0, "Sade maden suyu."],
-      ["Portakal Suyu", 85, 120, "Taze sıkılmış portakal suyu."]
+      ["Portakal Suyu", 95, 110, "Taze sıkılmış portakal suyu.", null, "portakal-suyu.png"],
+      ["Limonata", 85, 120, "Ev yapımı limonata.", null, "limonata.png"],
+      ["Karadut Suyu", 95, 120, "Serinletici karadut suyu.", null, "karadut-suyu.png"],
+      ["Çilekli Limonata", 95, 130, "Çilekli ev yapımı limonata.", null, "cilekli-limonata.png"],
+      ["Karadutlu Limonata", 95, 130, "Karadutlu ev yapımı limonata.", null, "karadutlu-limonata.png"],
+      ["7up (1 L)", 85, 420, "Litrelik limon aromalı gazlı içecek.", "7Up", "7up-1-l.png"],
+      ["7up (33 cl)", 55, 140, "Kutu limon aromalı gazlı içecek.", "7Up", "7up-33-cl.png"],
+      ["Ayran", 40, 70, "Soğuk ve köpüklü ayran.", null, "ayran.jpg"],
+      ["Damla Soda (20 cl)", 30, 0, "Sade maden suyu.", "Damla", "damla-soda-20-cl.png"],
+      ["Damla Su (50 cl)", 20, 0, "Kaynak suyu.", "Damla", "damla-su-50-cl.png"],
+      ["Lipton Ice Tea Limon (33 cl)", 55, 100, "Limonlu soğuk çay.", "Lipton", "lipton-ice-tea-limon-33-cl.png"],
+      ["Lipton Ice Tea Mango (33 cl)", 55, 105, "Mangolu soğuk çay.", "Lipton", "lipton-ice-tea-mango-33-cl.png"],
+      ["Lipton Ice Tea Şeftali (33 cl)", 55, 105, "Şeftalili soğuk çay.", "Lipton", "lipton-ice-tea-seftali-33-cl.png"],
+      ["Pepsi (1 L)", 85, 430, "Litrelik kola.", "Pepsi", "pepsi-1-l.png"],
+      ["Pepsi (33 cl)", 55, 140, "Kutu kola.", "Pepsi", "pepsi-33-cl.png"],
+      ["Pepsi Zero Sugar (1 L)", 85, 5, "Şekersiz litrelik kola.", "Pepsi", "pepsi-zero-sugar-1-l.png"],
+      ["Pepsi Zero Sugar (33 cl)", 55, 2, "Şekersiz kutu kola.", "Pepsi", "pepsi-zero-sugar-33-cl.png"],
+      ["Tropicana Karışık (33 cl)", 60, 150, "Karışık meyve suyu.", "Tropicana", "tropicana-karisik-33-cl.png"]
     ]
   },
   "Çocuk Dünyası": {
-    varyant: ICECEK_SECIMI,
+    varyant: [],
     satirlar: [
-      ["Çocuk Menü Nugget", 295, 620, "Nugget, patates, içecek ve sürpriz oyuncak."],
-      ["Çocuk Menü Köfte", 315, 680, "Mini köfteler, patates ve içecek."],
-      ["Çocuk Menü Makarna", 285, 590, "Domates soslu makarna ve içecek."],
-      ["Çocuk Menü Tavuk", 305, 640, "Mini ızgara tavuk, pilav ve içecek."],
-      ["Çocuk Menü Schnitzel", 315, 700, "Çıtır schnitzel, patates ve içecek."]
+      ["Çıtır Çıtır Tavuklum", 305, 640, "8 parça çıtır tavuk, patates ve içecek.", null, "citir-citir-tavuklum.png"],
+      ["Neşeli Tavuklum", 295, 600, "Mini ızgara tavuk, pilav ve içecek.", null, "neseli-tavuklum.png"],
+      ["Sevimli Köftem", 315, 650, "Mini köfteler, patates ve içecek.", null, "sevimli-koftem.png"]
     ]
   }
 };
 
+// Kategori resmi = o kategorideki ilk ürünün fotoğrafı
+for (const k of kategoriler) k.image = foto(URUNLER[k.name]!.satirlar[0]![5]);
+
 const urunler: Product[] = [];
 for (const [kategoriAdi, { varyant, satirlar }] of Object.entries(URUNLER)) {
   const k = kat(kategoriAdi);
-  const fotolar = FOTOGRAFLAR[k.slug]!;
-  satirlar.forEach(([name, price, calories, description, markaAdi], i) => {
-    // Adı birebir aynı olan gerçek ürün varsa onun fotoğrafı, yoksa sıradaki fotoğraf
-    const ayni = fotolar.findIndex(([ad]) => ad.toLocaleLowerCase("tr") === name.toLocaleLowerCase("tr"));
-    const sira = ayni >= 0 ? ayni : i % fotolar.length;
+  satirlar.forEach(([name, price, calories, description, markaAdi, dosya], i) => {
     const indirimli = rastgele() < 0.18;
     const puan = Math.round((3.6 + rastgele() * 1.4) * 10) / 10;
     urunler.push({
@@ -281,7 +270,7 @@ for (const [kategoriAdi, { varyant, satirlar }] of Object.entries(URUNLER)) {
       oldPrice: indirimli ? Math.round(price * 1.2 / 5) * 5 : null,
       categoryId: k.id,
       brandId: marka(markaAdi ?? "Tavuk Dünyası").id,
-      images: [foto(fotolar[sira]![1]), foto(fotolar[(sira + 1) % fotolar.length]![1])],
+      images: [foto(dosya)],
       variants: varyant,
       rating: puan,
       reviewCount: Math.floor(5 + rastgele() * 240),
@@ -298,7 +287,7 @@ const KAMPANYA_GORSELI = ["/img/bannerlar/banner-1.jpg", "/img/bannerlar/banner-
 const urunId = (ad: string) => urunler.find(u => u.name === ad)!.id;
 const kampanyalar: Campaign[] = [
   { title: "Yılbaşı Menüleri", description: "Yılbaşına özel menülerde %20 indirim.", discountPercent: 20,
-    productIds: ["Aile Menüsü", "Dört Dörtlük Menü", "Paylaşım Menüsü"].map(urunId), validUntil: "2026-12-31" },
+    productIds: ["Dört Dörtlük Menü", "Lezzet İkilisi Menü", "Akılalmaz Lezzet Üçlüsü Menü"].map(urunId), validUntil: "2026-12-31" },
   { title: "Makarna Günleri", description: "Bütün Şefin Makarnaları'nda %15 indirim.", discountPercent: 15,
     productIds: urunler.filter(u => u.brandId === marka("Şefin Makarnaları").id).map(u => u.id), validUntil: "2027-01-15" },
   { title: "Tatlıya Tatlı", description: "Tatlılarda ikincisine %50 indirim.", discountPercent: 50,

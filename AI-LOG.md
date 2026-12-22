@@ -75,6 +75,12 @@ Her kayıtta şunlar yazıyor: ne istendi, yapay zeka ne üretti, nasıl kontrol
 - **Çıktı:** Tarayıcıda gerçek sitenin kategori sayfaları açıldı, resim adresleri toplandı, 75 ürün fotoğrafı ve 5 slider resmi bir kez indirildi (~10 MB). `veri-uret.ts` her ürüne fotoğraf atıyor: adı birebir aynıysa o ürünün fotoğrafı, değilse kendi kategorisinden sıradaki fotoğraf. Kategori ve kampanya resimleri de bu fotoğraflardan seçildi.
 - **Kontrol:** 3 fotoğrafın adresi özel karakter yüzünden inmedi, onlar listeden çıkarıldı. Sitenin beyaz logosu beyaz başlıkta görünmediği için kendi logomuz kaldı. Sayfalarda kırık resim kalmadı (`og:image` varsayılanı da düzeltildi). Tip kontrolü geçti.
 
+
+### 14. Gerçek ürün adları — 22.12.2026
+- **İstek:** Ürün adları uydurmaydı, fotoğraflarla tutmuyordu; adların da gerçek sitedeki gibi olması istendi.
+- **Çıktı:** Eksik 11 fotoğraf da indirildi; gerçek sitedeki 86 ürünün hepsi ad + fotoğraf olarak eklendi. 100'e tamamlamak için 14 "… Menü" ürünü eklendi. Markalar gerçek ürünlere göre değişti (Yedigün, Erikli, Sütaş yerine 7Up, Damla, Tropicana). Her ürün artık yalnızca kendi fotoğrafını gösteriyor.
+- **Not:** Açıklamalar, fiyatlar ve kaloriler yine bizim yazdığımız uydurma değerlerdir.
+- **Kontrol:** 12 sayfa 200 döndü, 72 resim adresinde kırık yok, tip kontrolü geçti.
 ---
 
 ## Benim (öğrencinin) yaptıklarım

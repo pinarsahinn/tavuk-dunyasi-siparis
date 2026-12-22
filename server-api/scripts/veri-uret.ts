@@ -41,12 +41,30 @@ const KATEGORI_LISTESI: [string, string][] = [
   ["İçecekler", "Soğuk içecekler, ayran ve su"],
   ["Çocuk Dünyası", "Minikler için özel hazırlanmış menüler"]
 ];
+// ---------------- Fotoğraflar ----------------
+// Hoca "sitedeki resimleri veya benzerlerini kullanın" dedi. Bu yüzden ürün
+// fotoğrafları gerçek Tavuk Dünyası Online Sipariş sitesinden alındı ve
+// public/img/urunler/ klasörüne kondu. Liste: kategori → [gerçek ürün adı, dosya adı]
+const FOTOGRAFLAR: Record<string, [ad: string, dosya: string][]> = {
+  "menuler": [["Churros Patates'i Abartıyoruz Menüsü", "churros-patates-i-abartiyoruz-menusu.png"], ["Churros Patates'i Daha Da Abartıyoruz Menüsü", "churros-patates-i-daha-da-abartiyoruz-menusu.png"], ["Akılalmaz Lezzet Üçlüsü Menü", "akilalmaz-lezzet-uclusu-menu.png"], ["Dört Dörtlük Menü", "dort-dortluk-menu.png"], ["Lezzet İkilisi Menü", "lezzet-i-kilisi-menu.png"], ["Lezzette Tek Menü", "lezzette-tek-menu.png"], ["Maç Menüsü", "mac-menusu.png"], ["Mucidinden Menü", "mucidinden-menu.png"], ["Schnitzel Menü", "schnitzel-menu.png"], ["Şefin Menüsü", "sefin-menusu.png"]],
+  "makarnalar": [["Linguine Alfredo", "linguine-alfredo.png"], ["Linguine Napoliten", "linguine-napoliten.png"], ["Linguine Schnitzel", "linguine-schnitzel.png"], ["Penne Alfredo", "penne-alfredo.png"], ["Penne Napoliten", "penne-napoliten.png"], ["Penne Schnitzel", "penne-schnitzel.png"]],
+  "tavuklar": [["The Tavuk", "the-tavuk.png"], ["Tavuk Teriyaki", "tavuk-teriyaki.png"], ["Peynirlim", "peynirlim.png"], ["Alinazik Tavuk", "alinazik-tavuk.png"], ["Bademli Çıtır Schnitzel", "bademli-citir-schnitzel.png"], ["Baharatlım", "baharatlim.png"], ["Barbeküs", "barbekus.png"], ["Café de Paris Soslu Tavuk", "cafe-de-paris-soslu-tavuk.png"], ["Chili Lokumu", "chili-lokumu.png"], ["Efsane Buffalo", "efsane-buffalo.png"], ["Fülfül", "fulful.png"], ["Kekiklim", "kekiklim.png"], ["Kendini Beğenmiş Tavuk", "kendini-begenmis-tavuk.png"], ["Közlüce", "kozluce.png"], ["Kremantar", "kremantar.png"], ["Labiate", "labiate.png"], ["Mucidinden Soslu Tavuk", "mucidinden-soslu-tavuk.png"], ["Sriracha Soslu Tavuk", "sriracha-soslu-tavuk.png"], ["Şefin Tavası", "sefin-tavasi.png"]],
+  "kofteler": [["Kendini Beğenmiş Köfte", "kendini-begenmis-kofte.png"], ["Mangal Köfte", "mangal-kofte.png"]],
+  "salatalar": [["Çıtır Tavuklum", "citir-tavuklum.png"], ["Humuslu Falafel Salata", "humuslu-falafel-salata.png"], ["Schnitzel Salata", "schnitzel-salata.png"], ["Sezarım Tavuklum", "sezarim-tavuklum.png"], ["Şefin Salatası", "sefin-salatasi.png"]],
+  "baslangiclar": [["Churros Patates", "churros-patates.png"], ["Falafel", "falafel.png"], ["Humus", "humus.png"], ["Peynir Çubukları", "peynir-cubuklari.png"], ["Peynirli Patates Topları", "peynirli-patates-toplari.png"], ["Çıtır Tavuk Küpleri", "citir-tavuk-kupleri.png"], ["Karışık Başlangıç Tabağı", "karisik-baslangic-tabagi.png"], ["Alinazik", "alinazik.png"], ["Beğendi", "begendi.png"], ["Beş Baharatlı Patates", "bes-baharatli-patates.png"], ["Klasik Patates", "klasik-patates.png"]],
+  "corbalar": [["Domates Çorbası", "domates-corbasi.png"], ["Mercimek Çorbası", "mercimek-corbasi.png"], ["Tavuk Suyu Çorbası", "tavuk-suyu-corbasi.png"]],
+  "tatlilar": [["Pastel de Nata", "pastel-de-nata.png"], ["Fındıklı Fırın Sütlaç", "findikli-firin-sutlac.png"], ["Tiramisu", "tiramisu.png"]],
+  "icecekler": [["Portakal Suyu", "portakal-suyu.png"], ["Limonata", "limonata.png"], ["Karadut Suyu", "karadut-suyu.png"], ["Çilekli Limonata", "cilekli-limonata.png"], ["7up", "7up.png"], ["Ayran", "ayran.jpg"], ["Soda", "soda.png"], ["Su", "su.png"], ["Lipton Ice Tea Limon", "lipton-ice-tea-limon.png"], ["Lipton Ice Tea Şeftali", "lipton-ice-tea-seftali.png"], ["Pepsi 1 L", "pepsi-1-l.png"], ["Pepsi Kutu", "pepsi-kutu.png"], ["Pepsi Zero", "pepsi-zero.png"], ["Tropicana", "tropicana.png"]],
+  "cocuk-dunyasi": [["Neşeli Tavuklum", "neseli-tavuklum.png"], ["Sevimli Köftem", "sevimli-koftem.png"]],
+};
+const foto = (dosya: string) => `/img/urunler/${dosya}`;
+
 const kategoriler: Category[] = KATEGORI_LISTESI.map(([name, description], i) => ({
   id: i + 1,
   slug: slugYap(name),
   name,
   description,
-  image: `/img/kategoriler/${slugYap(name)}.svg`,
+  image: foto(FOTOGRAFLAR[slugYap(name)]![0]![1]),
   order: i + 1
 }));
 const kat = (ad: string) => kategoriler.find(k => k.name === ad)!;
@@ -247,7 +265,11 @@ const URUNLER: Record<string, { varyant: ProductVariant[]; satirlar: Satir[] }> 
 const urunler: Product[] = [];
 for (const [kategoriAdi, { varyant, satirlar }] of Object.entries(URUNLER)) {
   const k = kat(kategoriAdi);
+  const fotolar = FOTOGRAFLAR[k.slug]!;
   satirlar.forEach(([name, price, calories, description, markaAdi], i) => {
+    // Adı birebir aynı olan gerçek ürün varsa onun fotoğrafı, yoksa sıradaki fotoğraf
+    const ayni = fotolar.findIndex(([ad]) => ad.toLocaleLowerCase("tr") === name.toLocaleLowerCase("tr"));
+    const sira = ayni >= 0 ? ayni : i % fotolar.length;
     const indirimli = rastgele() < 0.18;
     const puan = Math.round((3.6 + rastgele() * 1.4) * 10) / 10;
     urunler.push({
@@ -259,7 +281,7 @@ for (const [kategoriAdi, { varyant, satirlar }] of Object.entries(URUNLER)) {
       oldPrice: indirimli ? Math.round(price * 1.2 / 5) * 5 : null,
       categoryId: k.id,
       brandId: marka(markaAdi ?? "Tavuk Dünyası").id,
-      images: [`/img/urunler/${k.slug}.svg`, `/img/urunler/${k.slug}-2.svg`],
+      images: [foto(fotolar[sira]![1]), foto(fotolar[(sira + 1) % fotolar.length]![1])],
       variants: varyant,
       rating: puan,
       reviewCount: Math.floor(5 + rastgele() * 240),
@@ -272,6 +294,7 @@ for (const [kategoriAdi, { varyant, satirlar }] of Object.entries(URUNLER)) {
 }
 
 // ---------------- Kampanyalar ----------------
+const KAMPANYA_GORSELI = ["/img/bannerlar/banner-1.jpg", "/img/bannerlar/banner-2.jpg", "/img/bannerlar/banner-5.jpg", foto("mercimek-corbasi.png")];
 const urunId = (ad: string) => urunler.find(u => u.name === ad)!.id;
 const kampanyalar: Campaign[] = [
   { title: "Yılbaşı Menüleri", description: "Yılbaşına özel menülerde %20 indirim.", discountPercent: 20,
@@ -282,16 +305,16 @@ const kampanyalar: Campaign[] = [
     productIds: urunler.filter(u => u.categoryId === kat("Tatlılar").id).map(u => u.id), validUntil: "2027-01-31" },
   { title: "Çorba Mevsimi", description: "Kış boyunca çorbalarda %10 indirim.", discountPercent: 10,
     productIds: urunler.filter(u => u.categoryId === kat("Çorbalar").id).map(u => u.id), validUntil: "2027-02-28" }
-].map((c, i) => ({ id: i + 1, slug: slugYap(c.title), image: `/img/kampanyalar/kampanya-${i + 1}.svg`, ...c }));
+].map((c, i) => ({ id: i + 1, slug: slugYap(c.title), image: KAMPANYA_GORSELI[i]!, ...c }));
 
 // ---------------- Bannerlar (ana sayfa slider) ----------------
 const bannerlar: Banner[] = [
   { title: "Yeni Yıl!", subtitle: "Yılbaşı menülerinde %20 indirim", link: "/kampanyalar", color: "#96004B" },
-  { title: "Şefin Makarnaları", subtitle: "Yeni linguine çeşitleri menüde", link: "/marka/sefin-makarnalari", color: "#FF3C00" },
+  { title: "Şefin Tavuklu Makarnaları", subtitle: "Yeni linguine çeşitleri menüde", link: "/marka/sefin-makarnalari", color: "#FF3C00" },
   { title: "Churros Patates", subtitle: "Abartıyoruz menüsüyle tanış", link: "/kategori/menuler", color: "#5B2A86" },
-  { title: "Çorba Mevsimi", subtitle: "Sıcacık çorbalarda %10 indirim", link: "/kategori/corbalar", color: "#B3541E" },
+  { title: "Köfte Severlere", subtitle: "Mangal ve Kendini Beğenmiş Köfte", link: "/kategori/kofteler", color: "#B3541E" },
   { title: "Tatlıya Tatlı", subtitle: "İkinci tatlıya %50 indirim", link: "/kategori/tatlilar", color: "#7A1F3D" }
-].map((b, i) => ({ id: i + 1, image: `/img/bannerlar/banner-${i + 1}.svg`, ...b }));
+].map((b, i) => ({ id: i + 1, image: `/img/bannerlar/banner-${i + 1}.${i === 2 ? "png" : "jpg"}`, ...b }));
 
 // ---------------- Şubeler (mağazalar) ----------------
 const subeler: Store[] = [

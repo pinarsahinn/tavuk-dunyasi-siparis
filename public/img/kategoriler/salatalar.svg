@@ -1,5 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Salatalar">
-  <rect width="400" height="300" rx="24" fill="#3E8E41" opacity=".12"/>
-  <ellipse cx="200" cy="165" rx="130" ry="70" fill="#FFFFFF"/>
-  <g fill="#3E8E41"><ellipse cx="160" cy="150" rx="40" ry="18" transform="rotate(-20 160 150)"/><ellipse cx="235" cy="150" rx="40" ry="18" transform="rotate(20 235 150)"/></g><g fill="#C0392B"><circle cx="190" cy="140" r="12"/><circle cx="220" cy="175" r="12"/></g><circle cx="170" cy="180" r="10" fill="#F2C14E"/>
-</svg>

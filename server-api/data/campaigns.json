@@ -2,7 +2,7 @@
   {
     "id": 1,
     "slug": "yilbasi-menuleri",
-    "image": "/img/kampanyalar/kampanya-1.svg",
+    "image": "/img/bannerlar/banner-1.jpg",
     "title": "Yılbaşı Menüleri",
     "description": "Yılbaşına özel menülerde %20 indirim.",
     "discountPercent": 20,
@@ -16,7 +16,7 @@
   {
     "id": 2,
     "slug": "makarna-gunleri",
-    "image": "/img/kampanyalar/kampanya-2.svg",
+    "image": "/img/bannerlar/banner-2.jpg",
     "title": "Makarna Günleri",
     "description": "Bütün Şefin Makarnaları'nda %15 indirim.",
     "discountPercent": 15,
@@ -35,7 +35,7 @@
   {
     "id": 3,
     "slug": "tatliya-tatli",
-    "image": "/img/kampanyalar/kampanya-3.svg",
+    "image": "/img/bannerlar/banner-5.jpg",
     "title": "Tatlıya Tatlı",
     "description": "Tatlılarda ikincisine %50 indirim.",
     "discountPercent": 50,
@@ -54,7 +54,7 @@
   {
     "id": 4,
     "slug": "corba-mevsimi",
-    "image": "/img/kampanyalar/kampanya-4.svg",
+    "image": "/img/urunler/mercimek-corbasi.png",
     "title": "Çorba Mevsimi",
     "description": "Kış boyunca çorbalarda %10 indirim.",
     "discountPercent": 10,

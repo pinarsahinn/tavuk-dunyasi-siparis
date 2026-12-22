@@ -1,7 +1,7 @@
 [
   {
     "id": 1,
-    "image": "/img/bannerlar/banner-1.svg",
+    "image": "/img/bannerlar/banner-1.jpg",
     "title": "Yeni Yıl!",
     "subtitle": "Yılbaşı menülerinde %20 indirim",
     "link": "/kampanyalar",
@@ -9,15 +9,15 @@
   },
   {
     "id": 2,
-    "image": "/img/bannerlar/banner-2.svg",
-    "title": "Şefin Makarnaları",
+    "image": "/img/bannerlar/banner-2.jpg",
+    "title": "Şefin Tavuklu Makarnaları",
     "subtitle": "Yeni linguine çeşitleri menüde",
     "link": "/marka/sefin-makarnalari",
     "color": "#FF3C00"
   },
   {
     "id": 3,
-    "image": "/img/bannerlar/banner-3.svg",
+    "image": "/img/bannerlar/banner-3.png",
     "title": "Churros Patates",
     "subtitle": "Abartıyoruz menüsüyle tanış",
     "link": "/kategori/menuler",
@@ -25,15 +25,15 @@
   },
   {
     "id": 4,
-    "image": "/img/bannerlar/banner-4.svg",
-    "title": "Çorba Mevsimi",
-    "subtitle": "Sıcacık çorbalarda %10 indirim",
-    "link": "/kategori/corbalar",
+    "image": "/img/bannerlar/banner-4.jpg",
+    "title": "Köfte Severlere",
+    "subtitle": "Mangal ve Kendini Beğenmiş Köfte",
+    "link": "/kategori/kofteler",
     "color": "#B3541E"
   },
   {
     "id": 5,
-    "image": "/img/bannerlar/banner-5.svg",
+    "image": "/img/bannerlar/banner-5.jpg",
     "title": "Tatlıya Tatlı",
     "subtitle": "İkinci tatlıya %50 indirim",
     "link": "/kategori/tatlilar",

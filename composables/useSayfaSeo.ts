@@ -8,7 +8,7 @@ export function useSayfaSeo(baslik: MaybeRefOrGetter<string>, aciklama: MaybeRef
     description: aciklama,
     ogTitle: () => `${toValue(baslik)} | Tavuk Dünyası Online Sipariş`,
     ogDescription: aciklama,
-    ogImage: () => toValue(gorsel) ?? "/img/bannerlar/banner-1.svg",
+    ogImage: () => toValue(gorsel) ?? "/img/bannerlar/banner-1.jpg",
     ogType: "website",
     twitterCard: "summary_large_image"
   });

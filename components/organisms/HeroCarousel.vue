@@ -18,7 +18,7 @@ onBeforeUnmount(() => clearInterval(zamanlayici));
   <section class="slider" aria-roledescription="slider" aria-label="Kampanyalar">
     <div class="serit" :style="{ transform: `translateX(-${aktif * 100}%)` }">
       <NuxtLink v-for="(b, i) in props.bannerlar" :key="b.id" :to="b.link" class="slayt" :aria-hidden="i !== aktif" :tabindex="i === aktif ? 0 : -1">
-        <AppImage :src="b.image" :alt="`${b.title} - ${b.subtitle}`" oran="1400/450" :eager="i === 0" />
+        <AppImage :src="b.image" :alt="`${b.title} - ${b.subtitle}`" oran="1920/775" :eager="i === 0" />
       </NuxtLink>
     </div>
     <ol class="noktalar">

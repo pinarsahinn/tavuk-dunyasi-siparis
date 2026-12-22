@@ -98,6 +98,15 @@ Her kayıtta şunlar yazıyor: ne istendi, yapay zeka ne üretti, nasıl kontrol
   - Ana sayfada gerçek sitenin öne çıkardığı 18 ürün gösteriliyor. Kategori sırası gerçek siteyle aynı.
 - **Kasıtlı fark:** Baton yazı tipi lisanslı olduğu için kopyalanmadı, benzer bir sistem yazı tipi kullanıldı.
 - **Kontrol:** Tip kontrolü geçti. Masaüstünde (1280px) ve telefonda (375px) bakıldı. Kategoriye gidip ana sayfaya dönme ve slider okları çalışıyor. Temiz yüklemede hata ve hidrasyon uyarısı yok.
+
+### 17. Favicon ve footer — 22.12.2026
+- **İstek:** Öğrenci, favicon ve footer'ın gerçek siteden farklı olduğunu fark etti ve düzeltilmesini istedi.
+- **Önce yapılan:** Tarayıcıda gerçek sitenin footer'ı incelendi (renkler, yazı boyutları, düzen).
+- **Çıktı:**
+  - Gerçek sitenin favicon'u kullanılıyor.
+  - Footer iki banttan oluşuyor. Üstte bordo bant var: solda "En Sevilen" resmi, ortada büyük harfli linkler. Altta koyu bordo bant var: telif yazısı, telefon ve sosyal medya ikonları.
+- **Kasıtlı fark:** Gerçek sitenin sağ köşesindeki ETBİS karekodu bir şirkete ait resmî kayıt olduğu için kopyalanmadı. Yerine "eğitim projesidir" notu konuldu.
+- **Kontrol:** Tip kontrolü geçti. Masaüstünde ve telefonda bakıldı. Kırık resim yok.
 ---
 
 ## Benim (öğrencinin) yaptıklarım

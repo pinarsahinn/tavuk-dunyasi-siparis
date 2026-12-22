@@ -21,6 +21,7 @@ Web Programlama dersi dönem projesi. Nuxt 3 + Vue 3 (`<script setup lang="ts">`
 - Sıralama, marka ve fiyat filtresi, sayfalama
 - Marka sayfası (`/marka/[slug]`)
 - Hızlı önizleme penceresi
+- Menü paneli (hamburger buton): gerçek sitede bu buton sadece "Dil Seçimi" kutusu açıyor; gereksinimlerde "mobil menü" istendiği için biz kategori ve sayfa linklerini içeren bir panel yaptık
 
 ---
 

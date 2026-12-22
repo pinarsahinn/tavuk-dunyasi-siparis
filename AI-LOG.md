@@ -170,6 +170,20 @@ Her kayıtta şunlar yazıyor: ne istendi, yapay zeka ne üretti, nasıl kontrol
   - Giriş yapmamış kullanıcıda telefonda sepet ikonu gizli, çünkü yer yok. Sepet, ürün eklenince açılan mini sepette görünüyor.
 - **Yapay zekânın hatası:** İlk denemede şeritte yine 2 kategori çıktı, çünkü kategori adı dar kutuya sığmayınca kutuyu genişletiyordu. `min-width: 0` ile düzeltildi.
 - **Kontrol:** 375px ve 1300px genişlikte ölçüldü; büyük ekranda bir şey bozulmadı. Tip kontrolü geçti.
+
+### 24. Header yüksekliği ve kategori sayfasının üst alanı — 22.12.2026
+- **İstek:** Öğrenci header boyutunun hâlâ farklı olduğunu söyledi.
+- **Yapay zekânın hatası:** Daha önce sadece iç kutu (`.navbar`, 106px) ölçülmüştü. Gerçek sitede onu saran bordo kutu (`.navbarPr`) altta 10px boşlukla 116px; bu atlanmıştı.
+- **Aynı ölçümde bulunan diğer farklar:**
+  - Kategori sayfasında yol, başlık ve kategori şeridi ekranın %85'i genişliğinde ortalı; bizde kenara yakındı.
+  - Şeridin okları kategori alanının dışında duruyor.
+  - Menü ikonunun çizgileri daha kalın ve uçları yuvarlak.
+- **Çıktı:** Dördü de düzeltildi (`SiteHeader.vue`, `CategoryBar.vue`, `kategori/[slug].vue`, `Breadcrumb.vue`, `AppIcon.vue`).
+- **Kontrol:** 1300px'te iki site ölçüldü:
+  - Header iki sitede de 116px.
+  - Yol ve başlık iki sitede de 98. pikselden başlıyor.
+  - Kategoriler bizde 184, gerçek sitede 185 piksel genişliğinde.
+  - Tip kontrolü geçti.
 ---
 
 ## Benim (öğrencinin) yaptıklarım

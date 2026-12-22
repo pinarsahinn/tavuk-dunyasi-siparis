@@ -17,7 +17,7 @@ const props = defineProps<{ items: { ad: string; link?: string }[] }>();
 
 <style scoped>
 /* Gerçek sitedeki gibi: dar kalın yazı, 20px, bordo, araya "/" */
-.yol { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding: 24px 0 0;
+.yol { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding: 16px 0;
   font-family: var(--font-baslik); font-weight: 700; font-size: 20px; color: var(--bordo); }
 a:hover { text-decoration: underline; }
 </style>

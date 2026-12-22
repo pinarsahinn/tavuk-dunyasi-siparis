@@ -48,7 +48,9 @@ useSayfaSeo(() => kat.value?.data.name ?? "Kategori", () => kat.value?.data.desc
 
 <style scoped>
 .ust-alan { background: var(--kart); }
-.baslik-satiri { display: flex; justify-content: space-between; align-items: center; gap: 16px; margin-top: 10px; }
+/* Gerçek sitede yol, başlık ve şerit ekranın %85'i genişliğinde ortalı */
+@media (min-width: 769px) { .ust-alan > .kapsayici { width: 85%; max-width: none; padding: 0; } }
+.baslik-satiri { display: flex; justify-content: space-between; align-items: center; gap: 16px; }
 .sayfa-basligi { font-size: 28px; line-height: 32px; color: var(--bordo); margin: 0; }
 .urunler { padding-top: 20px; }
 .cekmece-ic { padding: 18px 0; display: grid; gap: 20px; }

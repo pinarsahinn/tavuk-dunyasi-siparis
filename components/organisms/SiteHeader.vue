@@ -36,7 +36,7 @@ const anaSayfa = computed(() => route.path === "/");
             <AppBadge v-if="sepet.adet > 0" class="rozet">{{ sepet.adet }}</AppBadge>
           </AppIconButton>
         </ClientOnly>
-        <AppIconButton etiket="Menüyü aç" class="hamburger" @click="ui.drawerAc('mobil-menu')"><AppIcon name="menu" :size="26" /></AppIconButton>
+        <AppIconButton etiket="Menüyü aç" class="hamburger" @click="ui.drawerAc('mobil-menu')"><AppIcon name="menu" :size="28" /></AppIconButton>
       </div>
     </div>
   </header>
@@ -44,7 +44,8 @@ const anaSayfa = computed(() => route.path === "/");
 
 <style scoped>
 /* Ölçüler gerçek siteden: 106px yükseklik, yanlarda 80px boşluk, 48px yuvarlak butonlar */
-.baslik { background: var(--bordo); position: sticky; top: 0; z-index: 50; }
+/* Gerçek sitede bordo bant 116px: 106px içerik + altta 10px boşluk */
+.baslik { background: var(--bordo); position: sticky; top: 0; z-index: 50; padding-bottom: 10px; }
 .ic { display: flex; align-items: center; gap: 0; min-height: 106px; padding: 16px 80px; }
 .logo { flex-shrink: 0; display: block; }
 .logo :deep(img) { width: 140px !important; height: 74px !important; object-fit: contain; }

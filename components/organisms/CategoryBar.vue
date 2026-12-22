@@ -51,6 +51,9 @@ const kaydirildi = () => { if (serit.value) ilkGorunen.value = Math.round(serit.
 <style scoped>
 .kategori-seridi { background: var(--kart); padding: 26px 0 0; }
 .ic { display: flex; align-items: center; gap: 8px; }
+/* Gerçek sitede şerit ekranın %85'i genişliğinde ortalı */
+/* Kategoriler %85 genişlikte; oklar bu alanın dışında (40px ok + 8px boşluk, iki yanda) */
+@media (min-width: 769px) { .ic { width: calc(85% + 96px); max-width: none; padding: 0; } }
 ul {
   flex: 1; display: flex; list-style: none; margin: 0; padding: 0;
   overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none;

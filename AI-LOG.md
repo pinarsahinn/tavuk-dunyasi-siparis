@@ -117,6 +117,18 @@ Her kayıtta şunlar yazıyor: ne istendi, yapay zeka ne üretti, nasıl kontrol
   - Kategori şeridi 6'lı oldu; seçilinin altında kırmızı çizgi, altında noktalar var.
   - Soldaki filtre kutusu ve "Önerilen" kutusu kaldırıldı. Hocanın istediği filtre ve sıralama, "Filtrele / Sırala" butonunun açtığı çekmeceye taşındı. Kalp ve göz düğmeleri sadece fare kartın üstüne gelince görünüyor.
 - **Kontrol:** Tip kontrolü geçti. Masaüstü (1440px, 1280px) ve telefonda (375px) bakıldı, çekmece açılıyor, konsolda hata yok.
+
+### 19. Header, footer, arama ve kategori şeridi — 22.12.2026
+- **İstek:** Öğrenci ekran görüntüleriyle gösterdi: header ve footer boyutları gerçek siteden farklı, kategori şeridi farklı kayıyor, arama kutusu gerçek sitedeki gibi açılmıyor, "yeni" yazısının yazı tipi hâlâ yanlış.
+- **Önce yapılan:** Gerçek sitede header, footer ve açık arama kutusunun ölçüleri tarayıcıda ölçüldü.
+- **Çıktı:**
+  - Header: 106px yükseklik, yanlarda 80px boşluk, 140×74 logo, 250×44 arama kutusu, 48px butonlar.
+  - Arama: kutuya tıklayınca sola doğru 652px genişliyor, altında resimli ve açıklamalı büyük liste açılıyor. Bunun için API'ye resim ve açıklama eklendi; yeni tip `SearchSuggestion`.
+  - Footer: geniş ekranda linkler yan yana (gerçek sitedeki gibi 6 link), 216px + 52px bantlar.
+  - Kategori şeridi: her ekranda 6 kategori, oklar birer kategori kaydırıyor, sona gelince başa dönüyor.
+  - "yeni" etiketi el yazısı tipiyle (Bradley Hand / Segoe Script). Sitenin kendi yazı tipi (Andre) lisanslı olduğu için kopyalanmadı.
+- **Yapay zekânın hatası:** Arama kutusu ilk denemede genişlemedi. Header'daki `.arama` sınıfı, alttaki SearchBar bileşeninin `.arama` sınıfıyla çakışıyordu (scoped CSS üst bileşenden alt bileşenin dış elemanına da uygulanır). Sınıf adı değiştirildi.
+- **Kontrol:** Tip kontrolü geçti. Masaüstünde arama, şerit okları ve footer denendi; konsolda hata yok.
 ---
 
 ## Benim (öğrencinin) yaptıklarım

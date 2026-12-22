@@ -9,7 +9,6 @@ const LINKLER: { ad: string; yol: string }[] = [
   { ad: "Kullanım Koşulları", yol: "/kullanim-kosullari" },
   { ad: "İade ve Değişim", yol: "/iade-ve-degisim" },
   { ad: "İşlem Rehberi", yol: "/sss" },
-  { ad: "Şubelerimiz", yol: "/subeler" },
   { ad: "İletişim", yol: "/iletisim" }
 ];
 
@@ -30,7 +29,7 @@ const yil = new Date().getFullYear();
       <ul class="linkler">
         <li v-for="l in LINKLER" :key="l.yol"><NuxtLink :to="l.yol">{{ l.ad }}</NuxtLink></li>
       </ul>
-      <p class="egitim">Bu site Web Programlama dersi için hazırlanmış bir <strong>eğitim projesidir.</strong> Gerçek sipariş alınmaz.</p>
+      <p class="egitim"><span><strong>Eğitim projesidir.</strong><br>Gerçek sipariş alınmaz.</span></p>
     </div>
     <div class="telif">
       <span>© {{ yil }} Tavuk Dünyası Online Sipariş klonu · Eğitim amaçlıdır.</span>
@@ -45,41 +44,45 @@ const yil = new Date().getFullYear();
 </template>
 
 <style scoped>
+/* Ölçüler gerçek siteden: üst bant 216px, alt bant 52px, yanlarda 80px boşluk */
 .alt { margin-top: 60px; color: #fff; }
 .ust {
-  background: var(--bordo);
-  min-height: 216px;
-  padding: 8px 80px;
-  display: grid;
-  grid-template-columns: 1fr auto 1fr;
-  align-items: center;
-  gap: 24px;
+  background: var(--bordo); min-height: 216px; padding: 0 80px;
+  display: flex; align-items: center; justify-content: space-between; gap: 32px;
 }
-.linkler { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; justify-items: center; }
+.sevilen { width: 180px; height: 141px; flex-shrink: 0; }
+/* Geniş ekranda linkler yan yana (aralarında 48px), uzun olanlar iki satıra kırılır */
+.linkler {
+  list-style: none; margin: 0; padding: 0; flex: 1;
+  display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 16px 48px;
+}
+.linkler li { max-width: 130px; text-align: center; }
 .linkler a { font-family: var(--font-baslik); font-weight: 700; font-size: 18px; line-height: 20px; text-transform: uppercase; color: #fff; }
 .linkler a:hover { text-decoration: underline; }
-.egitim { justify-self: end; max-width: 200px; margin: 0; font-size: 13px; line-height: 1.5; border: 1px solid rgba(255, 255, 255, 0.5); border-radius: 12px; padding: 12px 14px; }
+/* Gerçek sitede burada ETBİS karekodu var (resmî kayıt, kopyalanmadı) */
+.egitim {
+  width: 112px; height: 130px; flex-shrink: 0; margin: 0; display: grid; place-items: center; text-align: center;
+  font-size: 12px; line-height: 1.4; border: 1px solid rgba(255, 255, 255, 0.6); border-radius: 8px; padding: 8px;
+}
 .telif {
-  background: #630029;
-  min-height: 52px;
-  padding: 8px 80px;
-  display: grid;
-  grid-template-columns: 1fr auto 1fr;
-  align-items: center;
-  gap: 16px;
-  font-size: 12px;
+  background: #630029; min-height: 52px; padding: 8px 80px;
+  display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 16px; font-size: 12px;
 }
 .sosyal { justify-self: end; display: flex; gap: 12px; }
 .sosyal a { display: flex; }
 .sosyal a:hover { opacity: 0.8; }
 
-/* Tablet: kenar boşlukları küçülür */
-@media (max-width: 1024px) {
+/* Tablet: linkler alt alta (gerçek sitede 1024px'te böyle) */
+@media (max-width: 1100px) {
   .ust, .telif { padding-left: 24px; padding-right: 24px; }
+  .linkler { flex-direction: column; flex-wrap: nowrap; gap: 12px; }
+  .linkler li { max-width: none; }
 }
 /* Telefon: her şey alt alta ve ortalı */
 @media (max-width: 768px) {
-  .ust, .telif { grid-template-columns: 1fr; justify-items: center; text-align: center; padding-top: 24px; padding-bottom: 24px; }
-  .egitim, .sosyal { justify-self: center; }
+  .ust { flex-direction: column; padding-top: 24px; padding-bottom: 24px; }
+  .egitim { width: auto; height: auto; max-width: 240px; }
+  .telif { grid-template-columns: 1fr; justify-items: center; text-align: center; padding-top: 16px; padding-bottom: 16px; }
+  .sosyal { justify-self: center; }
 }
 </style>

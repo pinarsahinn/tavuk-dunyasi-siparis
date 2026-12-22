@@ -5,7 +5,7 @@
 // sunucuda çekilir, HTML dolu gelir (SEO için iyi).
 // Dönen değerler: data, pending (yükleniyor mu), error, refresh
 // =========================================================
-import type { Product, Category, Brand, Campaign, Banner, Store, ProductQuery, ApiResponse, PaginatedResponse } from "~/types";
+import type { Product, Category, Brand, Campaign, Banner, Store, ProductQuery, ApiResponse, PaginatedResponse, SearchSuggestion } from "~/types";
 
 export function useProducts() {
   const { url } = useApi();
@@ -46,7 +46,7 @@ export function useProducts() {
 
   /** Arama kutusu önerileri (useFetch değil: her tuşta elle çağrılır) */
   const aramaOnerileri = (q: string) =>
-    $fetch<ApiResponse<{ name: string; slug: string; price: number }[]>>(url("/search/suggestions"), { query: { q } });
+    $fetch<ApiResponse<SearchSuggestion[]>>(url("/search/suggestions"), { query: { q } });
 
   /** Hesabım sayfalarında id listesiyle ürünleri getirir (favoriler) */
   const idIleUrunler = (ids: number[]) =>

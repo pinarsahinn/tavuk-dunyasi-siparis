@@ -1,14 +1,16 @@
 <!-- ORGANISM: header'daki arama. SearchBar molekülünü kullanır, önerileri API'den çeker.
      Her tuşta değil, yazmayı bıraktıktan 300 ms sonra istek atar (useDebounce). -->
 <script setup lang="ts">
+import type { SearchSuggestion } from "~/types";
+
 const { aramaOnerileri } = useProducts();
 const aranan = ref("");
 const gecikmeli = useDebounce(aranan, 300);
-const oneriler = ref<{ name: string; slug: string; price: number }[]>([]);
+const oneriler = ref<SearchSuggestion[]>([]);
 const yukleniyor = ref(false);
 
 watch(gecikmeli, async q => {
-  if (q.trim().length < 2) { oneriler.value = []; return; }
+  if (q.trim().length < 1) { oneriler.value = []; return; }
   yukleniyor.value = true;
   try {
     oneriler.value = (await aramaOnerileri(q.trim())).data;

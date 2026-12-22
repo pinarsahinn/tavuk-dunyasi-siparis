@@ -14,10 +14,10 @@ const anaSayfa = computed(() => route.path === "/");
 
 <template>
   <header class="baslik" :class="{ seffaf: anaSayfa }">
-    <div class="kapsayici ic">
-      <NuxtLink to="/" class="logo" aria-label="Ana sayfa"><AppLogo beyaz :yukseklik="72" /></NuxtLink>
+    <div class="ic">
+      <NuxtLink to="/" class="logo" aria-label="Ana sayfa"><AppLogo beyaz :yukseklik="74" /></NuxtLink>
 
-      <div class="arama"><HeaderSearch /></div>
+      <div class="arama-yeri"><HeaderSearch /></div>
 
       <div class="sag">
         <ClientOnly>
@@ -45,32 +45,38 @@ const anaSayfa = computed(() => route.path === "/");
 </template>
 
 <style scoped>
-.baslik { background: var(--bordo); position: sticky; top: 0; z-index: 50; padding: 10px 0; }
-.ic { display: flex; align-items: center; gap: 20px; }
-.logo { flex-shrink: 0; }
-.arama { flex: 1; max-width: 300px; margin-left: auto; }
-.sag { display: flex; align-items: center; gap: 12px; }
+/* Ölçüler gerçek siteden: 106px yükseklik, yanlarda 80px boşluk, 48px yuvarlak butonlar */
+.baslik { background: var(--bordo); position: sticky; top: 0; z-index: 50; }
+.ic { display: flex; align-items: center; gap: 16px; min-height: 106px; padding: 16px 80px; }
+.logo { flex-shrink: 0; display: block; }
+.logo :deep(img) { width: 140px !important; height: 74px !important; object-fit: contain; }
+/* Arama kutusu sağa yaslı; açılınca sola doğru genişler (SearchBar içinde) */
+.arama-yeri { position: relative; width: 250px; height: 44px; margin-left: auto; }
+.sag { display: flex; align-items: center; gap: 8px; }
 .hesap { display: flex; align-items: center; gap: 6px; font-family: var(--font-baslik); font-weight: 700; font-size: 20px; color: #fff; padding: 0 10px; }
-.sag .giris, .sag .uye { height: 50px; padding: 0 30px; font-size: 20px; }
-.sag .uye.metin { color: #fff; padding: 0 12px; }
+.sag .giris, .sag .uye { height: 48px; padding: 5px 34px; font-size: 20px; }
+.sag .uye.metin { color: #fff; padding: 5px 16px; }
 .sepet { position: relative; }
-.sag .hamburger { color: var(--turuncu); width: 52px; height: 52px; }
+.sag .sepet, .sag .hamburger { width: 48px; height: 48px; background: #fff; }
+.sag .hamburger { color: var(--turuncu); }
 .rozet { position: absolute; top: -4px; right: -4px; }
 
 /* Ana sayfa: başlık slider'ın üstüne biner (sadece geniş ekranda) */
 @media (min-width: 769px) {
-  .seffaf { position: absolute; left: 0; right: 0; background: transparent; padding-top: 24px; }
+  .seffaf { position: absolute; left: 0; right: 0; background: transparent; }
+}
+@media (max-width: 1024px) {
+  .ic { padding: 12px 24px; min-height: 84px; }
 }
 @media (max-width: 768px) {
   .masaustu { display: none; }
 }
 @media (max-width: 640px) {
-  .ic { flex-wrap: wrap; gap: 10px; }
-  .logo :deep(img) { height: 46px !important; }
-  .sag { gap: 6px; }
-  .arama { order: 3; flex-basis: 100%; max-width: none; }
-  .sag { margin-left: auto; }
+  .ic { flex-wrap: wrap; gap: 10px; padding: 10px 14px; }
+  .logo :deep(img) { width: 88px !important; height: 46px !important; }
+  .sag { gap: 6px; margin-left: auto; }
+  .arama-yeri { order: 3; flex-basis: 100%; width: 100%; margin-left: 0; }
   .hesap span { display: none; }
-  .sag .hamburger { width: 44px; height: 44px; }
+  .sag .sepet, .sag .hamburger { width: 44px; height: 44px; }
 }
 </style>

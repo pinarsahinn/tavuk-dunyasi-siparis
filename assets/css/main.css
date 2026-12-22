@@ -20,6 +20,9 @@
   --kirmizi: #d11a2a;
   --golge: 0 4px 18px rgba(28, 28, 31, 0.08);
   --yaricap: 16px;
+  /* Etiketlerdeki el yazısı ("yeni", "popüler"). Sitenin yazı tipi (Andre) lisanslı olduğu için
+     bilgisayarda hazır bulunan benzer el yazısı tipleri kullanılır: Mac'te Bradley Hand, Windows'ta Segoe Script. */
+  --font-el-yazisi: "Bradley Hand", "Segoe Script", "Snell Roundhand", "Comic Sans MS", cursive;
   --font-baslik: "Avenir Next Condensed", "Arial Narrow", "Roboto Condensed", "Helvetica Neue", Arial, sans-serif;
   --font-govde: "Helvetica Neue", Arial, system-ui, sans-serif;
   --genislik: 1320px;

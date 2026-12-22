@@ -58,7 +58,7 @@ const etiketYazisi = computed(() => (props.urun.badge === "populer" ? "popüler"
 .rozet img { display: block; }
 .rozet span {
   position: absolute; top: 19px; left: 6px; right: 8px; text-align: center;
-  color: #fff; font-family: Georgia, "Times New Roman", serif; font-style: italic; font-weight: 700; font-size: 19px; letter-spacing: 0.3px;
+  color: #fff; font-family: var(--font-el-yazisi); font-weight: 400; font-size: 20px;
 }
 
 /* Favori ve hızlı bakış: sadece fare üstündeyken (veya klavyeyle odaklanınca) görünür */

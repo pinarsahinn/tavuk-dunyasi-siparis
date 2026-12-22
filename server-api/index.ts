@@ -31,7 +31,7 @@ import cors from "cors";
 import { readFileSync } from "node:fs";
 import type {
   Product, Category, Brand, Campaign, Banner, Store,
-  ProductQuery, SortOption, ApiResponse, PaginatedResponse, ApiError
+  ProductQuery, SortOption, ApiResponse, PaginatedResponse, ApiError, SearchSuggestion
 } from "../types";
 
 // ---------- Veriyi dosyalardan oku ----------
@@ -218,11 +218,13 @@ api.get("/search", (req, res) => {
 // 14
 api.get("/search/suggestions", (req, res) => {
   const q = typeof req.query.q === "string" ? sade(req.query.q.trim()) : "";
-  if (q.length < 2) return res.json(tamam([]));
-  const oneriler = products
+  if (q.length < 1) return res.json(tamam([]));
+  // Gerçek sitedeki gibi: öne çıkan ürünler başta, resim ve açıklamayla
+  const oneriler: SearchSuggestion[] = products
     .filter(p => sade(p.name).includes(q))
-    .slice(0, 6)
-    .map(p => ({ name: p.name, slug: p.slug, price: p.price }));
+    .sort((a, b) => Number(b.isPopular) - Number(a.isPopular) || a.id - b.id)
+    .slice(0, 8)
+    .map(p => ({ name: p.name, slug: p.slug, price: p.price, image: p.images[0] ?? "", description: p.description }));
   res.json(tamam(oneriler));
 });
 

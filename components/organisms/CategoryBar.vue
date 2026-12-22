@@ -1,5 +1,5 @@
 <!-- ORGANISM: tabak resimli kategori şeridi (gerçek sitedeki gibi).
-     Geniş ekranda 6 kategori görünür; oklar ve alttaki noktalar şeridi kaydırır.
+     Geniş ekranda 6 kategori görünür; oklar şeridi birer kategori kaydırır, sona gelince başa döner.
      Seçili kategorinin altında kırmızı çizgi olur (CategoryCard içinde). -->
 <script setup lang="ts">
 const catalog = useCatalogStore();
@@ -10,8 +10,15 @@ const ilkGorunen = ref(0);
 
 const ogeGenisligi = () => (serit.value?.firstElementChild as HTMLElement | null)?.offsetWidth ?? 1;
 
-// Oklar şeridi bir kategori kadar kaydırır
-const kaydir = (yon: 1 | -1) => serit.value?.scrollBy({ left: yon * ogeGenisligi(), behavior: "smooth" });
+// Oklar şeridi bir kategori kadar kaydırır (gerçek sitedeki gibi); sona gelince başa döner
+const kaydir = (yon: 1 | -1) => {
+  const el = serit.value;
+  if (!el) return;
+  const son = el.scrollWidth - el.clientWidth;
+  if (yon === 1 && el.scrollLeft >= son - 2) el.scrollTo({ left: 0, behavior: "smooth" });
+  else if (yon === -1 && el.scrollLeft <= 2) el.scrollTo({ left: son, behavior: "smooth" });
+  else el.scrollBy({ left: yon * ogeGenisligi(), behavior: "smooth" });
+};
 // Noktaya basınca o kategori en sola gelir
 const git = (i: number) => serit.value?.scrollTo({ left: i * ogeGenisligi(), behavior: "smooth" });
 // Kaydırıldıkça hangi noktanın koyu olacağını hesapla
@@ -53,6 +60,6 @@ li { flex: 0 0 calc(100% / 6); scroll-snap-align: start; }
 .noktalar button { width: 20px; height: 20px; padding: 6px; border: 0; background: none; }
 .noktalar button::before { content: ""; display: block; width: 8px; height: 8px; border-radius: 50%; background: #c9c5c8; }
 .noktalar button.aktif::before { background: var(--yazi); }
-@media (max-width: 1024px) { li { flex-basis: calc(100% / 4); } }
-@media (max-width: 640px) { li { flex-basis: calc(100% / 3); } .ok { width: 28px; } .kategori-seridi { padding-top: 16px; } }
+@media (max-width: 768px) { li { flex-basis: calc(100% / 4); } }
+@media (max-width: 480px) { li { flex-basis: calc(100% / 3); } .ok { width: 28px; } .kategori-seridi { padding-top: 16px; } }
 </style>

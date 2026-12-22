@@ -227,5 +227,14 @@ export interface Toast {
 }
 
 /** Açılır pencere / çekmece adları */
+/** Arama kutusundaki öneri satırı (resim + ad + açıklama) */
+export interface SearchSuggestion {
+  name: string;
+  slug: string;
+  price: number;
+  image: string;
+  description: string;
+}
+
 export type ModalName = "giris" | "adres" | "hizli-bakis" | null;
 export type DrawerName = "mini-sepet" | "mobil-menu" | "filtre" | null;

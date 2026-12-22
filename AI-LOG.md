@@ -145,6 +145,17 @@ Her kayıtta şunlar yazıyor: ne istendi, yapay zeka ne üretti, nasıl kontrol
 - **Yapay zekânın hatası:** Kutu açılınca her ekranda sabit 652px'e genişliyordu. Dar ekranda logonun üstüne biniyor ve solda ekranın dışına taşıyordu. Yapay zekâ sadece geniş ekranda denemişti.
 - **Çıktı:** Gerçek sitedeki gibi, kutu açılınca en fazla 652px genişliyor ama logonun yanında duruyor. Çarpıya basınca kutu eski boyutuna dönüyor.
 - **Kontrol:** 1000 ve 1280 genişlikte denendi.
+
+### 22. Header ve arama kutusu, kendi ekran genişliğinde — 22.12.2026
+- **İstek:** Öğrenci iki sitenin ekran görüntüsünü yan yana koyup "aynı mı" diye sordu.
+- **Bulunan farklar:**
+  - Açılan arama kutusu gerçek sitede logonun bittiği yerden başlayıp butonlara kadar uzanıyor. Kutunun üst köşeleri yuvarlak, altı düz.
+  - Gerçek sitede giriş yapılmadan sepet butonu yok.
+  - Giriş Yap / Üye Ol butonları bizde birkaç piksel genişti.
+  - Ana sayfadaki kategori şeridinin altında gerçek sitede nokta yok; noktalar sadece kategori sayfasında var.
+- **Yapay zekânın hatası:** Önceki ölçümler 1280px ekranda yapılmıştı. Öğrencinin ekranı yaklaşık 1300px olduğu için bu sefer o genişlikte iki site yan yana ölçüldü.
+- **Çıktı:** Dört fark düzeltildi. Sepet butonu artık giriş yapınca ya da sepette ürün varken görünüyor.
+- **Kontrol:** 1300px'te konumlar ölçüldü. Arama kutusu iki sitede de 220. pikselden başlıyor; butonlar 131 ve 114 piksel genişliğinde. Tip kontrolü geçti.
 ---
 
 ## Benim (öğrencinin) yaptıklarım

@@ -30,13 +30,11 @@ const anaSayfa = computed(() => route.path === "/");
             <AppButton variant="ikincil" to="/uye-girisi" class="masaustu giris">Giriş Yap</AppButton>
             <AppButton :variant="anaSayfa ? 'birincil' : 'metin'" to="/kayit-ol" class="masaustu uye">Üye Ol</AppButton>
           </template>
-          <AppIconButton etiket="Sepeti aç" class="sepet" @click="ui.drawerAc('mini-sepet')">
+          <!-- Gerçek sitede giriş yapmadan sepet butonu görünmez; biz sepette ürün varsa da gösteriyoruz -->
+          <AppIconButton v-if="auth.girisli || sepet.adet > 0" etiket="Sepeti aç" class="sepet" @click="ui.drawerAc('mini-sepet')">
             <AppIcon name="sepet" />
             <AppBadge v-if="sepet.adet > 0" class="rozet">{{ sepet.adet }}</AppBadge>
           </AppIconButton>
-          <template #fallback>
-            <AppIconButton etiket="Sepeti aç" class="sepet"><AppIcon name="sepet" /></AppIconButton>
-          </template>
         </ClientOnly>
         <AppIconButton etiket="Menüyü aç" class="hamburger" @click="ui.drawerAc('mobil-menu')"><AppIcon name="menu" :size="26" /></AppIconButton>
       </div>
@@ -47,17 +45,16 @@ const anaSayfa = computed(() => route.path === "/");
 <style scoped>
 /* Ölçüler gerçek siteden: 106px yükseklik, yanlarda 80px boşluk, 48px yuvarlak butonlar */
 .baslik { background: var(--bordo); position: sticky; top: 0; z-index: 50; }
-.ic { display: flex; align-items: center; gap: 16px; min-height: 106px; padding: 16px 80px; }
+.ic { display: flex; align-items: center; gap: 0; min-height: 106px; padding: 16px 80px; }
 .logo { flex-shrink: 0; display: block; }
 .logo :deep(img) { width: 140px !important; height: 74px !important; object-fit: contain; }
 /* Arama kutusu sağa yaslı; açılınca sola doğru genişler (SearchBar içinde) */
-.arama-yeri { position: relative; flex: 0 1 250px; min-width: 0; height: 44px; margin-left: auto; transition: flex-basis 0.2s; }
-/* Arama kutusuna tıklanınca gerçek sitedeki gibi sola doğru en fazla 652px genişler,
-   ama logonun üstüne binmez (boşluk kadar büyür) */
-.arama-yeri:focus-within { flex-basis: 652px; }
-.sag { display: flex; align-items: center; gap: 8px; }
+.arama-yeri { position: relative; flex: 0 1 250px; min-width: 0; height: 44px; margin: 0 21px 0 auto; }
+/* Arama kutusuna tıklanınca gerçek sitedeki gibi logonun bittiği yerden butonlara kadar uzanır */
+.arama-yeri:focus-within { flex: 1 1 auto; margin-left: 0; }
+.sag { display: flex; align-items: center; gap: 9px; }
 .hesap { display: flex; align-items: center; gap: 6px; font-family: var(--font-baslik); font-weight: 700; font-size: 20px; color: #fff; padding: 0 10px; }
-.sag .giris, .sag .uye { height: 48px; padding: 5px 34px; font-size: 20px; }
+.sag .giris, .sag .uye { height: 48px; padding: 5px 28px; font-size: 20px; }
 .sag .uye.metin { color: #fff; padding: 5px 16px; }
 .sepet { position: relative; }
 .sag .sepet, .sag .hamburger { width: 48px; height: 48px; background: #fff; }

@@ -2,6 +2,8 @@
      Geniş ekranda 6 kategori görünür; oklar şeridi birer kategori kaydırır, sona gelince başa döner.
      Seçili kategorinin altında kırmızı çizgi olur (CategoryCard içinde). -->
 <script setup lang="ts">
+// Gerçek sitede noktalar sadece kategori sayfasında var, ana sayfada yok
+const props = withDefaults(defineProps<{ noktalar?: boolean }>(), { noktalar: true });
 const catalog = useCatalogStore();
 const route = useRoute();
 const serit = ref<HTMLElement | null>(null);
@@ -36,7 +38,7 @@ const kaydirildi = () => { if (serit.value) ilkGorunen.value = Math.round(serit.
       </ul>
       <button type="button" class="ok" aria-label="Sonraki kategoriler" @click="kaydir(1)"><AppIcon name="sag" :size="34" /></button>
     </div>
-    <div class="noktalar">
+    <div v-if="props.noktalar" class="noktalar">
       <button
         v-for="(k, i) in catalog.categories" :key="k.id" type="button"
         :class="{ aktif: i === ilkGorunen }" :aria-label="`${k.name} kategorisine kaydır`" @click="git(i)"

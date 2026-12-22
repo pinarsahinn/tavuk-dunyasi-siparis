@@ -67,8 +67,8 @@ input::-webkit-search-cancel-button { display: none; }
 .kapat { border: 0; background: none; padding: 4px; display: grid; place-items: center; color: var(--yazi); }
 
 /* Açıkken: kutuyu saran alan (SiteHeader) logoya kadar genişler, kutu da onu doldurur */
-.genis { width: 100%; z-index: 60; }
-.liste { border-radius: 22px 22px 0 0; }
+/* Gerçek sitede açık kutunun sadece üst köşeleri yuvarlak, altı düz */
+.genis { width: 100%; z-index: 60; border-radius: 22px 22px 0 0; padding: 4px 16px; }
 
 .sonuclar {
   position: absolute; top: 100%; left: 0; right: 0; list-style: none; margin: 0; padding: 0;

@@ -2,7 +2,6 @@
 <template>
   <div class="iskelet">
     <SiteHeader />
-    <CategoryBar />
     <div class="kapsayici hesap">
       <AccountSidebar />
       <main><slot /></main>

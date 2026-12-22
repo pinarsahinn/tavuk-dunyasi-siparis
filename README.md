@@ -2,7 +2,7 @@
 
 Web Programlama dersi dönem projesi. Nuxt 3 + Vue 3 (`<script setup lang="ts">`) + TypeScript (strict) + Pinia + Express + Firebase.
 
-> **Eğitim projesidir.** Gerçek sipariş alınmaz, ödeme yapılmaz. **Görseller:** Ders hocası sınıf grubunda "web sitesindeki resimleri veya benzerlerini almalısınız" dediği için ürün fotoğrafları ve ana sayfa slider resimleri gerçek Tavuk Dünyası Online Sipariş sitesinden alınmıştır. Bu resimlerin hakları Tavuk Dünyası'na aittir ve burada yalnızca eğitim amacıyla kullanılmıştır. Ürün adları da gerçek sitedeki adlardır. Logo, marka logoları, ürün açıklamaları, fiyatlar ve kaloriler bize aittir. Resimler bir kez indirilip `public/img/` klasörüne konmuştur. Site çalışırken hedef siteye hiçbir istek atılmaz; bütün veri kendi Express API'mizden gelir.
+> **Eğitim projesidir.** Gerçek sipariş alınmaz, ödeme yapılmaz. **Görseller:** Ders hocası sınıf grubunda "web sitesindeki resimleri veya benzerlerini almalısınız" dediği için ürün fotoğrafları, 11 slider resmi, kategori şeridindeki tabak resimleri ve başlıktaki beyaz "Şeften İste" logosu gerçek Tavuk Dünyası Online Sipariş sitesinden alınmıştır. Bu resimlerin hakları Tavuk Dünyası'na aittir ve burada yalnızca eğitim amacıyla kullanılmıştır. Ürün adları da gerçek sitedeki adlardır. Açık zeminde kullanılan bordo logo, marka logoları, ürün açıklamaları, fiyatlar ve kaloriler bize aittir. Sayfa düzeni (bordo başlık, ana sayfada slider'ın üstüne binen başlık, kenardan kenara slider, kategori şeridi) gerçek siteye bakılarak yeniden yazılmıştır. Resimler bir kez indirilip `public/img/` klasörüne konmuştur. Site çalışırken hedef siteye hiçbir istek atılmaz; bütün veri kendi Express API'mizden gelir.
 
 ---
 
@@ -97,7 +97,7 @@ tavuk-dunyasi-siparis/
 │   ├── index.ts            # 16 endpoint
 │   ├── data/*.json         # 100 ürün, 10 kategori, 8 marka, kampanya, banner, şube
 │   └── scripts/            # veri-uret.ts, gorsel-uret.ts
-├── public/img/             # Ürün/slider fotoğrafları (gerçek siteden) + kendi SVG logolarımız
+├── public/img/             # Ürün, slider, kategori resimleri ve beyaz logo (gerçek siteden) + kendi SVG logolarımız
 ├── firestore.rules         # Firestore güvenlik kuralları
 ├── .env.example
 ├── AGENTS.md               # Yapay zeka ajanı için proje kuralları
@@ -119,7 +119,7 @@ Render modları `nuxt.config.ts` içindeki `routeRules` ile belirlenir.
 
 | Sayfa | Adres | Render | Neden |
 |---|---|---|---|
-| Ana sayfa | `/` | **SSR** | Ürünler ve kampanyalar sık değişir, SEO önemli |
+| Ana sayfa | `/` | **SSR** | Slider ve öne çıkan ürünler sık değişir, SEO önemli |
 | Kategori listeleme | `/kategori/[slug]` | **SSR** | Filtre/sıralama adreste; arama motoru görebilmeli |
 | Ürün detay | `/urun/[slug]` | **SSR** | Ürün başına SEO (başlık, açıklama, OG görseli) |
 | Arama | `/arama?q=` | **SSR** | Sonuçlar sorguya göre sunucuda üretilir |
@@ -203,7 +203,7 @@ Hatalar tek biçimde döner: `{ "success": false, "error": { "code": "NOT_FOUND"
 - Demo modunda "Şifremi unuttum" e-posta göndermez; sadece başarı ekranı gösterir. Gerçek e-posta Firebase bağlıyken gider.
 - Sipariş durumu "Alındı" olarak kalır; hazırlanıyor/yolda adımlarını ilerletecek bir yönetim paneli yok.
 - Gerçek ödeme yok; kart formu yalnızca doğrulama içindir.
-- Gerçek sitede 86 ürün var, gereksinim en az 100 ürün istiyor. Aradaki 14 ürün bizim eklediğimiz "… Menü" ürünleridir (ör. "Peynirlim Menü" = Peynirlim tabağı + içecek) ve o yemeğin fotoğrafını kullanır. Sitenin özel yazı tipi (Baton) yerine sistem yazı tipi kullanılır.
+- Gerçek sitede 86 ürün var, gereksinim en az 100 ürün istiyor. Aradaki 14 ürün bizim eklediğimiz "… Menü" ürünleridir (ör. "Peynirlim Menü" = Peynirlim tabağı + içecek) ve o yemeğin fotoğrafını kullanır. Sitenin özel yazı tipi (Baton) lisanslı olduğu için kopyalanmadı; yerine benzer, dar ve kalın bir sistem yazı tipi (Avenir Next Condensed / Arial Narrow) kullanılır.
 - `npm run generate` için API'nin çalışıyor olması gerekir.
 - Favoriler sayfası en fazla 48 ürünü listeler (API sayfa sınırı).
 - İletişim formu bir yere gönderilmez.

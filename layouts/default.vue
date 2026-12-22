@@ -1,9 +1,8 @@
-<!-- TEMPLATE (layout): varsayılan iskelet = header + kategori şeridi + sayfa + footer.
+<!-- TEMPLATE (layout): varsayılan iskelet = header + sayfa + footer (kategori şeridi ana sayfada ve kategori sayfasında).
      Veri çekmez, sadece yerleşim sağlar. -->
 <template>
   <div class="iskelet">
     <SiteHeader />
-    <CategoryBar />
     <main id="icerik"><slot /></main>
     <SiteFooter />
   </div>

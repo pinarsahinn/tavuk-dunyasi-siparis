@@ -11,12 +11,28 @@
     "id": 2,
     "image": "/img/bannerlar/banner-2.jpg",
     "title": "Şefin Tavuklu Makarnaları",
-    "subtitle": "Yeni linguine çeşitleri menüde",
-    "link": "/marka/sefin-makarnalari",
+    "subtitle": "Yeni linguine ve penne çeşitleri",
+    "link": "/kategori/makarnalar",
     "color": "#FF3C00"
   },
   {
     "id": 3,
+    "image": "/img/bannerlar/banner-7.jpg",
+    "title": "Protein Dünyası",
+    "subtitle": "Bol proteinli, çok lezzetli",
+    "link": "/kategori/tavuklar",
+    "color": "#96004B"
+  },
+  {
+    "id": 4,
+    "image": "/img/bannerlar/banner-8.jpg",
+    "title": "Bademli Çıtır Schnitzel",
+    "subtitle": "Proteini yüksek, çıtırlığı bol",
+    "link": "/urun/bademli-citir-schnitzel",
+    "color": "#96004B"
+  },
+  {
+    "id": 5,
     "image": "/img/bannerlar/banner-3.png",
     "title": "Churros Patates",
     "subtitle": "Abartıyoruz menüsüyle tanış",
@@ -24,7 +40,7 @@
     "color": "#5B2A86"
   },
   {
-    "id": 4,
+    "id": 6,
     "image": "/img/bannerlar/banner-4.jpg",
     "title": "Köfte Severlere",
     "subtitle": "Mangal ve Kendini Beğenmiş Köfte",
@@ -32,11 +48,43 @@
     "color": "#B3541E"
   },
   {
-    "id": 5,
+    "id": 7,
+    "image": "/img/bannerlar/banner-9.png",
+    "title": "Çocuk Dünyası",
+    "subtitle": "Minikler için neşeli menüler",
+    "link": "/kategori/cocuk-dunyasi",
+    "color": "#5B2A86"
+  },
+  {
+    "id": 8,
+    "image": "/img/bannerlar/banner-10.jpg",
+    "title": "Salatalar",
+    "subtitle": "Hafif ve doyurucu salatalar",
+    "link": "/kategori/salatalar",
+    "color": "#3E8E41"
+  },
+  {
+    "id": 9,
+    "image": "/img/bannerlar/banner-11.jpg",
+    "title": "Başlangıçlar",
+    "subtitle": "Yemeğe güzel bir başlangıç",
+    "link": "/kategori/baslangiclar",
+    "color": "#F2A900"
+  },
+  {
+    "id": 10,
     "image": "/img/bannerlar/banner-5.jpg",
-    "title": "Tatlıya Tatlı",
+    "title": "Tatlı Bir Son",
     "subtitle": "İkinci tatlıya %50 indirim",
     "link": "/kategori/tatlilar",
     "color": "#7A1F3D"
+  },
+  {
+    "id": 11,
+    "image": "/img/bannerlar/banner-6.jpg",
+    "title": "İçecekler",
+    "subtitle": "Serinleten içecekler",
+    "link": "/kategori/icecekler",
+    "color": "#1E5AA8"
   }
 ]

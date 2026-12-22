@@ -17,6 +17,9 @@ useSayfaSeo(() => kat.value?.data.name ?? "Kategori", () => kat.value?.data.desc
 </script>
 
 <template>
+  <div>
+  <!-- Üst beyaz alan: başlık + kategori şeridi (gerçek sitedeki gibi) -->
+  <div class="ust-alan">
   <div class="kapsayici">
     <Breadcrumb :items="[{ ad: kat?.data.name ?? '' }]" />
     <div class="baslik-satiri">
@@ -29,6 +32,10 @@ useSayfaSeo(() => kat.value?.data.name ?? "Kategori", () => kat.value?.data.desc
         <SortSelect v-model="sira" />
       </div>
     </div>
+  </div>
+    <CategoryBar />
+  </div>
+  <div class="kapsayici">
     <div class="duzen">
       <aside class="masaustu-filtre"><FilterSidebar v-model="filtre" /></aside>
       <div>
@@ -44,13 +51,15 @@ useSayfaSeo(() => kat.value?.data.name ?? "Kategori", () => kat.value?.data.desc
       </DrawerShell>
     </ClientOnly>
   </div>
+  </div>
 </template>
 
 <style scoped>
+.ust-alan { background: var(--kart); padding-top: 4px; margin-bottom: 26px; }
 .baslik-satiri { display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; flex-wrap: wrap; }
 .sayfa-basligi { margin-bottom: 4px; }
-.aciklama { margin: 0 0 18px; color: var(--yazi-soluk); }
-.araclar { display: flex; gap: 10px; align-items: center; margin-bottom: 18px; max-width: 100%; }
+.aciklama { margin: 0 0 6px; color: var(--yazi-soluk); }
+.araclar { display: flex; gap: 10px; align-items: center; margin-bottom: 6px; max-width: 100%; }
 .duzen { display: grid; grid-template-columns: 240px 1fr; gap: 26px; align-items: start; }
 .masaustu-filtre { background: var(--kart); border-radius: var(--yaricap); padding: 20px; position: sticky; top: 96px; }
 .sonuc { margin: 0 0 12px; color: var(--yazi-soluk); font-size: 14px; }

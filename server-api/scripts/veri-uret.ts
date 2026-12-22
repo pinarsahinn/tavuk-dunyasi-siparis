@@ -29,17 +29,18 @@ let tohum = 42;
 const rastgele = () => (tohum = (tohum * 16807) % 2147483647) / 2147483647;
 
 // ---------------- Kategoriler (10) ----------------
+// Sıra gerçek sitedeki kategori şeridiyle aynı
 const KATEGORI_LISTESI: [string, string][] = [
   ["Menüler", "Doyurucu menüler ve paylaşım fırsatları"],
+  ["Makarnalar", "Şefin elinden İtalyan usulü makarnalar"],
   ["Tavuklar", "Izgarada pişen, birbirinden farklı soslu tavuk tabakları"],
   ["Köfteler", "Özel baharatlarla hazırlanan ızgara köfteler"],
-  ["Makarnalar", "Şefin elinden İtalyan usulü makarnalar"],
   ["Salatalar", "Hafif ve doyurucu taze salatalar"],
-  ["Çorbalar", "Günün her saatine sıcacık çorbalar"],
+  ["Çocuk Dünyası", "Minikler için özel hazırlanmış menüler"],
   ["Başlangıçlar", "Yemeğe güzel bir başlangıç için atıştırmalıklar"],
+  ["Çorbalar", "Günün her saatine sıcacık çorbalar"],
   ["Tatlılar", "Yemeğin üstüne tatlı bir kapanış"],
-  ["İçecekler", "Soğuk içecekler, ayran ve su"],
-  ["Çocuk Dünyası", "Minikler için özel hazırlanmış menüler"]
+  ["İçecekler", "Soğuk içecekler, ayran ve su"]
 ];
 // ---------------- Fotoğraflar ----------------
 // Hoca "sitedeki resimleri veya benzerlerini kullanın" dedi. Fotoğraflar gerçek
@@ -52,6 +53,7 @@ const kategoriler: Category[] = KATEGORI_LISTESI.map(([name, description], i) =>
   name,
   description,
   image: "", // aşağıda, ürün listesinden sonra doldurulur
+  icon: `/img/kategori-ikon/${slugYap(name)}.png`, // kategori şeridindeki küçük tabak resmi
   order: i + 1
 }));
 const kat = (ad: string) => kategoriler.find(k => k.name === ad)!;
@@ -255,6 +257,12 @@ const URUNLER: Record<string, { varyant: ProductVariant[]; satirlar: Satir[] }> 
 // Kategori resmi = o kategorideki ilk ürünün fotoğrafı
 for (const k of kategoriler) k.image = foto(URUNLER[k.name]!.satirlar[0]![5]);
 
+// Gerçek sitenin ana sayfasında öne çıkan ürünler (ana sayfada "önerilen" sırasında başa gelir)
+const ONE_CIKANLAR = new Set(["The Tavuk", "Linguine Alfredo", "Linguine Napoliten", "Linguine Schnitzel", "Tavuk Teriyaki",
+  "Peynirlim", "Churros Patates'i Abartıyoruz Menüsü", "Churros Patates'i Daha Da Abartıyoruz Menüsü", "Bademli Çıtır Schnitzel",
+  "Bi'Köri", "Café de Paris Soslu Tavuk", "Dört Dörtlük Menü", "Fülfül (Süper Acı)", "Kekiklim", "Közlüce", "Kremantar",
+  "Labiate", "Lezzet İkilisi Menü"]);
+
 const urunler: Product[] = [];
 for (const [kategoriAdi, { varyant, satirlar }] of Object.entries(URUNLER)) {
   const k = kat(kategoriAdi);
@@ -276,7 +284,7 @@ for (const [kategoriAdi, { varyant, satirlar }] of Object.entries(URUNLER)) {
       reviewCount: Math.floor(5 + rastgele() * 240),
       calories,
       isNew: i < 2 && rastgele() < 0.7,
-      isPopular: rastgele() < 0.3,
+      isPopular: ONE_CIKANLAR.has(name), // gerçek sitenin ana sayfasındaki ürünler
       tags: [k.name.toLocaleLowerCase("tr"), ...(indirimli ? ["indirim"] : [])]
     });
   });
@@ -297,13 +305,22 @@ const kampanyalar: Campaign[] = [
 ].map((c, i) => ({ id: i + 1, slug: slugYap(c.title), image: KAMPANYA_GORSELI[i]!, ...c }));
 
 // ---------------- Bannerlar (ana sayfa slider) ----------------
-const bannerlar: Banner[] = [
-  { title: "Yeni Yıl!", subtitle: "Yılbaşı menülerinde %20 indirim", link: "/kampanyalar", color: "#96004B" },
-  { title: "Şefin Tavuklu Makarnaları", subtitle: "Yeni linguine çeşitleri menüde", link: "/marka/sefin-makarnalari", color: "#FF3C00" },
-  { title: "Churros Patates", subtitle: "Abartıyoruz menüsüyle tanış", link: "/kategori/menuler", color: "#5B2A86" },
-  { title: "Köfte Severlere", subtitle: "Mangal ve Kendini Beğenmiş Köfte", link: "/kategori/kofteler", color: "#B3541E" },
-  { title: "Tatlıya Tatlı", subtitle: "İkinci tatlıya %50 indirim", link: "/kategori/tatlilar", color: "#7A1F3D" }
-].map((b, i) => ({ id: i + 1, image: `/img/bannerlar/banner-${i + 1}.${i === 2 ? "png" : "jpg"}`, ...b }));
+// Gerçek sitedeki 11 slider resmi (dosya adı: banner-N). Sıra gerçek sitedeki gibi.
+const bannerlar: Banner[] = ([
+  [1, "jpg", "Yeni Yıl!", "Yılbaşı menülerinde %20 indirim", "/kampanyalar", "#96004B"],
+  [2, "jpg", "Şefin Tavuklu Makarnaları", "Yeni linguine ve penne çeşitleri", "/kategori/makarnalar", "#FF3C00"],
+  [7, "jpg", "Protein Dünyası", "Bol proteinli, çok lezzetli", "/kategori/tavuklar", "#96004B"],
+  [8, "jpg", "Bademli Çıtır Schnitzel", "Proteini yüksek, çıtırlığı bol", "/urun/bademli-citir-schnitzel", "#96004B"],
+  [3, "png", "Churros Patates", "Abartıyoruz menüsüyle tanış", "/kategori/menuler", "#5B2A86"],
+  [4, "jpg", "Köfte Severlere", "Mangal ve Kendini Beğenmiş Köfte", "/kategori/kofteler", "#B3541E"],
+  [9, "png", "Çocuk Dünyası", "Minikler için neşeli menüler", "/kategori/cocuk-dunyasi", "#5B2A86"],
+  [10, "jpg", "Salatalar", "Hafif ve doyurucu salatalar", "/kategori/salatalar", "#3E8E41"],
+  [11, "jpg", "Başlangıçlar", "Yemeğe güzel bir başlangıç", "/kategori/baslangiclar", "#F2A900"],
+  [5, "jpg", "Tatlı Bir Son", "İkinci tatlıya %50 indirim", "/kategori/tatlilar", "#7A1F3D"],
+  [6, "jpg", "İçecekler", "Serinleten içecekler", "/kategori/icecekler", "#1E5AA8"]
+] as const).map(([no, uzanti, title, subtitle, link, color], i) => ({
+  id: i + 1, image: `/img/bannerlar/banner-${no}.${uzanti}`, title, subtitle, link, color
+}));
 
 // ---------------- Şubeler (mağazalar) ----------------
 const subeler: Store[] = [

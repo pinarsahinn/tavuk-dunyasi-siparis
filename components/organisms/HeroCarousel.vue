@@ -1,14 +1,14 @@
-<!-- ORGANISM: ana sayfadaki slider. 5 saniyede bir kendiliğinden kayar,
-     altındaki numaralı butonlarla da geçilebilir (gerçek sitedeki gibi 1 2 3 ...). -->
+<!-- ORGANISM: ana sayfadaki slider (gerçek sitedeki gibi ekranın kenarından kenarına).
+     5 saniyede bir kendiliğinden kayar; iki yandaki oklarla ve alttaki noktalarla da geçilir. -->
 <script setup lang="ts">
 import type { Banner } from "~/types";
 const props = defineProps<{ bannerlar: Banner[] }>();
 
 const aktif = ref(0);
+const adet = computed(() => Math.max(1, props.bannerlar.length));
 let zamanlayici: ReturnType<typeof setInterval> | undefined;
-const sonraki = () => { aktif.value = (aktif.value + 1) % Math.max(1, props.bannerlar.length); };
-const baslat = () => { clearInterval(zamanlayici); zamanlayici = setInterval(sonraki, 5000); };
-const git = (i: number) => { aktif.value = i; baslat(); };
+const git = (i: number) => { aktif.value = (i + adet.value) % adet.value; baslat(); };
+const baslat = () => { clearInterval(zamanlayici); zamanlayici = setInterval(() => { aktif.value = (aktif.value + 1) % adet.value; }, 5000); };
 
 onMounted(baslat);
 onBeforeUnmount(() => clearInterval(zamanlayici));
@@ -16,28 +16,37 @@ onBeforeUnmount(() => clearInterval(zamanlayici));
 
 <template>
   <section class="slider" aria-roledescription="slider" aria-label="Kampanyalar">
-    <div class="serit" :style="{ transform: `translateX(-${aktif * 100}%)` }">
-      <NuxtLink v-for="(b, i) in props.bannerlar" :key="b.id" :to="b.link" class="slayt" :aria-hidden="i !== aktif" :tabindex="i === aktif ? 0 : -1">
-        <AppImage :src="b.image" :alt="`${b.title} - ${b.subtitle}`" oran="1920/775" :eager="i === 0" />
-      </NuxtLink>
+    <div class="pencere">
+      <div class="serit" :style="{ transform: `translateX(-${aktif * 100}%)` }">
+        <NuxtLink v-for="(b, i) in props.bannerlar" :key="b.id" :to="b.link" class="slayt" :aria-hidden="i !== aktif" :tabindex="i === aktif ? 0 : -1">
+          <AppImage :src="b.image" :alt="`${b.title} - ${b.subtitle}`" oran="1920/775" :eager="i === 0" />
+        </NuxtLink>
+      </div>
+      <button type="button" class="ok sol" aria-label="Önceki slayt" @click="git(aktif - 1)"><AppIcon name="sol" :size="64" /></button>
+      <button type="button" class="ok sag" aria-label="Sonraki slayt" @click="git(aktif + 1)"><AppIcon name="sag" :size="64" /></button>
     </div>
     <ol class="noktalar">
       <li v-for="(b, i) in props.bannerlar" :key="b.id">
-        <button type="button" :class="{ aktif: i === aktif }" :aria-label="`${i + 1}. slayt`" @click="git(i)">{{ i + 1 }}</button>
+        <button type="button" :class="{ aktif: i === aktif }" :aria-label="`${i + 1}. slayt: ${b.title}`" @click="git(i)" />
       </li>
     </ol>
   </section>
 </template>
 
 <style scoped>
-.slider { position: relative; overflow: hidden; border-radius: 24px; }
+.slider { background: var(--kart); }
+.pencere { position: relative; overflow: hidden; }
 .serit { display: flex; transition: transform 0.6s ease; }
 .slayt { flex: 0 0 100%; }
-.noktalar { position: absolute; bottom: 14px; left: 50%; transform: translateX(-50%); display: flex; gap: 6px; list-style: none; margin: 0; padding: 0; }
-.noktalar button {
-  width: 30px; height: 30px; border-radius: 50%; border: 0; background: rgba(255, 255, 255, 0.75);
-  color: var(--bordo); font-weight: 700; font-size: 13px;
+.slayt :deep(.gorsel) { border-radius: 0; }
+.ok {
+  position: absolute; top: 50%; transform: translateY(-50%); border: 0; background: none; color: #fff;
+  filter: drop-shadow(0 1px 3px rgba(0, 0, 0, 0.35)); display: grid; place-items: center; padding: 0;
 }
-.noktalar button.aktif { background: var(--bordo); color: #fff; }
-@media (max-width: 640px) { .slider { border-radius: 14px; } .noktalar button { width: 24px; height: 24px; font-size: 11px; } }
+.ok.sol { left: 2.5%; }
+.ok.sag { right: 2.5%; }
+.noktalar { display: flex; justify-content: center; gap: 14px; list-style: none; margin: 0; padding: 4px 0 0; }
+.noktalar button { width: 8px; height: 8px; border-radius: 50%; border: 0; padding: 0; background: #c9c5c8; }
+.noktalar button.aktif { background: var(--yazi); }
+@media (max-width: 640px) { .ok :deep(svg) { width: 36px; height: 36px; } .noktalar { gap: 9px; } }
 </style>

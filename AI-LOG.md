@@ -87,6 +87,17 @@ Her kayıtta şunlar yazıyor: ne istendi, yapay zeka ne üretti, nasıl kontrol
 - **Yapılan:** Firebase projesini (Spark, ücretsiz plan), web uygulamasını, Email/Password girişini ve Firestore veritabanını öğrenci kendi hesabında açtı; `firestore.rules` kurallarını kendisi yapıştırıp yayınladı. Ajan her adımı tarif etti.
 - **Dürüst not:** Öğrenci yapılandırma ekranının fotoğrafını yanlışlıkla sohbete gönderdi, sonra `.env` dosyasını ajanın doldurmasını istedi. Ajan değerleri panodan okuyup `.env`'ye yazdı. `.env` git'e eklenmez. Bu web anahtarı zaten tarayıcıya giden, herkese açık bir değerdir; asıl koruma Firestore kurallarıdır.
 - **Kontrol:** Site açılışta Firebase projesini görüyor (demo modu mesajı yok). Öğrenci deneme üyeliği oluşturdu.
+
+### 16. Ana sayfayı gerçek siteye benzetme — 22.12.2026
+- **İstek:** Öğrenci iki ekranı yan yana gösterdi; ana sayfanın gerçek siteyle aynı görünmesi istendi.
+- **Önce yapılan:** Tarayıcıda gerçek sitenin ana sayfası ve kategori sayfası incelendi (renkler, yazı tipi, düzen).
+- **Çıktı:**
+  - Başlık her sayfada bordo ve beyaz logolu oldu. Ana sayfada geniş ekranda slider'ın üstüne biniyor.
+  - Slider kenardan kenara uzatıldı; iki yanda oklar, altta noktalar var. Resim sayısı 11'e çıktı.
+  - Mor kategori çubuğu kaldırıldı. Yerine tabak resimli, oklu kategori şeridi geldi (ana sayfa ve kategori sayfası).
+  - Ana sayfada gerçek sitenin öne çıkardığı 18 ürün gösteriliyor. Kategori sırası gerçek siteyle aynı.
+- **Kasıtlı fark:** Baton yazı tipi lisanslı olduğu için kopyalanmadı, benzer bir sistem yazı tipi kullanıldı.
+- **Kontrol:** Tip kontrolü geçti. Masaüstünde (1280px) ve telefonda (375px) bakıldı. Kategoriye gidip ana sayfaya dönme ve slider okları çalışıyor. Temiz yüklemede hata ve hidrasyon uyarısı yok.
 ---
 
 ## Benim (öğrencinin) yaptıklarım

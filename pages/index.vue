@@ -1,56 +1,33 @@
 <!-- SAYFA: Ana sayfa (/)  ·  Render: SSR
-     Slider, kategoriler, yeni ürünler, kampanyalar ve popüler ürünler. -->
+     Gerçek sitedeki sıra: kenardan kenara slider → kategori şeridi → öne çıkan ürünler. -->
 <script setup lang="ts">
-const { bannerlar, urunListesi, kampanyalar } = useProducts();
+const { bannerlar, urunListesi } = useProducts();
 const { hataMetni } = useApi();
-const catalog = useCatalogStore();
 
-const [{ data: banner }, { data: yeniler, pending: yeniYukleniyor, error: yeniHata, refresh: yeniYenile },
-  { data: populerler, pending: popYukleniyor, error: popHata, refresh: popYenile }, { data: kampanya }] = await Promise.all([
+const [{ data: banner }, { data: urunler, pending, error, refresh }] = await Promise.all([
   bannerlar(),
-  urunListesi(computed(() => ({ sort: "yeni" as const, limit: 6 })), "ana-yeni"),
-  urunListesi(computed(() => ({ sort: "puan" as const, limit: 9 })), "ana-populer"),
-  kampanyalar()
+  // "önerilen" sırası öne çıkan ürünleri başa alır (gerçek sitenin ana sayfasındakiler)
+  urunListesi(computed(() => ({ sort: "onerilen" as const, limit: 18 })), "ana-one-cikan")
 ]);
 
 useSayfaSeo("İyi Yemeği Keşfedin!", "Tavuk Dünyası lezzetlerini online sipariş edin: tavuklar, köfteler, makarnalar, menüler ve daha fazlası.");
 </script>
 
 <template>
-  <div class="kapsayici ana">
+  <div class="ana">
+    <h1 class="gizli-baslik">Tavuk Dünyası Online Sipariş</h1>
     <HeroCarousel v-if="banner?.data.length" :bannerlar="banner.data" />
-
-    <section>
-      <h2 class="bolum-basligi">Kategoriler</h2>
-      <div class="kategoriler">
-        <CategoryCard v-for="k in catalog.categories" :key="k.id" :kategori="k" />
-      </div>
-    </section>
-
-    <section>
-      <div class="bolum-ust"><h2 class="bolum-basligi">Yeni Lezzetler</h2><NuxtLink to="/arama?q=yeni" class="tumu">Tümünü gör</NuxtLink></div>
-      <ProductGrid :urunler="yeniler?.data ?? []" :yukleniyor="yeniYukleniyor" :hata="yeniHata ? hataMetni(yeniHata) : ''" @tekrar="yeniYenile()" />
-    </section>
-
-    <section v-if="kampanya?.data.length">
-      <div class="bolum-ust"><h2 class="bolum-basligi">Kampanyalar</h2><NuxtLink to="/kampanyalar" class="tumu">Tümünü gör</NuxtLink></div>
-      <div class="kampanyalar"><CampaignCard v-for="k in kampanya.data.slice(0, 3)" :key="k.id" :kampanya="k" /></div>
-    </section>
-
-    <section>
-      <h2 class="bolum-basligi">En Çok Beğenilenler</h2>
-      <ProductGrid :urunler="populerler?.data ?? []" :yukleniyor="popYukleniyor" :hata="popHata ? hataMetni(popHata) : ''" @tekrar="popYenile()" />
+    <CategoryBar />
+    <section class="kapsayici urunler" aria-label="Öne çıkan ürünler">
+      <ProductGrid :urunler="urunler?.data ?? []" :yukleniyor="pending" :hata="error ? hataMetni(error) : ''" @tekrar="refresh()" />
+      <div class="tumu"><AppButton to="/kategori/menuler" variant="cizgili">Tüm menüleri gör</AppButton></div>
     </section>
   </div>
 </template>
 
 <style scoped>
-.ana { padding-top: 22px; display: grid; gap: 44px; }
-.bolum-basligi { font-size: 30px; margin-bottom: 16px; }
-.bolum-ust { display: flex; justify-content: space-between; align-items: baseline; }
-.tumu { color: var(--turuncu); font-weight: 700; }
-.kategoriler { display: grid; grid-template-columns: repeat(5, 1fr); gap: 16px; }
-.kampanyalar { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
-@media (max-width: 1024px) { .kategoriler { grid-template-columns: repeat(3, 1fr); } .kampanyalar { grid-template-columns: 1fr 1fr; } }
-@media (max-width: 640px) { .kategoriler { grid-template-columns: 1fr 1fr; gap: 10px; } .kampanyalar { grid-template-columns: 1fr; } .bolum-basligi { font-size: 24px; } }
+/* Ekran okuyucular için başlık; görünmez ama sayfada bir h1 bulunur (SEO) */
+.gizli-baslik { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.urunler { padding-top: 34px; display: grid; gap: 28px; }
+.tumu { display: flex; justify-content: center; }
 </style>

@@ -17,6 +17,8 @@ export interface Category {
   name: string;
   description: string;
   image: string;
+  /** Kategori şeridindeki küçük tabak resmi */
+  icon: string;
   order: number;
 }
 

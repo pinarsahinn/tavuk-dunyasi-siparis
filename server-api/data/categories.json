@@ -5,30 +5,34 @@
     "name": "Menüler",
     "description": "Doyurucu menüler ve paylaşım fırsatları",
     "image": "/img/urunler/churros-patates-i-abartiyoruz-menusu.png",
+    "icon": "/img/kategori-ikon/menuler.png",
     "order": 1
   },
   {
     "id": 2,
-    "slug": "tavuklar",
-    "name": "Tavuklar",
-    "description": "Izgarada pişen, birbirinden farklı soslu tavuk tabakları",
-    "image": "/img/urunler/the-tavuk.png",
-    "order": 2
-  },
-  {
-    "id": 3,
-    "slug": "kofteler",
-    "name": "Köfteler",
-    "description": "Özel baharatlarla hazırlanan ızgara köfteler",
-    "image": "/img/urunler/kendini-begenmis-kofte.png",
-    "order": 3
-  },
-  {
-    "id": 4,
     "slug": "makarnalar",
     "name": "Makarnalar",
     "description": "Şefin elinden İtalyan usulü makarnalar",
     "image": "/img/urunler/linguine-alfredo.png",
+    "icon": "/img/kategori-ikon/makarnalar.png",
+    "order": 2
+  },
+  {
+    "id": 3,
+    "slug": "tavuklar",
+    "name": "Tavuklar",
+    "description": "Izgarada pişen, birbirinden farklı soslu tavuk tabakları",
+    "image": "/img/urunler/the-tavuk.png",
+    "icon": "/img/kategori-ikon/tavuklar.png",
+    "order": 3
+  },
+  {
+    "id": 4,
+    "slug": "kofteler",
+    "name": "Köfteler",
+    "description": "Özel baharatlarla hazırlanan ızgara köfteler",
+    "image": "/img/urunler/kendini-begenmis-kofte.png",
+    "icon": "/img/kategori-ikon/kofteler.png",
     "order": 4
   },
   {
@@ -37,14 +41,16 @@
     "name": "Salatalar",
     "description": "Hafif ve doyurucu taze salatalar",
     "image": "/img/urunler/citir-tavuklum.png",
+    "icon": "/img/kategori-ikon/salatalar.png",
     "order": 5
   },
   {
     "id": 6,
-    "slug": "corbalar",
-    "name": "Çorbalar",
-    "description": "Günün her saatine sıcacık çorbalar",
-    "image": "/img/urunler/domates-corbasi.png",
+    "slug": "cocuk-dunyasi",
+    "name": "Çocuk Dünyası",
+    "description": "Minikler için özel hazırlanmış menüler",
+    "image": "/img/urunler/citir-citir-tavuklum.png",
+    "icon": "/img/kategori-ikon/cocuk-dunyasi.png",
     "order": 6
   },
   {
@@ -53,30 +59,34 @@
     "name": "Başlangıçlar",
     "description": "Yemeğe güzel bir başlangıç için atıştırmalıklar",
     "image": "/img/urunler/churros-patates.png",
+    "icon": "/img/kategori-ikon/baslangiclar.png",
     "order": 7
   },
   {
     "id": 8,
-    "slug": "tatlilar",
-    "name": "Tatlılar",
-    "description": "Yemeğin üstüne tatlı bir kapanış",
-    "image": "/img/urunler/pastel-de-nata.png",
+    "slug": "corbalar",
+    "name": "Çorbalar",
+    "description": "Günün her saatine sıcacık çorbalar",
+    "image": "/img/urunler/domates-corbasi.png",
+    "icon": "/img/kategori-ikon/corbalar.png",
     "order": 8
   },
   {
     "id": 9,
-    "slug": "icecekler",
-    "name": "İçecekler",
-    "description": "Soğuk içecekler, ayran ve su",
-    "image": "/img/urunler/portakal-suyu.png",
+    "slug": "tatlilar",
+    "name": "Tatlılar",
+    "description": "Yemeğin üstüne tatlı bir kapanış",
+    "image": "/img/urunler/pastel-de-nata.png",
+    "icon": "/img/kategori-ikon/tatlilar.png",
     "order": 9
   },
   {
     "id": 10,
-    "slug": "cocuk-dunyasi",
-    "name": "Çocuk Dünyası",
-    "description": "Minikler için özel hazırlanmış menüler",
-    "image": "/img/urunler/citir-citir-tavuklum.png",
+    "slug": "icecekler",
+    "name": "İçecekler",
+    "description": "Soğuk içecekler, ayran ve su",
+    "image": "/img/urunler/portakal-suyu.png",
+    "icon": "/img/kategori-ikon/icecekler.png",
     "order": 10
   }
 ]

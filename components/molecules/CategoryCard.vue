@@ -1,18 +1,22 @@
-<!-- MOLECULE: kategori kutusu. Kullanım: <CategoryCard :kategori="k" /> -->
+<!-- MOLECULE: kategori şeridindeki tek kategori (küçük tabak resmi + adı), gerçek sitedeki gibi.
+     Kullanım: <CategoryCard :kategori="k" :aktif="true" /> -->
 <script setup lang="ts">
 import type { Category } from "~/types";
-const props = defineProps<{ kategori: Category }>();
+const props = withDefaults(defineProps<{ kategori: Category; aktif?: boolean }>(), { aktif: false });
 </script>
 
 <template>
-  <NuxtLink :to="`/kategori/${props.kategori.slug}`" class="kategori">
-    <AppImage :src="props.kategori.image" :alt="props.kategori.name" oran="4/3" />
+  <NuxtLink :to="`/kategori/${props.kategori.slug}`" class="kategori" :class="{ secili: props.aktif }">
+    <img :src="props.kategori.icon" :alt="props.kategori.name" loading="lazy" width="174" height="70">
     <span class="ad">{{ props.kategori.name }}</span>
   </NuxtLink>
 </template>
 
 <style scoped>
-.kategori { display: block; background: var(--kart); border-radius: var(--yaricap); overflow: hidden; transition: box-shadow 0.2s; }
-.kategori:hover { box-shadow: var(--golge); }
-.ad { display: block; padding: 12px 16px; font-family: var(--font-baslik); font-weight: 700; font-size: 19px; color: var(--bordo); }
+.kategori { display: flex; flex-direction: column; align-items: center; gap: 10px; padding: 6px 4px; border-radius: 14px; transition: transform 0.15s; }
+.kategori:hover { transform: translateY(-3px); }
+img { width: 174px; max-width: 100%; height: 70px; object-fit: contain; }
+.ad { font-family: var(--font-baslik); font-weight: 700; font-size: 20px; color: var(--yazi); white-space: nowrap; }
+.secili .ad { color: var(--bordo); text-decoration: underline; text-underline-offset: 6px; }
+@media (max-width: 640px) { img { width: 120px; height: 48px; } .ad { font-size: 16px; } }
 </style>

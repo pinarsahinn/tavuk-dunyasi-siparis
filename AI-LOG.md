@@ -129,6 +129,16 @@ Her kayıtta şunlar yazıyor: ne istendi, yapay zeka ne üretti, nasıl kontrol
   - "yeni" etiketi el yazısı tipiyle (Bradley Hand / Segoe Script). Sitenin kendi yazı tipi (Andre) lisanslı olduğu için kopyalanmadı.
 - **Yapay zekânın hatası:** Arama kutusu ilk denemede genişlemedi. Header'daki `.arama` sınıfı, alttaki SearchBar bileşeninin `.arama` sınıfıyla çakışıyordu (scoped CSS üst bileşenden alt bileşenin dış elemanına da uygulanır). Sınıf adı değiştirildi.
 - **Kontrol:** Tip kontrolü geçti. Masaüstünde arama, şerit okları ve footer denendi; konsolda hata yok.
+
+### 20. Ürün kartı boyutları — 22.12.2026
+- **İstek:** Öğrenci kart (box) boyutlarının hâlâ gerçek siteden farklı olduğunu söyledi ve yapay zekânın aynı hatayı tekrarladığını belirtti.
+- **Yapay zekânın hatası:** Daha önce kartın içini (yazı boyutu, buton, resim) ölçmüştü ama kartların **dizilişini** ölçmemişti. Bizde kartlar sabit 3 sütunlu bir ızgaradaydı ve sayfa genişliği 1320px ile sınırlıydı. Gerçek sitede ise:
+  - Kartlar ekranın tamamına yayılıyor (iki yanda 24px boşluk) ve ortalanıyor.
+  - Kartın yüksekliği sabit 500px.
+  - Ekran 1300px'ten darsa satırda 2 kart (her biri %45), 1400px'ten genişse 3 kart (424px). Telefonda tek kart (400px yükseklik).
+  - Fare üstüne gelince kart hafifçe büyüyor.
+- **Çıktı:** Gerçek sitenin CSS kuralları tarayıcıda okunup aynı kırılımlar uygulandı (`ProductCard.vue`, `main.css`).
+- **Kontrol:** 1280, 1440 ve 375 genişlikte iki site yan yana ölçüldü. Kartların konumu ve boyutu aynı çıktı (örneğin 1280'de ikisi de 554×500).
 ---
 
 ## Benim (öğrencinin) yaptıklarım

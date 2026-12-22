@@ -30,7 +30,7 @@ useSayfaSeo(() => kat.value?.data.name ?? "Kategori", () => kat.value?.data.desc
       </div>
       <CategoryBar />
     </div>
-    <div class="kapsayici urunler">
+    <div class="urun-alani urunler">
       <ProductGrid :urunler="data?.data ?? []" :yukleniyor="pending" :hata="error ? hataMetni(error) : ''" @tekrar="refresh()" />
       <PaginationBar v-if="data" v-model="sayfa" :toplam-sayfa="data.meta.totalPages" />
       <ClientOnly>

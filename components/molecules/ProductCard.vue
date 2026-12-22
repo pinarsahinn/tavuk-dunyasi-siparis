@@ -40,15 +40,19 @@ const etiketYazisi = computed(() => (props.urun.badge === "populer" ? "popüler"
 </template>
 
 <style scoped>
-/* Ölçüler gerçek sitedeki karttan alındı: 16px iç boşluk, 16px köşe, hafif gölge */
+/* Ölçüler gerçek sitenin kart kurallarından birebir alındı:
+   500px yükseklik, 16px iç boşluk, 16px köşe, resim 392×238. */
 .kart {
-  position: relative; display: flex; flex-direction: column; gap: 16px;
-  background: var(--kart); border-radius: 16px; padding: 16px; box-shadow: 1px 1px 7px #f1f1f1;
+  position: relative; display: flex; flex-direction: column; justify-content: space-between;
+  height: 500px; background: var(--kart); border-radius: 16px; padding: 16px; box-shadow: 1px 1px 7px #f1f1f1;
+  transition: transform 0.2s;
 }
-.ust { display: block; flex: 1; }
-.ust :deep(.gorsel) { background: transparent; margin-bottom: 16px; }
-.ust :deep(img) { object-fit: contain; }
-.ad { font-size: 22px; line-height: 28px; color: var(--bordo); margin: 0 0 8px; }
+.kart:hover { transform: scale(1.02); }
+.ust { display: block; flex: 1; overflow: hidden; }
+.ust :deep(.gorsel) { width: 392px; max-width: 100%; height: 238px; background: transparent; margin-bottom: 16px; }
+.ust :deep(img) { object-fit: cover; transition: transform 0.2s; }
+.kart:hover .ust :deep(img) { transform: scale(1.06); }
+.ad { position: relative; z-index: 1; background: var(--kart); font-size: 22px; line-height: 28px; color: var(--bordo); margin: 0 0 8px; }
 .aciklama { color: var(--bordo); font-size: 16px; line-height: 24px; margin: 0; }
 .alt { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
 .alt .sepete { height: 48px; padding: 0 20px; font-size: 18px; }
@@ -68,4 +72,16 @@ const etiketYazisi = computed(() => (props.urun.badge === "populer" ? "popüler"
 }
 .kart:hover .ust-butonlar, .kart:focus-within .ust-butonlar { opacity: 1; }
 @media (hover: none) { .ust-butonlar { display: none; } }
+
+/* Ekran daraldıkça (gerçek sitedeki kırılımlar): 1400px → en fazla 400px, 1300px → satıra 2 kart, 700px → tek kart */
+@media (max-width: 1400px) { .kart { width: 100%; max-width: 400px; } }
+@media (max-width: 1300px) {
+  .kart { max-width: 45%; }
+  .ust :deep(.gorsel) { width: 100%; height: 224px; }
+  .ad { font-size: 20px; line-height: 26px; }
+}
+@media (max-width: 700px) {
+  .kart { height: auto; min-height: 400px; max-width: 100%; }
+  .ust :deep(.gorsel) { height: auto; aspect-ratio: 392 / 238 !important; }
+}
 </style>

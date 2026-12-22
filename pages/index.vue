@@ -18,7 +18,7 @@ useSayfaSeo("İyi Yemeği Keşfedin!", "Tavuk Dünyası lezzetlerini online sipa
     <h1 class="gizli-baslik">Tavuk Dünyası Online Sipariş</h1>
     <HeroCarousel v-if="banner?.data.length" :bannerlar="banner.data" />
     <CategoryBar />
-    <section class="kapsayici urunler" aria-label="Öne çıkan ürünler">
+    <section class="urun-alani urunler" aria-label="Öne çıkan ürünler">
       <ProductGrid :urunler="urunler?.data ?? []" :yukleniyor="pending" :hata="error ? hataMetni(error) : ''" @tekrar="refresh()" />
       <div class="tumu"><AppButton to="/kategori/menuler" variant="cizgili">Tüm menüleri gör</AppButton></div>
     </section>

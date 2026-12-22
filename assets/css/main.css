@@ -52,7 +52,11 @@ h1, h2, h3, h4 { font-family: var(--font-baslik); font-weight: 700; margin: 0; c
 
 /* Ürün kartları ızgarası: masaüstü 3-4, tablet 2, mobil 1 sütun */
 /* Gerçek sitedeki gibi geniş ekranda 3 sütun, kartlar arası 24px */
-.urun-izgarasi { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 24px; }
+/* Ürün kartları gerçek sitedeki gibi: yan yana dizilir, ortalanır, aralarında 24px.
+   Kartın genişliği ProductCard.vue içinde (geniş ekranda 3, dar ekranda 2 kart sığar). */
+.urun-izgarasi { display: flex; flex-wrap: wrap; justify-content: center; gap: 24px; }
+/* Ürün listesi gerçek sitedeki gibi ekranın tamamını kullanır (iki yanda 24px boşluk) */
+.urun-alani { padding: 0 24px; }
 
 /* Sayfa geçişi (nuxt.config.ts → pageTransition) */
 .sayfa-enter-active, .sayfa-leave-active { transition: opacity 0.18s ease; }
@@ -66,5 +70,4 @@ h1, h2, h3, h4 { font-family: var(--font-baslik); font-weight: 700; margin: 0; c
   body { font-size: 14px; }
   .kapsayici { padding: 0 14px; }
   .sayfa-basligi { font-size: 24px; margin: 20px 0 14px; }
-  .urun-izgarasi { grid-template-columns: 1fr; gap: 14px; }
 }

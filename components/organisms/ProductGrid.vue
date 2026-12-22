@@ -47,6 +47,7 @@ onMounted(() => { tarayicida.value = true; });
 </template>
 
 <style scoped>
-.iskelet-kart { background: var(--kart); border-radius: var(--yaricap); overflow: hidden; }
+.iskelet-kart { width: 424px; max-width: 45%; height: 500px; background: var(--kart); border-radius: 16px; overflow: hidden; }
+@media (max-width: 700px) { .iskelet-kart { max-width: 100%; height: 400px; } }
 .ic { padding: 16px; display: grid; gap: 10px; }
 </style>

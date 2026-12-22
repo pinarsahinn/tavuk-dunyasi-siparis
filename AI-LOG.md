@@ -102,6 +102,22 @@ Her kayıtta şunlar yazıyor: ne istendi, yapay zeka ne üretti, nasıl kontrol
 
 ## Benim (öğrencinin) yaptıklarım
 
-<!-- Buraya kendi yaptıklarını yaz: hangi kararları verdin, neyi kendin denedin/değiştirdin,
-     sözlü sınav için hangi dosyaları çalıştın. Ör: "Firebase projesini kendim oluşturdum",
-     "ürün kartındaki fiyat rengini değiştirmeyi denedim". -->
+> Bu bölüm, yapay zekânın bana sorduğu sorulara verdiğim cevaplardan yazıldı. Cümleler benim söylediklerimdir; yalnızca yazım hataları düzeltildi.
+
+### Kendi yaptıklarım
+- Projeyi başlattım: hedef siteyi ve sitenin "online sipariş" kısmını yapmayı ben seçtim.
+- Vue'yu anlamaya çalıştım; yapay zekâdan kodu adım adım anlatmasını istedim.
+- Son kullanıcı testi yaptım: siteye üye oldum, siteyi gezip denedim.
+- Firebase projesini konsolda kendim açtım, giriş yöntemini açtım ve güvenlik kurallarını yayınladım.
+- GitHub'ı daha iyi öğrendim. Projeyi GitHub Desktop ile GitHub'a yükledim ve hocayı depoya ekledim. (Commit'leri yapay zekâ attı.)
+
+### Beğenmeyip değiştirttiğim şeyler
+- Görseller yanlıştı, gerçek sitedeki orijinal görseller kullanılmamıştı. Gerçek fotoğrafların kullanılmasını istedim.
+- Gerçek sitedeki slider ve header yapısı yanlış yapılmıştı. Gerçek siteyle ekran görüntülerini yan yana koyup benzetilmesini istedim.
+- Butonlar yanlıştı, CSS özellikleri (renk, boyut, yazı tipi) farklı gelmişti.
+- Favicon ve footer da gerçek siteden farklıydı; bunları da fark ettim.
+
+### Yapay zekâ hakkında gözlemlerim
+- Yönlendirmeme rağmen mimariyi yanlış yapabiliyor. Dikkatsiz davranıp dokümandaki (hocanın gereksinim belgesindeki) bilgileri yeterince dikkat etmeden uygulayabiliyor. Örneğin video senaryosunda belgede istenen "gerçek siteyle yan yana karşılaştırma" ilk başta yoktu.
+- Verdiğim isteme (prompt) her zaman tam uymuyor.
+- Başka ödevlerde de karşılaştım: mantıksız bir durumu sorduğumda, daha önce mantıklı bulduğu şey için "evet, haklısın" diyerek kendisiyle çelişebiliyor. Bu yüzden söylediklerini kontrol etmem gerektiğini öğrendim.

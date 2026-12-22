@@ -7,3 +7,6 @@ dist
 .DS_Store
 *.log
 .claude/
+
+# Öğrencinin kişisel video notu
+video-senaryosu.md

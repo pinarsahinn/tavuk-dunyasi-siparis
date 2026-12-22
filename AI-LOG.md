@@ -184,6 +184,12 @@ Her kayıtta şunlar yazıyor: ne istendi, yapay zeka ne üretti, nasıl kontrol
   - Yol ve başlık iki sitede de 98. pikselden başlıyor.
   - Kategoriler bizde 184, gerçek sitede 185 piksel genişliğinde.
   - Tip kontrolü geçti.
+
+### 25. Tavuk ve köfte tabaklarındaki uydurma seçenekler kaldırıldı — 22.12.2026
+- **Öğrencinin fark ettiği:** Ürün sayfasında "Pilav ile / Patates ile / Büyük porsiyon" seçenekleri vardı. Gerçek sitede bu ürünlerde seçenek yok; tabakta makarna olduğu halde "Pilav ile" yazıyordu.
+- **Yapay zekânın hatası:** Seçenekleri veri üretirken kendisi uydurmuş, öğrenciye sormamış ve README'deki "eklenen özellikler" listesine de yazmamıştı.
+- **Çıktı:** Tavuk ve köfte ürünlerinde seçenek kaldırıldı (`veri-uret.ts`); veri yeniden üretildi. Menülerdeki içecek seçimi ve makarnalardaki boy seçimi kaldı.
+- **Kontrol:** The Tavuk sayfasında seçim kutusu yok, Sepete Ekle doğrudan sepete ekliyor.
 ---
 
 ## Benim (öğrencinin) yaptıklarım

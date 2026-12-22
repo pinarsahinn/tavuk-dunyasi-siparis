@@ -11,7 +11,7 @@ Web Programlama dersi dönem projesi. Nuxt 3 + Vue 3 (`<script setup lang="ts">`
 **Site:** Tavuk Dünyası Online Sipariş (onlinesiparis.tavukdunyasi.com)
 
 **Neden:**
-- Gerçek bir e-ticaret akışı var: kategori → ürün → varyant seçimi (yan ürün, içecek, porsiyon) → sepet → adres → teslimat → ödeme → sipariş takibi.
+- Gerçek bir e-ticaret akışı var: kategori → ürün → varyant seçimi (menüde içecek, makarnada boy) → sepet → adres → teslimat → ödeme → sipariş takibi.
 - Daha önce tavukdunyasi.com kurumsal sitesinin kopyasını yapmıştım. Bu proje, aynı markanın sipariş tarafını gereksinimlere uygun mimariyle sıfırdan kuruyor.
 - Tasarım dili (bordo `#96004B`, turuncu fiyat `#FF3C00`, yuvarlak "hap" butonlar, yatay kategori şeridi) incelendi ve kendi CSS'imizle yeniden yazıldı.
 

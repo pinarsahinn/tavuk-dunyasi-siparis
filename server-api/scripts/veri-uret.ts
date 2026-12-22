@@ -79,11 +79,7 @@ const markalar: Brand[] = MARKA_LISTESI.map(([name, description], i) => ({
 const marka = (ad: string) => markalar.find(m => m.name === ad)!;
 
 // ---------------- Varyantlar ----------------
-const YAN_URUN: ProductVariant[] = [
-  { id: "pilav", name: "Pilav ile", extraPrice: 0 },
-  { id: "patates", name: "Patates ile", extraPrice: 0 },
-  { id: "buyuk", name: "Büyük porsiyon", extraPrice: 65 }
-];
+// Tavuk ve köfte tabaklarında seçenek yok (gerçek sitedeki gibi; pilav/patates seçeneği kaldırıldı).
 const ICECEK_SECIMI: ProductVariant[] = [
   { id: "pepsi", name: "Pepsi", extraPrice: 0 },
   { id: "7up", name: "7up", extraPrice: 0 },
@@ -134,7 +130,7 @@ const URUNLER: Record<string, { varyant: ProductVariant[]; satirlar: Satir[] }> 
     ]
   },
   "Tavuklar": {
-    varyant: YAN_URUN,
+    varyant: [],
     satirlar: [
       ["The Tavuk", 525, 820, "Sadeliği sevenler için baharatlı ızgara tavuk.", null, "the-tavuk.png"],
       ["Tavuk Teriyaki", 525, 860, "Tatlı ve tuzlu teriyaki sosuyla Uzak Doğu esintisi.", null, "tavuk-teriyaki.png"],
@@ -160,7 +156,7 @@ const URUNLER: Record<string, { varyant: ProductVariant[]; satirlar: Satir[] }> 
     ]
   },
   "Köfteler": {
-    varyant: YAN_URUN,
+    varyant: [],
     satirlar: [
       ["Kendini Beğenmiş Köfte", 565, 1010, "Acılı sosla servis edilen ızgara köfte.", null, "kendini-begenmis-kofte.png"],
       ["Mangal Köfte", 555, 990, "Mangalda pişmiş gibi lezzetli ızgara köfte.", null, "mangal-kofte.png"]

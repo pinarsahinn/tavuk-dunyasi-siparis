@@ -1,4 +1,4 @@
-<!-- MOLECULE: varyant seçimi (pilav/patates, içecek, boy). Kullanım: <VariantSelector v-model="varyantId" :varyantlar="urun.variants" /> -->
+<!-- MOLECULE: varyant seçimi (içecek, boy). Kullanım: <VariantSelector v-model="varyantId" :varyantlar="urun.variants" /> -->
 <script setup lang="ts">
 import type { ProductVariant } from "~/types";
 const model = defineModel<string>({ default: "" });

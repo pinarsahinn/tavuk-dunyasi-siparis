@@ -156,6 +156,20 @@ Her kayıtta şunlar yazıyor: ne istendi, yapay zeka ne üretti, nasıl kontrol
 - **Yapay zekânın hatası:** Önceki ölçümler 1280px ekranda yapılmıştı. Öğrencinin ekranı yaklaşık 1300px olduğu için bu sefer o genişlikte iki site yan yana ölçüldü.
 - **Çıktı:** Dört fark düzeltildi. Sepet butonu artık giriş yapınca ya da sepette ürün varken görünüyor.
 - **Kontrol:** 1300px'te konumlar ölçüldü. Arama kutusu iki sitede de 220. pikselden başlıyor; butonlar 131 ve 114 piksel genişliğinde. Tip kontrolü geçti.
+
+### 23. Telefon görünümü: header ve kategori şeridi — 22.12.2026
+- **İstek:** Son kontrolde telefonda gerçek siteden iki görünüm farkı bulundu; öğrenci düzeltilmesini istedi.
+- **Ölçülen (gerçek site, 375px ekran):**
+  - 77px yükseklikte üst bant, 86×45 logo.
+  - Uzun arama kutusu yerine 32px yuvarlak arama ikonu. Dokununca kutu üst bandın tamamını kaplıyor.
+  - Giriş Yap ve Üye Ol butonları telefonda da görünüyor (32px yükseklik).
+  - Kategori şeridinde ana sayfada 3, kategori sayfasında 2 kategori görünüyor.
+- **Çıktı:**
+  - Header telefonda bu ölçülere getirildi (`SiteHeader.vue`, `SearchBar.vue`).
+  - Şeride `telefondaUc` özelliği eklendi; ana sayfa bunu kullanıyor (`CategoryBar.vue`).
+  - Giriş yapmamış kullanıcıda telefonda sepet ikonu gizli, çünkü yer yok. Sepet, ürün eklenince açılan mini sepette görünüyor.
+- **Yapay zekânın hatası:** İlk denemede şeritte yine 2 kategori çıktı, çünkü kategori adı dar kutuya sığmayınca kutuyu genişletiyordu. `min-width: 0` ile düzeltildi.
+- **Kontrol:** 375px ve 1300px genişlikte ölçüldü; büyük ekranda bir şey bozulmadı. Tip kontrolü geçti.
 ---
 
 ## Benim (öğrencinin) yaptıklarım

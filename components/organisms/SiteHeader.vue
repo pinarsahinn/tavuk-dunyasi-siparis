@@ -31,7 +31,7 @@ const anaSayfa = computed(() => route.path === "/");
             <AppButton :variant="anaSayfa ? 'birincil' : 'metin'" to="/kayit-ol" class="masaustu uye">Üye Ol</AppButton>
           </template>
           <!-- Gerçek sitede giriş yapmadan sepet butonu görünmez; biz sepette ürün varsa da gösteriyoruz -->
-          <AppIconButton v-if="auth.girisli || sepet.adet > 0" etiket="Sepeti aç" class="sepet" @click="ui.drawerAc('mini-sepet')">
+          <AppIconButton v-if="auth.girisli || sepet.adet > 0" etiket="Sepeti aç" class="sepet" :class="{ misafir: !auth.girisli }" @click="ui.drawerAc('mini-sepet')">
             <AppIcon name="sepet" />
             <AppBadge v-if="sepet.adet > 0" class="rozet">{{ sepet.adet }}</AppBadge>
           </AppIconButton>
@@ -68,15 +68,21 @@ const anaSayfa = computed(() => route.path === "/");
 @media (max-width: 1024px) {
   .ic { padding: 12px 24px; min-height: 84px; }
 }
+/* Telefon ve küçük tablet (ölçüler gerçek siteden, 375px ekranda):
+   77px yükseklik, 86×45 logo, 32px yuvarlak arama ikonu, 32px yüksekliğinde küçük butonlar.
+   Arama ikonuna dokununca kutu üst bandın tamamını kaplar. */
 @media (max-width: 768px) {
-  .masaustu { display: none; }
-}
-@media (max-width: 640px) {
-  .ic { flex-wrap: wrap; gap: 10px; padding: 10px 14px; }
-  .logo :deep(img) { width: 88px !important; height: 46px !important; }
-  .sag { gap: 6px; margin-left: auto; }
-  .arama-yeri, .arama-yeri:focus-within { order: 3; flex-basis: 100%; width: 100%; margin-left: 0; }
+  .baslik { position: sticky; }
+  .ic { position: relative; min-height: 77px; padding: 16px 24px; }
+  .logo :deep(img) { width: 86px !important; height: 45px !important; }
+  .arama-yeri { flex: 0 0 32px; height: 32px; margin: 0 12px 0 auto; }
+  .arama-yeri:focus-within { position: absolute; top: 15px; left: 19px; right: 18px; height: 48px; margin: 0; z-index: 70; }
+  .sag { gap: 4px; }
+  .sag .giris, .sag .uye { height: 32px; padding: 5px 6px; font-size: 16px; }
+  .sag .uye.metin { padding: 5px 6px; }
+  /* Giriş yapmamış kullanıcıda telefonda yer yok: sepet, ürün eklenince açılan mini sepetten görülür */
+  .sag .sepet.misafir { display: none; }
   .hesap span { display: none; }
-  .sag .sepet, .sag .hamburger { width: 44px; height: 44px; }
+  .sag .sepet, .sag .hamburger { width: 36px; height: 36px; }
 }
 </style>

@@ -3,7 +3,8 @@
      Seçili kategorinin altında kırmızı çizgi olur (CategoryCard içinde). -->
 <script setup lang="ts">
 // Gerçek sitede noktalar sadece kategori sayfasında var, ana sayfada yok
-const props = withDefaults(defineProps<{ noktalar?: boolean }>(), { noktalar: true });
+// Telefonda gerçek sitede ana sayfada 3, kategori sayfasında 2 kategori görünüyor
+const props = withDefaults(defineProps<{ noktalar?: boolean; telefondaUc?: boolean }>(), { noktalar: true, telefondaUc: false });
 const catalog = useCatalogStore();
 const route = useRoute();
 const serit = ref<HTMLElement | null>(null);
@@ -28,7 +29,7 @@ const kaydirildi = () => { if (serit.value) ilkGorunen.value = Math.round(serit.
 </script>
 
 <template>
-  <nav class="kategori-seridi" aria-label="Kategoriler">
+  <nav class="kategori-seridi" :class="{ uclu: props.telefondaUc }" aria-label="Kategoriler">
     <div class="kapsayici ic">
       <button type="button" class="ok" aria-label="Önceki kategoriler" @click="kaydir(-1)"><AppIcon name="sol" :size="34" /></button>
       <ul ref="serit" @scroll.passive="kaydirildi">
@@ -55,7 +56,7 @@ ul {
   overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none;
 }
 ul::-webkit-scrollbar { display: none; }
-li { flex: 0 0 calc(100% / 6); scroll-snap-align: start; }
+li { flex: 0 0 calc(100% / 6); min-width: 0; scroll-snap-align: start; }
 .ok { flex-shrink: 0; width: 40px; height: 40px; border: 0; background: none; color: var(--bordo); display: grid; place-items: center; }
 /* Şeridin altındaki noktalar (gerçek sitede gri zeminin üstünde) */
 .noktalar { display: flex; justify-content: center; gap: 0; padding: 14px 0 4px; background: var(--zemin); }
@@ -63,5 +64,5 @@ li { flex: 0 0 calc(100% / 6); scroll-snap-align: start; }
 .noktalar button::before { content: ""; display: block; width: 8px; height: 8px; border-radius: 50%; background: #c9c5c8; }
 .noktalar button.aktif::before { background: var(--yazi); }
 @media (max-width: 768px) { li { flex-basis: calc(100% / 4); } }
-@media (max-width: 480px) { li { flex-basis: calc(100% / 3); } .ok { width: 28px; } .kategori-seridi { padding-top: 16px; } }
+@media (max-width: 480px) { li { flex-basis: calc(100% / 2); } .uclu li { flex-basis: calc(100% / 3); } .ok { width: 28px; } .kategori-seridi { padding-top: 16px; } }
 </style>

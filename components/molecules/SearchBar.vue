@@ -86,8 +86,15 @@ input::-webkit-search-cancel-button { display: none; }
 .yazi span { font-size: 16px; line-height: 24px; }
 .bilgi { padding: 20px; color: var(--yazi-soluk); display: flex; justify-content: center; border-top: 1px solid #dbdbdb; }
 
+/* Telefonda kapalıyken sadece 32px yuvarlak arama ikonu görünür (gerçek sitedeki gibi).
+   Görünmez yazı kutusu ikonun üstünü kaplar; dokununca kutu açılır. */
+@media (max-width: 768px) {
+  .arama:not(.genis) { width: 32px; height: 32px; padding: 0; justify-content: center; }
+  .arama:not(.genis) .ikon { width: 14px; height: 14px; }
+  .arama:not(.genis) input { position: absolute; inset: 0; opacity: 0; padding: 0; }
+  .genis { height: 48px; }
+}
 @media (max-width: 640px) {
-  .arama { width: 100%; }
   .satir { padding: 12px 16px; }
   .satir img { width: 90px; height: 57px; }
   .yazi strong { font-size: 17px; line-height: 22px; }

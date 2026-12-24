@@ -309,6 +309,7 @@ const kampanyalar: Campaign[] = [
 
 // ---------------- Bannerlar (ana sayfa slider) ----------------
 // Gerçek sitedeki 11 slider resmi (dosya adı: banner-N). Sıra gerçek sitedeki gibi.
+// mobil-1 … mobil-11: aynı afişlerin telefonda görünen dikey halleri.
 const bannerlar: Banner[] = ([
   [1, "jpg", "Yeni Yıl!", "Yılbaşı menülerinde %20 indirim", "/kampanyalar", "#96004B"],
   [2, "jpg", "Şefin Tavuklu Makarnaları", "Yeni linguine ve penne çeşitleri", "/kategori/makarnalar", "#FF3C00"],
@@ -322,7 +323,7 @@ const bannerlar: Banner[] = ([
   [5, "jpg", "Tatlı Bir Son", "İkinci tatlıya %50 indirim", "/kategori/tatlilar", "#7A1F3D"],
   [6, "jpg", "İçecekler", "Serinleten içecekler", "/kategori/icecekler", "#1E5AA8"]
 ] as const).map(([no, uzanti, title, subtitle, link, color], i) => ({
-  id: i + 1, image: `/img/bannerlar/banner-${no}.${uzanti}`, title, subtitle, link, color
+  id: i + 1, image: `/img/bannerlar/banner-${no}.${uzanti}`, mobileImage: `/img/bannerlar/mobil-${i + 1}.webp`, title, subtitle, link, color
 }));
 
 // ---------------- Şubeler (mağazalar) ----------------

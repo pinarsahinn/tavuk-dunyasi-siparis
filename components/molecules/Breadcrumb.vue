@@ -16,8 +16,9 @@ const props = defineProps<{ items: { ad: string; link?: string }[] }>();
 </template>
 
 <style scoped>
-/* Gerçek sitedeki gibi: dar kalın yazı, 20px, bordo, araya "/" */
+/* Gerçek sitedeki gibi: dar ve ince yazı, 20px (telefonda 18px), bordo, araya "/" */
 .yol { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding: 16px 0;
-  font-family: var(--font-baslik); font-weight: 700; font-size: 20px; color: var(--bordo); }
+  font-family: var(--font-baslik); font-weight: 500; font-size: 20px; line-height: 25px; color: var(--bordo); }
+@media (max-width: 700px) { .yol { font-size: 18px; line-height: 23px; } }
 a:hover { text-decoration: underline; }
 </style>

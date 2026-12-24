@@ -60,7 +60,7 @@ const odakKaybi = () => setTimeout(() => { acik.value = false; }, 150);
 
 <style scoped>
 /* Kapalıyken: 250×44 beyaz, yuvarlak kutu (gerçek sitedeki ölçü) */
-.arama { position: relative; width: 250px; height: 44px; background: #fff; border-radius: 40px; display: flex; align-items: center; padding: 0 16px 0 10px; }
+.arama { position: relative; width: 250px; max-width: 100%; height: 44px; background: #fff; border-radius: 40px; display: flex; align-items: center; padding: 0 16px 0 10px; }
 .ikon { color: #b40000; flex-shrink: 0; }
 input { flex: 1; min-width: 0; height: 100%; border: 0; background: transparent; padding-left: 6px; font: inherit; font-size: 14px; outline: none; }
 input::-webkit-search-cancel-button { display: none; }
@@ -88,11 +88,11 @@ input::-webkit-search-cancel-button { display: none; }
 
 /* Telefonda kapalıyken sadece 32px yuvarlak arama ikonu görünür (gerçek sitedeki gibi).
    Görünmez yazı kutusu ikonun üstünü kaplar; dokununca kutu açılır. */
-@media (max-width: 768px) {
+@media (max-width: 1000px) { .genis { height: 48px; } }
+@media (max-width: 700px) {
   .arama:not(.genis) { width: 32px; height: 32px; padding: 0; justify-content: center; }
   .arama:not(.genis) .ikon { width: 14px; height: 14px; }
   .arama:not(.genis) input { position: absolute; inset: 0; opacity: 0; padding: 0; }
-  .genis { height: 48px; }
 }
 @media (max-width: 640px) {
   .satir { padding: 12px 16px; }

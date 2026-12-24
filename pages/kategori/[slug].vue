@@ -49,9 +49,13 @@ useSayfaSeo(() => kat.value?.data.name ?? "Kategori", () => kat.value?.data.desc
 <style scoped>
 .ust-alan { background: var(--kart); }
 /* Gerçek sitede yol, başlık ve şerit ekranın %85'i genişliğinde ortalı */
-@media (min-width: 769px) { .ust-alan > .kapsayici { width: 85%; max-width: none; padding: 0; } }
-.baslik-satiri { display: flex; justify-content: space-between; align-items: center; gap: 16px; }
-.sayfa-basligi { font-size: 28px; line-height: 32px; color: var(--bordo); margin: 0; }
-.urunler { padding-top: 20px; }
+@media (min-width: 701px) { .ust-alan > .kapsayici { width: 85%; max-width: none; padding: 0; } }
+.baslik-satiri { display: flex; justify-content: space-between; align-items: center; gap: 16px; height: 32px; }
+/* Yazı tipimiz gerçek sitedekinden geniş olduğu için punto biraz küçük (28 → 25, 24 → 22) */
+.sayfa-basligi { font-size: 25px; line-height: 32px; color: var(--bordo); margin: 0; }
+@media (max-width: 991px) { .baslik-satiri { height: 28px; } .sayfa-basligi { font-size: 22px; line-height: 28px; } }
+@media (max-width: 700px) { .ust-alan > .kapsayici { width: 93%; padding: 0; } }
+.urunler { padding-top: 15px; }
+@media (max-width: 700px) { .urunler { padding-top: 24px; } }
 .cekmece-ic { padding: 18px 0; display: grid; gap: 20px; }
 </style>

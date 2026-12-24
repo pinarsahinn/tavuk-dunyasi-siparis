@@ -52,16 +52,16 @@ const etiketYazisi = computed(() => (props.urun.badge === "populer" ? "popüler"
 .ust :deep(.gorsel) { width: 392px; max-width: 100%; height: 238px; background: transparent; margin-bottom: 16px; }
 .ust :deep(img) { object-fit: cover; transition: transform 0.2s; }
 .kart:hover .ust :deep(img) { transform: scale(1.06); }
-.ad { position: relative; z-index: 1; background: var(--kart); font-size: 22px; line-height: 28px; color: var(--bordo); margin: 0 0 8px; }
+.ad { position: relative; z-index: 1; background: var(--kart); font-size: 20px; line-height: 28px; color: var(--bordo); margin: 0 0 8px; }
 .aciklama { color: var(--bordo); font-size: 16px; line-height: 24px; margin: 0; }
 .alt { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
 .alt .sepete { height: 48px; padding: 0 20px; font-size: 18px; }
 
-/* Turuncu etiket: kartın sağ kenarından 8px taşar (gerçek sitedeki kıvrım) */
-.rozet { position: absolute; top: 16px; right: -8px; width: 90px; height: 64px; z-index: 2; pointer-events: none; }
-.rozet img { display: block; }
+/* Turuncu etiket: gerçek sitede kartın kenarında kesilir, dışarı taşmaz */
+.rozet { position: absolute; top: 16px; right: 0; width: 82px; height: 64px; overflow: hidden; z-index: 2; pointer-events: none; }
+.rozet img { display: block; width: 90px; max-width: none; }
 .rozet span {
-  position: absolute; top: 19px; left: 6px; right: 8px; text-align: center;
+  position: absolute; top: 19px; left: 6px; right: 0; text-align: center;
   color: #fff; font-family: var(--font-el-yazisi); font-weight: 400; font-size: 20px;
 }
 
@@ -78,7 +78,7 @@ const etiketYazisi = computed(() => (props.urun.badge === "populer" ? "popüler"
 @media (max-width: 1300px) {
   .kart { max-width: 45%; }
   .ust :deep(.gorsel) { width: 100%; height: 224px; }
-  .ad { font-size: 20px; line-height: 26px; }
+  .ad { font-size: 18px; line-height: 26px; }
 }
 @media (max-width: 700px) {
   .kart { height: auto; min-height: 400px; max-width: 100%; }

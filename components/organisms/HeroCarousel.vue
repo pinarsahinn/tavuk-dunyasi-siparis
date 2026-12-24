@@ -19,7 +19,7 @@ onBeforeUnmount(() => clearInterval(zamanlayici));
     <div class="pencere">
       <div class="serit" :style="{ transform: `translateX(-${aktif * 100}%)` }">
         <NuxtLink v-for="(b, i) in props.bannerlar" :key="b.id" :to="b.link" class="slayt" :aria-hidden="i !== aktif" :tabindex="i === aktif ? 0 : -1">
-          <AppImage :src="b.image" :alt="`${b.title} - ${b.subtitle}`" oran="1920/775" :eager="i === 0" />
+          <AppImage :src="b.image" :telefon-src="b.mobileImage" :alt="`${b.title} - ${b.subtitle}`" oran="1920/775" :eager="i === 0" />
         </NuxtLink>
       </div>
       <button type="button" class="ok sol" aria-label="Önceki slayt" @click="git(aktif - 1)"><AppIcon name="sol" :size="64" /></button>
@@ -48,5 +48,12 @@ onBeforeUnmount(() => clearInterval(zamanlayici));
 .noktalar { display: flex; justify-content: center; gap: 14px; list-style: none; margin: 0; padding: 4px 0 0; }
 .noktalar button { width: 8px; height: 8px; border-radius: 50%; border: 0; padding: 0; background: #c9c5c8; }
 .noktalar button.aktif { background: var(--yazi); }
-@media (max-width: 640px) { .ok :deep(svg) { width: 36px; height: 36px; } .noktalar { gap: 9px; } }
+/* Telefonda gerçek sitedeki gibi uzun afiş (5/8): oklar yok, noktalar resmin üstünde */
+@media (max-width: 700px) {
+  .slider { position: relative; }
+  .slayt :deep(.gorsel) { aspect-ratio: 5 / 8 !important; }
+  .slayt :deep(img) { width: 100%; height: 100%; object-fit: cover; }
+  .ok { display: none; }
+  .noktalar { position: absolute; left: 0; right: 0; bottom: 20px; gap: 9px; padding: 0; }
+}
 </style>

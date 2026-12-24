@@ -56,33 +56,37 @@ const anaSayfa = computed(() => route.path === "/");
 .sag { display: flex; align-items: center; gap: 9px; }
 .hesap { display: flex; align-items: center; gap: 6px; font-family: var(--font-baslik); font-weight: 700; font-size: 20px; color: #fff; padding: 0 10px; }
 .sag .giris, .sag .uye { height: 48px; padding: 5px 28px; font-size: 20px; }
-.sag .uye.metin { color: #fff; padding: 5px 16px; }
+.sag .uye.metin { color: #fff; }
+.sag .uye { margin-right: -4px; }
 .sepet { position: relative; }
 .sag .sepet, .sag .hamburger { width: 48px; height: 48px; background: #fff; }
 .sag .hamburger { color: var(--turuncu); }
 .rozet { position: absolute; top: -4px; right: -4px; }
 
-/* Ana sayfa: başlık slider'ın üstüne biner (sadece geniş ekranda) */
-@media (min-width: 769px) {
-  .seffaf { position: absolute; left: 0; right: 0; background: transparent; }
+/* Kırılım noktaları gerçek siteden ölçüldü: tablet (701px ve üstü) büyük başlığı korur */
+/* Ana sayfa: başlık slider'ın üstüne biner (her ekran genişliğinde) */
+.seffaf { position: absolute; left: 0; right: 0; background: transparent; }
+/* Tablet: açılan arama kutusu başlığın %90'ını kaplar */
+@media (max-width: 1000px) {
+  .ic { position: relative; }
+  .arama-yeri:focus-within { position: absolute; top: 29px; left: 5%; right: 5%; height: 48px; margin: 0; z-index: 70; }
 }
-@media (max-width: 1024px) {
-  .ic { padding: 12px 24px; min-height: 84px; }
-}
-/* Telefon ve küçük tablet (ölçüler gerçek siteden, 375px ekranda):
-   77px yükseklik, 86×45 logo, 32px yuvarlak arama ikonu, 32px yüksekliğinde küçük butonlar.
-   Arama ikonuna dokununca kutu üst bandın tamamını kaplar. */
-@media (max-width: 768px) {
-  .baslik { position: sticky; }
-  .ic { position: relative; min-height: 77px; padding: 16px 24px; }
-  .logo :deep(img) { width: 86px !important; height: 45px !important; }
+/* Büyük telefon: arama yuvarlak bir ikona dönüşür, butonlar 36px olur */
+@media (max-width: 700px) {
+  .ic { padding: 16px 24px; }
   .arama-yeri { flex: 0 0 32px; height: 32px; margin: 0 12px 0 auto; }
-  .arama-yeri:focus-within { position: absolute; top: 15px; left: 19px; right: 18px; height: 48px; margin: 0; z-index: 70; }
-  .sag { gap: 4px; }
-  .sag .giris, .sag .uye { height: 32px; padding: 5px 6px; font-size: 16px; }
-  .sag .uye.metin { padding: 5px 6px; }
+  .sag .giris, .sag .uye { height: 36px; padding: 5px 18px; }
   /* Giriş yapmamış kullanıcıda telefonda yer yok: sepet, ürün eklenince açılan mini sepetten görülür */
   .sag .sepet.misafir { display: none; }
+}
+/* Telefon (ölçüler gerçek siteden, 375px ekranda):
+   77px yükseklik, 86×45 logo, 32px yüksekliğinde küçük butonlar */
+@media (max-width: 480px) {
+  .ic { min-height: 77px; }
+  .logo :deep(img) { width: 86px !important; height: 45px !important; }
+  .arama-yeri:focus-within { top: 15px; left: 19px; right: 18px; }
+  .sag { gap: 4px; }
+  .sag .giris, .sag .uye { height: 32px; margin: 0; padding: 5px 6px; font-size: 16px; }
   .hesap span { display: none; }
   .sag .sepet, .sag .hamburger { width: 36px; height: 36px; }
 }

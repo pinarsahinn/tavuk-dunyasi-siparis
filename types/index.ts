@@ -84,6 +84,8 @@ export interface Banner {
   title: string;
   subtitle: string;
   image: string;
+  /** Telefonda gösterilen dikey afiş */
+  mobileImage?: string;
   link: string;
   color: string;
 }

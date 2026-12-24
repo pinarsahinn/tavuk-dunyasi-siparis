@@ -190,6 +190,12 @@ Her kayıtta şunlar yazıyor: ne istendi, yapay zeka ne üretti, nasıl kontrol
 - **Yapay zekânın hatası:** Seçenekleri veri üretirken kendisi uydurmuş, öğrenciye sormamış ve README'deki "eklenen özellikler" listesine de yazmamıştı.
 - **Çıktı:** Tavuk ve köfte ürünlerinde seçenek kaldırıldı (`veri-uret.ts`); veri yeniden üretildi. Menülerdeki içecek seçimi ve makarnalardaki boy seçimi kaldı.
 - **Kontrol:** The Tavuk sayfasında seçim kutusu yok, Sepete Ekle doğrudan sepete ekliyor.
+### 26. Tablet ve telefon görünümü gerçek siteye uyduruldu — 24.12.2026
+- **Öğrencinin fark ettiği:** iPad Mini (768px) görünümünde başlık, telefonda da yazı boyutları gerçek siteden farklıydı.
+- **Yapay zekânın hatası:** Telefon başlığının sınırını 768px'e koymuştu; gerçek sitede sınır 700px, küçük telefon düzeni 480px.
+- **Çıktı:** Başlık, arama kutusu, kategori şeridi, sayfa yolu, başlık ve kart yazıları gerçek sitede ölçülen değerlere göre düzeltildi. "yeni" etiketi artık karttan taşmıyor. Telefonda ana sayfa slider'ı dikey afişleri gösteriyor (11 resim gerçek siteden alındı, `mobileImage` alanı eklendi).
+- **Kontrol:** 375, 768 ve 1300px'te ana sayfa ve kategori sayfası, ayrıca 481, 600, 900 ve 1024px'te başlık ölçüldü; yana taşma yok, tip kontrolü temiz.
+
 ---
 
 ## Benim (öğrencinin) yaptıklarım

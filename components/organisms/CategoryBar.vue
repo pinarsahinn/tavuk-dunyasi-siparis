@@ -49,23 +49,34 @@ const kaydirildi = () => { if (serit.value) ilkGorunen.value = Math.round(serit.
 </template>
 
 <style scoped>
-.kategori-seridi { background: var(--kart); padding: 26px 0 0; }
+.kategori-seridi { background: var(--kart); padding: 39px 0 0; }
 .ic { display: flex; align-items: center; gap: 8px; }
 /* Gerçek sitede şerit ekranın %85'i genişliğinde ortalı */
 /* Kategoriler %85 genişlikte; oklar bu alanın dışında (40px ok + 8px boşluk, iki yanda) */
-@media (min-width: 769px) { .ic { width: calc(85% + 96px); max-width: none; padding: 0; } }
+@media (min-width: 701px) { .ic { width: calc(85% + 96px); max-width: none; padding: 0; } }
 ul {
-  flex: 1; display: flex; list-style: none; margin: 0; padding: 0;
+  flex: 1; display: flex; list-style: none; margin: 0; padding: 0 0 27px;
   overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none;
 }
 ul::-webkit-scrollbar { display: none; }
 li { flex: 0 0 calc(100% / 6); min-width: 0; scroll-snap-align: start; }
 .ok { flex-shrink: 0; width: 40px; height: 40px; border: 0; background: none; color: var(--bordo); display: grid; place-items: center; }
 /* Şeridin altındaki noktalar (gerçek sitede gri zeminin üstünde) */
-.noktalar { display: flex; justify-content: center; gap: 0; padding: 14px 0 4px; background: var(--zemin); }
+.noktalar { display: flex; justify-content: center; gap: 0; padding: 3px 0 2px; background: var(--zemin); }
 .noktalar button { width: 20px; height: 20px; padding: 6px; border: 0; background: none; }
 .noktalar button::before { content: ""; display: block; width: 8px; height: 8px; border-radius: 50%; background: #c9c5c8; }
 .noktalar button.aktif::before { background: var(--yazi); }
-@media (max-width: 768px) { li { flex-basis: calc(100% / 4); } }
-@media (max-width: 480px) { li { flex-basis: calc(100% / 2); } .uclu li { flex-basis: calc(100% / 3); } .ok { width: 28px; } .kategori-seridi { padding-top: 16px; } }
+/* Kaç kategori görünür (gerçek siteden): bilgisayar 6, küçük bilgisayar 5, tablet 3 (ana sayfada 4), telefon 2 (ana sayfada 3) */
+@media (max-width: 1199px) { li { flex-basis: calc(100% / 5); } }
+@media (max-width: 991px) { li { flex-basis: calc(100% / 3); } .uclu li { flex-basis: calc(100% / 4); } }
+/* Tablette gerçek sitede nokta yok; gri boşluk kalır */
+@media (min-width: 481px) and (max-width: 991px) { .noktalar { visibility: hidden; } }
+@media (max-width: 480px) { li { flex-basis: calc(100% / 2); } .uclu li { flex-basis: calc(100% / 3); } }
+/* Telefonda gerçek sitede ok ve nokta yok; şerit parmakla kaydırılır */
+@media (max-width: 700px) {
+  .ok, .noktalar { display: none; }
+  .ic { width: 93%; padding: 0; }
+  .uclu { padding-top: 16px; }
+  .uclu ul { padding-bottom: 2px; }
+}
 </style>

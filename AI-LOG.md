@@ -196,6 +196,12 @@ Her kayıtta şunlar yazıyor: ne istendi, yapay zeka ne üretti, nasıl kontrol
 - **Çıktı:** Başlık, arama kutusu, kategori şeridi, sayfa yolu, başlık ve kart yazıları gerçek sitede ölçülen değerlere göre düzeltildi. "yeni" etiketi artık karttan taşmıyor. Telefonda ana sayfa slider'ı dikey afişleri gösteriyor (11 resim gerçek siteden alındı, `mobileImage` alanı eklendi).
 - **Kontrol:** 375, 768 ve 1300px'te ana sayfa ve kategori sayfası, ayrıca 481, 600, 900 ve 1024px'te başlık ölçüldü; yana taşma yok, tip kontrolü temiz.
 
+### 27. Ürün sayfası ve geniş ekran başlığı — 24.12.2026
+- **Öğrencinin fark ettiği:** The Tavuk ürün sayfası gerçek siteyle aynı değildi; başlık da daha önce birkaç kez "aynı değil" diye bildirilmişti.
+- **Yapay zekânın hatası:** Başlığı yalnızca 1300px genişlikte ölçmüştü. Gerçek sitede 1301px'ten sonra başlık 138px, logo 182×96 oluyor.
+- **Çıktı:** Geniş ekran başlığı düzeltildi. Ürün sayfası gerçek yerleşimle yeniden yazıldı: çerçeveli resim, sağda ad, fiyat ve "Siparişe 1 Adet ekle" butonu, altta sekmeler. Gereksinimdeki yorumlar, puan, favori ve benzer ürünler korundu. Telefonda satın alma çubuğu ekranın altında sabit.
+- **Kontrol:** 1470, 768 ve 375px'te ölçüldü; adet değişince tutar değişiyor, sepete ekleme çalışıyor, konsolda hata yok, tip kontrolü temiz.
+
 ---
 
 ## Benim (öğrencinin) yaptıklarım

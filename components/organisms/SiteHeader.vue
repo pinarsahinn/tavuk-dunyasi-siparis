@@ -63,6 +63,13 @@ const anaSayfa = computed(() => route.path === "/");
 .sag .hamburger { color: var(--turuncu); }
 .rozet { position: absolute; top: -4px; right: -4px; }
 
+/* Geniş ekran (1301px ve üstü): gerçek sitede başlık 138px, logo 182×96, buton yazıları 22px */
+@media (min-width: 1301px) {
+  .ic { min-height: 128px; }
+  .logo :deep(img) { width: 182px !important; height: 96px !important; }
+  .sag .giris, .sag .uye { font-size: 22px; padding: 5px 27px; }
+}
+
 /* Kırılım noktaları gerçek siteden ölçüldü: tablet (701px ve üstü) büyük başlığı korur */
 /* Ana sayfa: başlık slider'ın üstüne biner (her ekran genişliğinde) */
 .seffaf { position: absolute; left: 0; right: 0; background: transparent; }

@@ -21,5 +21,6 @@ const props = withDefaults(defineProps<{ kategori: Category; aktif?: boolean }>(
 img { width: 174px; max-width: 100%; height: 70px; object-fit: contain; }
 /* Bizim yazı tipimiz gerçek sitedekinden geniş; aynı genişlikte görünsün diye punto 2px küçük */
 .ad { font-family: var(--font-baslik); font-weight: 700; font-size: 18px; line-height: 26px; color: var(--yazi); white-space: nowrap; }
+@media (min-width: 1301px) { .ad { font-size: 20px; line-height: 28px; } }
 @media (max-width: 700px) { img { width: 120px; } .ad { font-size: 16px; } }
 </style>

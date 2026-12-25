@@ -217,6 +217,7 @@ Her kayıtta şunlar yazıyor: ne istendi, yapay zeka ne üretti, nasıl kontrol
 - **İstek:** Öğrenci teslim maddelerinin README'ye ve rapora yazılmasını istedi, `npm install` sorun çıkarır mı diye sordu.
 - **Çıktı:** README'ye "Teslim listesi" bölümü eklendi. Gereken Node sürümü "20" yerine "20.19 ve üstü" olarak düzeltildi.
 - **Kontrol:** Proje Node 20, 22 ve 24 ile ayrı ayrı boş klasörlere kuruldu; derleme, testler ve site üçünde de çalıştı. Windows'ta denenmedi.
+- **Ek istek:** Öğrenci Mac kullandığının ve Windows'ta nasıl açılacağının yazılmasını istedi. README'ye "Mac ve Windows" bölümü, rapora çalışma ortamı eklendi.
 
 ---
 

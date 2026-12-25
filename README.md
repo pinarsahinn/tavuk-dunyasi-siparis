@@ -52,6 +52,24 @@ npm run dev
 
 Başka ayar gerekmez. `.env` dosyası yoksa site **demo modunda** açılır.
 
+### Mac ve Windows
+
+Proje **macOS** üzerinde geliştirildi ve denendi. Paket yöneticisi **npm**'dir, Node.js ile birlikte gelir. Komutlar iki sistemde de aynıdır:
+
+| Adım | Mac | Windows |
+|---|---|---|
+| Node.js kur | [nodejs.org](https://nodejs.org) (LTS sürümü) | [nodejs.org](https://nodejs.org) (LTS sürümü) |
+| Terminali aç | Terminal veya VS Code terminali | Komut İstemi (cmd) veya VS Code terminali |
+| Proje klasörüne gir | `cd tavuk-dunyasi-siparis` | `cd tavuk-dunyasi-siparis` |
+| Paketleri kur | `npm install` | `npm install` |
+| API (1. terminal) | `npm run api` | `npm run api` |
+| Site (2. terminal) | `npm run dev` | `npm run dev` |
+| Durdur | `Ctrl + C` | `Ctrl + C` |
+
+- Proje Windows bilgisayarda çalıştırılarak denenmedi.
+- Windows PowerShell "betik çalıştırma devre dışı" hatası verirse aynı komutlar Komut İstemi'nde (cmd) yazılır.
+- `node_modules` klasörü bir bilgisayardan diğerine kopyalanmaz, her bilgisayarda `npm install` yapılır.
+
 ### Denemek için
 
 1. **Üye Ol** sayfasından bir hesap aç. Demo modunda hesap yalnızca o tarayıcıda geçerlidir.

@@ -1,82 +1,127 @@
 # Tavuk Dünyası Online Sipariş — Ön Yüz Klonu
 
-Web Programlama dersi dönem projesi. Nuxt 3 + Vue 3 (`<script setup lang="ts">`) + TypeScript (strict) + Pinia + Express + Firebase.
+Tavuk Dünyası'nın online sipariş sitesinin ([onlinesiparis.tavukdunyasi.com](https://onlinesiparis.tavukdunyasi.com)) ön yüzünün, Web Programlama dersi dönem projesi olarak yeniden yazılmış hali. Ürün aramadan sipariş onayına kadar bütün akış çalışır; ödeme ve teslimat simülasyondur.
 
-**GitHub:** https://github.com/pinarsahinn/tavuk-dunyasi-siparis
+**Hazırlayan:** Pınar Şahin<br>
+**GitHub:** https://github.com/pinarsahinn/tavuk-dunyasi-siparis<br>
+**Teknolojiler:** Nuxt 3 · Vue 3 · TypeScript (strict) · Pinia · Express · Firebase · Atomic Design
 
-> **Eğitim projesidir.** Gerçek sipariş alınmaz, ödeme yapılmaz. **Görseller:** Ders hocası sınıf grubunda "web sitesindeki resimleri veya benzerlerini almalısınız" dediği için ürün fotoğrafları, 11 slider resmi ve bunların telefon için dikey halleri, kategori şeridindeki tabak resimleri başlıktaki beyaz "Şeften İste" logosu, sekmedeki küçük simge (favicon) ve footer resimleri (En Sevilen, telefon, sosyal medya ikonları) gerçek Tavuk Dünyası Online Sipariş sitesinden alınmıştır. Bu resimlerin hakları Tavuk Dünyası'na aittir ve burada yalnızca eğitim amacıyla kullanılmıştır. Ürün adları da gerçek sitedeki adlardır. Açık zeminde kullanılan bordo logo, marka logoları, ürün açıklamaları, fiyatlar ve kaloriler bize aittir. Sayfa düzeni (bordo başlık, ana sayfada slider'ın üstüne binen başlık, kenardan kenara slider, kategori şeridi) gerçek siteye bakılarak yeniden yazılmıştır. Resimler bir kez indirilip `public/img/` klasörüne konmuştur. Site çalışırken hedef siteye hiçbir istek atılmaz; bütün veri kendi Express API'mizden gelir.
+![Ana sayfa](docs/ekran/ana-sayfa.jpg)
 
----
+> **Bu bir eğitim projesidir.** Gerçek sipariş alınmaz, ödeme yapılmaz. Tavuk Dünyası ile resmî bir bağı yoktur. Kullanılan görsellerin kaynağı [8. bölümde](#8-görseller-ve-telif) açıklanmıştır.
 
-## 1. Seçilen site ve neden
+## İçindekiler
 
-**Site:** Tavuk Dünyası Online Sipariş (onlinesiparis.tavukdunyasi.com)
-
-**Neden:**
-- Gerçek bir e-ticaret akışı var: kategori → ürün → varyant seçimi (menüde içecek, makarnada boy) → sepet → adres → teslimat → ödeme → sipariş takibi.
-- Daha önce tavukdunyasi.com kurumsal sitesinin kopyasını yapmıştım. Bu proje, aynı markanın sipariş tarafını gereksinimlere uygun mimariyle sıfırdan kuruyor.
-- Tasarım dili (bordo `#96004B`, turuncu fiyat `#FF3C00`, yuvarlak "hap" butonlar, yatay kategori şeridi) incelendi ve kendi CSS'imizle yeniden yazıldı.
-
-**Gerçek sitede olmayan, bizim eklediğimiz özellikler** (gereksinimlerde istendiği için, sitenin görsel diline uygun şekilde):
-- Favoriler (kalp ikonu, Hesabım > Favorilerim)
-- Ürün yorumları ve puanlama (Firestore `reviews`)
-- Sıralama, marka ve fiyat filtresi, sayfalama
-- Marka sayfası (`/marka/[slug]`)
-- Hızlı önizleme penceresi
-- Menü paneli (hamburger buton): gerçek sitede bu buton sadece "Dil Seçimi" kutusu açıyor; gereksinimlerde "mobil menü" istendiği için biz kategori ve sayfa linklerini içeren bir panel yaptık
+1. [Hızlı başlangıç](#1-hızlı-başlangıç)
+2. [Seçilen site ve neden](#2-seçilen-site-ve-neden)
+3. [Ekran görüntüleri](#3-ekran-görüntüleri)
+4. [Klasör yapısı](#4-klasör-yapısı)
+5. [Sayfalar ve render modları](#5-sayfalar-ve-render-modları)
+6. [Veri katmanı](#6-veri-katmanı)
+7. [Gereksinim tablosu](#7-gereksinim-tablosu)
+8. [Görseller ve telif](#8-görseller-ve-telif)
+9. [Yapay zekâ kullanımı](#9-yapay-zekâ-kullanımı)
+10. [Bilinen eksikler](#10-bilinen-eksikler)
 
 ---
 
-## 2. Kurulum ve çalıştırma
+## 1. Hızlı başlangıç
 
-Gerekenler: **Node.js 20+** ve npm.
+**Gerekenler:** Node.js 20 veya üstü, npm.
+
+**1. Paketleri kur:**
 
 ```bash
 npm install
 ```
 
-İki terminal açın:
+**2. Birinci terminalde API'yi başlat** (http://localhost:3001/api):
 
 ```bash
-# 1. terminal: Express API (http://localhost:3001/api)
 npm run api
 ```
 
+**3. İkinci terminalde siteyi başlat** (http://localhost:3000):
+
 ```bash
-# 2. terminal: Nuxt sitesi (http://localhost:3000)
 npm run dev
 ```
 
-### Firebase (isteğe bağlı)
-
-`.env` dosyası **yoksa site demo modunda çalışır**. Üyelik, sepet, favori, adres, sipariş ve yorumlar tarayıcının localStorage'ında tutulur. Demo modunda şifreler düz metin olarak değil, SHA-256 özeti olarak saklanır.
-
-Firebase'e bağlamak için:
-1. `.env.example` dosyasını `.env` adıyla kopyalayın.
-2. Firebase konsolunda bir web uygulaması oluşturup `NUXT_PUBLIC_FIREBASE_*` değerlerini doldurun.
-3. Authentication'da **E-posta/Şifre** girişini açın.
-4. Firestore'u oluşturup `firestore.rules` dosyasındaki kuralları yayınlayın.
-
-`.env` git'e eklenmez. Gizli anahtar repoda ya da yapay zeka ajanının bağlamında yoktur.
-
-### Derleme
-
-```bash
-npm run build      # SSR sunucu derlemesi (.output/)
-npm run generate   # Statik çıktı (.output/public)
-npm run typecheck  # vue-tsc ile tip kontrolü
-```
-
-> `npm run generate` sırasında **API açık olmalı** (`npm run api`). Generate, SSR sayfaları gezerek HTML üretir ve ürün verisini API'den çeker.
+Başka ayar gerekmez. `.env` dosyası yoksa site **demo modunda** açılır.
 
 ### Denemek için
 
-- Kendi hesabınızı **Üye Ol** sayfasından oluşturun. Demo modunda hesap yalnızca o tarayıcıda geçerlidir.
-- Ödeme adımında test kart numarası **4111 1111 1111 1111** kullanılabilir. Son kullanma ileri bir tarih olmalı, CVV herhangi 3 hane olabilir. Kart bilgileri hiçbir yere gönderilmez ve kaydedilmez.
+1. **Üye Ol** sayfasından bir hesap aç. Demo modunda hesap yalnızca o tarayıcıda geçerlidir.
+2. Bir ürünü sepete ekle, adres gir ve teslimat adımını geç.
+3. Ödemede test kartını kullan:
+
+| Alan | Değer |
+|---|---|
+| Kart numarası | `4111 1111 1111 1111` |
+| Son kullanma | İleri bir tarih, ör. `12/28` |
+| CVV | Herhangi 3 rakam |
+
+Kart bilgileri hiçbir yere gönderilmez ve kaydedilmez.
+
+### Firebase'e bağlamak (isteğe bağlı)
+
+1. `.env.example` dosyasını `.env` adıyla kopyala.
+2. Firebase konsolunda bir web uygulaması oluştur, `NUXT_PUBLIC_FIREBASE_*` değerlerini doldur.
+3. Authentication bölümünde **E-posta/Şifre** girişini aç.
+4. Firestore'u oluştur, `firestore.rules` dosyasındaki kuralları yayınla.
+
+`.env` git'e eklenmez.
+
+### Diğer komutlar
+
+| Komut | Ne yapar |
+|---|---|
+| `npm run build` | SSR sunucu derlemesi (`.output/`) |
+| `npm run generate` | Statik çıktı (`.output/public`). Ürünleri API'den çektiği için **API açık olmalı** |
+| `npm run typecheck` | TypeScript tip kontrolü |
 
 ---
 
-## 3. Klasör yapısı
+## 2. Seçilen site ve neden
+
+**Site:** Tavuk Dünyası Online Sipariş
+
+- Gerçek bir e-ticaret akışı var: kategori → ürün → seçenek (menüde içecek, makarnada boy) → sepet → adres → teslimat → ödeme → sipariş.
+- Daha önce markanın kurumsal sitesinin (tavukdunyasi.com) kopyasını yapmıştım. Bu projede sipariş tarafı, gereksinimlere uygun bir mimariyle sıfırdan kuruldu.
+- Belirgin bir tasarım dili var: bordo `#96004B`, turuncu fiyat `#FF3C00`, yuvarlak butonlar, yatay kategori şeridi.
+
+### Gerçek sitede olmayan, eklenen özellikler
+
+Ders gereksinimlerinde istendiği için, sitenin görünümüne uygun şekilde eklendi:
+
+| Özellik | Nerede |
+|---|---|
+| Favoriler | Kalp düğmesi, Hesabım > Favorilerim |
+| Yorum ve puan | Ürün sayfasında "Değerlendirmeler" sekmesi |
+| Filtre, sıralama, sayfalama | Kategori sayfasında "Filtrele / Sırala" çekmecesi |
+| Marka sayfası | `/marka/[slug]` |
+| Hızlı önizleme | Ürün kartında fare üstüne gelince çıkan düğme |
+| Menü paneli | Menü düğmesi. Gerçek sitede bu düğme yalnızca dil seçimini açıyor |
+
+---
+
+## 3. Ekran görüntüleri
+
+**Kategori sayfası**
+
+![Kategori sayfası](docs/ekran/kategori.jpg)
+
+**Ürün detay sayfası**
+
+![Ürün detay sayfası](docs/ekran/urun-detay.jpg)
+
+**Telefon görünümü:** ana sayfa, kategori ve ürün detay
+
+![Telefon görünümü](docs/ekran/telefon.jpg)
+
+---
+
+## 4. Klasör yapısı
 
 ```
 tavuk-dunyasi-siparis/
@@ -101,24 +146,32 @@ tavuk-dunyasi-siparis/
 │   ├── data/*.json         # 100 ürün, 10 kategori, 8 marka, kampanya, banner, şube
 │   └── scripts/            # veri-uret.ts, gorsel-uret.ts
 ├── public/img/             # Ürün, slider, kategori resimleri ve beyaz logo (gerçek siteden) + kendi SVG logolarımız
+├── docs/ekran/             # README'deki ekran görüntüleri
 ├── firestore.rules         # Firestore güvenlik kuralları
 ├── .env.example
 ├── AGENTS.md               # Yapay zeka ajanı için proje kuralları
 └── AI-LOG.md               # Yapay zeka kullanım kaydı
 ```
 
-**Atomic Design kuralları:**
-- Atomlar başka bileşen kullanmaz.
-- Moleküller store'a dokunmaz, sadece prop/emit ile çalışır.
-- Organizmalar store ve composable kullanabilir.
-- Layout'lar veri çekmez.
-- Sayfalar veriyi çeker ve parçaları birleştirir.
+### Atomic Design kuralları
+
+| Katman | Kural |
+|---|---|
+| Atom | Başka bileşen kullanmaz, store'a ve API'ye dokunmaz |
+| Molekül | Atomları birleştirir, yalnızca prop ve emit ile çalışır |
+| Organizma | Gerekirse store ve composable kullanır |
+| Layout | Sayfanın iskeletidir, veri çekmez |
+| Sayfa | Veriyi çeker, parçaları birleştirir |
 
 ---
 
-## 4. Sayfalar ve render modları
+## 5. Sayfalar ve render modları
 
 Render modları `nuxt.config.ts` içindeki `routeRules` ile belirlenir.
+
+- **SSR:** Sayfa her istekte sunucuda hazırlanır. İçeriği değişen ve arama motorunda görünmesi gereken sayfalar için.
+- **SSG:** Sayfa derleme sırasında bir kez HTML'e çevrilir. İçeriği sabit sayfalar için.
+- **CSR:** Sayfa tarayıcıda oluşur. Kişiye özel sayfalar için.
 
 | Sayfa | Adres | Render | Neden |
 |---|---|---|---|
@@ -142,40 +195,32 @@ Render modları `nuxt.config.ts` içindeki `routeRules` ile belirlenir.
 | Hesabım (profil, siparişler, sipariş detayı, adresler, favoriler, yorumlar) | `/hesabim/*` | **CSR** | Giriş gerekli |
 | 404 / Hata | herhangi | `error.vue` | |
 
-Toplam: **8 SSR**, **6 SSG**, **CSR** tüm kişisel sayfalar (en az 2 istenmişti).
+**Dinamik ve iç içe rotalar**
+- Dinamik: `/kategori/[slug]`, `/urun/[slug]`, `/marka/[slug]`, `/kampanyalar/[slug]`, `/siparis-onay/[id]`
+- İç içe ve dinamik: `/hesabim/siparislerim/[id]`
+- `pages/hesabim.vue` üst sayfadır; altındaki 6 sayfa `<NuxtPage />` ile onun içinde açılır.
 
-**Dinamik / iç içe rotalar:**
-- `/kategori/[slug]`, `/urun/[slug]`, `/marka/[slug]`, `/kampanyalar/[slug]`, `/siparis-onay/[id]`
-- `/hesabim/siparislerim/[id]` (iç içe + dinamik)
-- `pages/hesabim.vue` üst sayfa, altındaki 6 sayfa `<NuxtPage />` ile içine yerleşir.
+**Route middleware**
+- `auth`: giriş yapmayanı üye girişine yönlendirir
+- `guest`: giriş yapmış kullanıcıyı giriş ve kayıt sayfalarından uzak tutar
+- `cart-not-empty`: sepet boşken ödemeye geçirmez
 
-**Açılır pencereler / çekmeceler:**
-- Mini sepet çekmecesi, mobil menü, filtre paneli (mobil)
-- Adres penceresi, giriş penceresi, hızlı önizleme
-- Bildirim (toast)
+**Pencereler ve çekmeceler:** mini sepet, mobil menü, filtre paneli, adres penceresi, giriş penceresi, hızlı önizleme, bildirim (toast)
 
 ---
 
-## 5. Gereksinim tablosu
+## 6. Veri katmanı
 
-| Gereksinim | En az | Projede |
-|---|---|---|
-| Sayfa | 15 | 29 sayfa dosyası |
-| Layout | 4 | 4 (default, auth, checkout, account) |
-| Atom / Molekül / Organizma | 15 / 12 / 8 | 18 / 23 / 20 |
-| Pinia store | 5 | 7 |
-| Composable | 6 | 9 |
-| Middleware | 3 | 3 |
-| Dinamik / iç içe rota | 4 | 7 |
-| Express endpoint | 12 (2'si filtre/sıralama/sayfalama) | 16 (`/products`, `/categories/:slug/products`, `/search`) |
-| Firebase koleksiyonu | 4 | 6: users, carts, favorites, addresses, orders, reviews |
-| SSR / SSG / CSR | 6 / 4 / 2 | 8 / 6 / 15+ |
-| TypeScript tipi | 12 | 24 (`types/index.ts`) |
-| Responsive kırılma noktası | 3 | 1024px, 768px, 640px |
-| Doğrulamalı form | 4 | 7: giriş, kayıt, adres, ödeme (+ profil, iletişim, yorum) |
-| Ürün / kategori / marka | 100 / 10 / 8 | 100 / 10 / 8 |
+Site iki ayrı veri kaynağı kullanır:
+
+| Kaynak | Hangi veri |
+|---|---|
+| **Express API** (`server-api/`) | Herkese açık katalog: ürün, kategori, marka, kampanya, banner, şube |
+| **Firebase** (Authentication + Firestore) | Kişiye özel veri: profil, sepet, favori, adres, sipariş, yorum |
 
 ### Express API
+
+Veriler `server-api/data/*.json` dosyalarından okunur. Hazır araç (json-server) kullanılmadı.
 
 | Endpoint | Açıklama |
 |---|---|
@@ -196,17 +241,79 @@ Toplam: **8 SSR**, **6 SSG**, **CSR** tüm kişisel sayfalar (en az 2 istenmişt
 | `GET /api/stores?city=` | Şubeler |
 | `GET /api/stores/:slug` | Şube |
 
-Hatalar tek biçimde döner: `{ "success": false, "error": { "code": "NOT_FOUND", "message": "..." } }`.
+Hatalar tek biçimde döner:
+
+```json
+{ "success": false, "error": { "code": "NOT_FOUND", "message": "..." } }
+```
+
+### Firebase
+
+| Koleksiyon | İçerik | Kim erişir |
+|---|---|---|
+| `users`, `carts`, `favorites`, `addresses` | Profil, sepet, favori, adres | Yalnızca sahibi |
+| `orders` | Siparişler | Yalnızca sahibi; oluşturulduktan sonra değiştirilemez |
+| `reviews` | Yorumlar | Herkes okur, yalnızca sahibi yazar ve siler |
+
+Kurallar `firestore.rules` dosyasındadır.
+
+**Demo modu:** Firebase ayarı yoksa aynı veriler tarayıcının localStorage'ında tutulur. Şifreler düz metin değil, SHA-256 özeti olarak saklanır.
 
 ---
 
-## 6. Bilinen eksikler
+## 7. Gereksinim tablosu
 
-- **Firebase henüz bağlı değilse** site demo modunda çalışır; veriler sadece o tarayıcıda kalır. Firebase bilgileri `.env` ile girilince aynı kod Firestore'a yazar.
-- Demo modunda "Şifremi unuttum" e-posta göndermez; sadece başarı ekranı gösterir. Gerçek e-posta Firebase bağlıyken gider.
-- Sipariş durumu "Alındı" olarak kalır; hazırlanıyor/yolda adımlarını ilerletecek bir yönetim paneli yok.
-- Gerçek ödeme yok; kart formu yalnızca doğrulama içindir.
-- Gerçek sitede 86 ürün var, gereksinim en az 100 ürün istiyor. Aradaki 14 ürün bizim eklediğimiz "… Menü" ürünleridir (ör. "Peynirlim Menü" = Peynirlim tabağı + içecek) ve o yemeğin fotoğrafını kullanır. Gerçek sitede filtre, sıralama, favori ve hızlı bakış yok; hoca belgede istediği için var ama göze batmasın diye kategori sayfasında "Filtrele / Sırala" butonunun açtığı çekmecede ve ürün kartında fare üstüne gelince çıkan düğmelerde duruyor. Sitenin özel yazı tipi (Baton) lisanslı olduğu için kopyalanmadı; yerine benzer, dar ve kalın bir sistem yazı tipi (Avenir Next Condensed / Arial Narrow) kullanılır.
-- `npm run generate` için API'nin çalışıyor olması gerekir.
-- Favoriler sayfası en fazla 48 ürünü listeler (API sayfa sınırı).
-- İletişim formu bir yere gönderilmez.
+| Gereksinim | En az | Projede |
+|---|---|---|
+| Sayfa | 15 | 29 |
+| Layout | 4 | 4 (default, auth, checkout, account) |
+| Atom / Molekül / Organizma | 15 / 12 / 8 | 18 / 23 / 20 |
+| Pinia store | 5 | 7 |
+| Composable | 6 | 9 |
+| Route middleware | 3 | 3 |
+| Dinamik / iç içe rota | 4 | 7 |
+| Express ucu | 12 | 16 (3'ü filtre, sıralama ve sayfalama destekler) |
+| Firebase koleksiyonu | 4 | 6 |
+| SSR / SSG / CSR | 6 / 4 / 2 | 8 / 6 / 15 |
+| TypeScript tipi | 12 | 26 (`types/index.ts`) |
+| Responsive kırılım | 3 | Telefon (480px altı), tablet (481–1300px), geniş ekran (1301px üstü) |
+| Doğrulamalı form | 4 | 8 (giriş, kayıt, şifre sıfırlama, adres, ödeme, profil, iletişim, yorum) |
+| Ürün / kategori / marka | 100 / 10 / 8 | 100 / 10 / 8 |
+
+---
+
+## 8. Görseller ve telif
+
+Ders hocası sınıf grubunda "web sitesindeki resimleri veya benzerlerini almalısınız" dediği için sitenin kendi görselleri kullanıldı.
+
+| Gerçek siteden alınan | Bu proje için hazırlanan |
+|---|---|
+| Ürün fotoğrafları | Bordo logo (açık zeminde kullanılan) |
+| 11 slider resmi ve telefon için dikey halleri | Marka logoları |
+| Kategori şeridindeki tabak resimleri | Ürün açıklamaları |
+| Başlıktaki beyaz "Şeften İste" logosu ve favicon | Fiyatlar ve kaloriler (örnek değerler) |
+| Footer resimleri | Bütün kod ve CSS |
+| Ürün adları | |
+
+- Alınan görsellerin hakları **Tavuk Dünyası'na aittir** ve yalnızca eğitim amacıyla kullanılmıştır.
+- Görseller bir kez indirilip `public/img/` klasörüne kondu. Site çalışırken hedef siteye hiçbir istek atılmaz.
+- Sitenin yazı tipi (Baton) lisanslı olduğu için kopyalanmadı. Yerine benzer bir sistem yazı tipi (Avenir Next Condensed / Arial Narrow) kullanıldı.
+
+---
+
+## 9. Yapay zekâ kullanımı
+
+Projede kodlama ajanı olarak **Claude Code** kullanıldı ve kodun büyük kısmını o yazdı.
+
+- [AGENTS.md](AGENTS.md): ajanın uyduğu kurallar
+- [AI-LOG.md](AI-LOG.md): neyin istendiği, ne üretildiği, hangi hataların bulunup düzeltildiği ve benim yaptıklarım
+
+---
+
+## 10. Bilinen eksikler
+
+- **Ürün sayısı:** Gerçek sitede 86 ürün var, gereksinim 100 istiyor. Aradaki 14 ürün, bizim eklediğimiz "… Menü" ürünleridir (ör. "Peynirlim Menü") ve o yemeğin fotoğrafını kullanır.
+- **Sipariş durumu** "Alındı" olarak kalır. Hazırlanıyor ve yolda adımlarını ilerletecek bir yönetim paneli yok.
+- **Şifremi unuttum**, demo modunda e-posta göndermez, yalnızca başarı ekranını gösterir. Firebase bağlıyken gerçek e-posta gider.
+- **İletişim formu** doğrulanır ama bir yere gönderilmez.
+- **Favoriler sayfası** en fazla 48 ürün listeler (API'nin sayfa sınırı).

@@ -206,7 +206,7 @@ Her kayıtta şunlar yazıyor: ne istendi, yapay zeka ne üretti, nasıl kontrol
 
 ## Benim (öğrencinin) yaptıklarım
 
-> Bu bölüm, yapay zekânın bana sorduğu sorulara verdiğim cevaplardan yazıldı. Cümleler benim söylediklerimdir; yalnızca yazım hataları düzeltildi.
+> Bu bölüm, yapay zekânın sorularına verdiğim cevaplardan ve çalışırken ona yazdığım mesajlardan derlendi. Fikirler ve tespitler benimdir; yazıya yapay zekâ döktü.
 
 ### Kendi yaptıklarım
 - Projeyi başlattım: hedef siteyi ve sitenin "online sipariş" kısmını yapmayı ben seçtim.
@@ -214,14 +214,21 @@ Her kayıtta şunlar yazıyor: ne istendi, yapay zeka ne üretti, nasıl kontrol
 - Son kullanıcı testi yaptım: siteye üye oldum, siteyi gezip denedim.
 - Firebase projesini konsolda kendim açtım, giriş yöntemini açtım ve güvenlik kurallarını yayınladım.
 - GitHub'ı daha iyi öğrendim. Projeyi GitHub Desktop ile GitHub'a yükledim ve hocayı depoya ekledim. (Commit'leri yapay zekâ attı.)
+- Demo videosunu kendim çektim ve anlattım. Konuşma metninin taslağını yapay zekâ hazırladı.
 
 ### Beğenmeyip değiştirttiğim şeyler
 - Görseller yanlıştı, gerçek sitedeki orijinal görseller kullanılmamıştı. Gerçek fotoğrafların kullanılmasını istedim.
 - Gerçek sitedeki slider ve header yapısı yanlış yapılmıştı. Gerçek siteyle ekran görüntülerini yan yana koyup benzetilmesini istedim.
 - Butonlar yanlıştı, CSS özellikleri (renk, boyut, yazı tipi) farklı gelmişti.
 - Favicon ve footer da gerçek siteden farklıydı; bunları da fark ettim.
+- Kategori sayfasındaki ürün kartlarının boyutları ve açılan arama kutusu gerçek siteyle aynı değildi; düzelttirdim.
+- "yeni" etiketi, yeni olmayan ürünlerde de çıkıyordu. Yapay zekâ etiketleri rastgele dağıtmıştı; bunu ben yakaladım.
+- Tavuk ürünlerinde "Pilav ile" diye bir seçenek vardı, gerçek sitede böyle bir şey yok. Yapay zekâ uydurmuştu; kaldırttım.
+- Site tablette ve telefonda gerçek siteden farklı görünüyordu, yazı boyutları da tutmuyordu. Ekran görüntüleriyle gösterip düzelttirdim.
+- Ürün detay sayfası gerçek siteyle aynı değildi; gerçek yerleşime göre yeniden yapıldı.
 
 ### Yapay zekâ hakkında gözlemlerim
 - Yönlendirmeme rağmen mimariyi yanlış yapabiliyor. Dikkatsiz davranıp dokümandaki (hocanın gereksinim belgesindeki) bilgileri yeterince dikkat etmeden uygulayabiliyor. Örneğin video senaryosunda belgede istenen "gerçek siteyle yan yana karşılaştırma" ilk başta yoktu.
 - Verdiğim isteme (prompt) her zaman tam uymuyor.
+- Aynı hatayı tekrar edebiliyor. Header için birkaç kez "aynı değil" demem gerekti, çünkü her seferinde tek bir ekran genişliğinde ölçüp bitti sanmıştı.
 - Başka ödevlerde de karşılaştım: mantıksız bir durumu sorduğumda, daha önce mantıklı bulduğu şey için "evet, haklısın" diyerek kendisiyle çelişebiliyor. Bu yüzden söylediklerini kontrol etmem gerektiğini öğrendim.

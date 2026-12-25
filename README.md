@@ -2,6 +2,8 @@
 
 Web Programlama dersi dönem projesi. Nuxt 3 + Vue 3 (`<script setup lang="ts">`) + TypeScript (strict) + Pinia + Express + Firebase.
 
+**GitHub:** https://github.com/pinarsahinn/tavuk-dunyasi-siparis
+
 > **Eğitim projesidir.** Gerçek sipariş alınmaz, ödeme yapılmaz. **Görseller:** Ders hocası sınıf grubunda "web sitesindeki resimleri veya benzerlerini almalısınız" dediği için ürün fotoğrafları, 11 slider resmi ve bunların telefon için dikey halleri, kategori şeridindeki tabak resimleri başlıktaki beyaz "Şeften İste" logosu, sekmedeki küçük simge (favicon) ve footer resimleri (En Sevilen, telefon, sosyal medya ikonları) gerçek Tavuk Dünyası Online Sipariş sitesinden alınmıştır. Bu resimlerin hakları Tavuk Dünyası'na aittir ve burada yalnızca eğitim amacıyla kullanılmıştır. Ürün adları da gerçek sitedeki adlardır. Açık zeminde kullanılan bordo logo, marka logoları, ürün açıklamaları, fiyatlar ve kaloriler bize aittir. Sayfa düzeni (bordo başlık, ana sayfada slider'ın üstüne binen başlık, kenardan kenara slider, kategori şeridi) gerçek siteye bakılarak yeniden yazılmıştır. Resimler bir kez indirilip `public/img/` klasörüne konmuştur. Site çalışırken hedef siteye hiçbir istek atılmaz; bütün veri kendi Express API'mizden gelir.
 
 ---

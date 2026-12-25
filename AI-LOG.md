@@ -202,6 +202,17 @@ Her kayıtta şunlar yazıyor: ne istendi, yapay zeka ne üretti, nasıl kontrol
 - **Çıktı:** Geniş ekran başlığı düzeltildi. Ürün sayfası gerçek yerleşimle yeniden yazıldı: çerçeveli resim, sağda ad, fiyat ve "Siparişe 1 Adet ekle" butonu, altta sekmeler. Gereksinimdeki yorumlar, puan, favori ve benzer ürünler korundu. Telefonda satın alma çubuğu ekranın altında sabit.
 - **Kontrol:** 1470, 768 ve 375px'te ölçüldü; adet değişince tutar değişiyor, sepete ekleme çalışıyor, konsolda hata yok, tip kontrolü temiz.
 
+### 28. Karanlık tema ve birim testleri — 25.12.2026
+- **İstek:** Öğrenci değerlendirme tablosundaki bonusları görüp karanlık temanın neden olmadığını sordu; karanlık tema ve testlerin eklenmesini istedi.
+- **Çıktı:**
+  - Menü paneline "Karanlık tema" anahtarı eklendi. Seçim `stores/ui.ts` içinde tutuluyor ve tarayıcıda saklanıyor. Bileşenlerdeki sabit renkler `main.css` değişkenlerine taşındı.
+  - Vitest ile 21 test yazıldı: form kuralları, sepet hesapları, API (sayfalama, sıralama, filtre, arama, 404).
+- **Yapay zekânın hataları:**
+  - İlk kurduğu Vitest sürümü projenin Vite sürümüyle uyumlu değildi ve kilit dosyasındaki başka paketleri değiştirdi. Geri alınıp uyumlu sürüm kuruldu.
+  - Bir testte API'nin hata kodunu yanlış tahmin etti (`NOT_FOUND` yerine `PRODUCT_NOT_FOUND`); test düzeltildi.
+  - Karanlık temada bordo logonun içindeki çizim kayboluyordu; logo açık renkli bir kutuya alındı.
+- **Kontrol:** 21 test ve tip kontrolü geçti. Karanlık temada sayfalar gezilip yazı ile zemin arasındaki kontrast ölçüldü. Açık temanın renklerinin değişmediği eski kodla karşılaştırılarak doğrulandı.
+
 ---
 
 ## Benim (öğrencinin) yaptıklarım

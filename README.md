@@ -79,6 +79,7 @@ Kart bilgileri hiçbir yere gönderilmez ve kaydedilmez.
 | `npm run build` | SSR sunucu derlemesi (`.output/`) |
 | `npm run generate` | Statik çıktı (`.output/public`). Ürünleri API'den çektiği için **API açık olmalı** |
 | `npm run typecheck` | TypeScript tip kontrolü |
+| `npm test` | Birim testleri (Vitest) |
 
 ---
 
@@ -102,6 +103,7 @@ Ders gereksinimlerinde istendiği için, sitenin görünümüne uygun şekilde e
 | Marka sayfası | `/marka/[slug]` |
 | Hızlı önizleme | Ürün kartında fare üstüne gelince çıkan düğme |
 | Menü paneli | Menü düğmesi. Gerçek sitede bu düğme yalnızca dil seçimini açıyor |
+| Karanlık tema | Menü panelindeki "Karanlık tema" anahtarı |
 
 ---
 
@@ -118,6 +120,10 @@ Ders gereksinimlerinde istendiği için, sitenin görünümüne uygun şekilde e
 **Telefon görünümü:** ana sayfa, kategori ve ürün detay
 
 ![Telefon görünümü](docs/ekran/telefon.jpg)
+
+**Karanlık tema**
+
+![Karanlık tema](docs/ekran/karanlik-tema.jpg)
 
 ---
 
@@ -146,6 +152,7 @@ tavuk-dunyasi-siparis/
 │   ├── data/*.json         # 100 ürün, 10 kategori, 8 marka, kampanya, banner, şube
 │   └── scripts/            # veri-uret.ts, gorsel-uret.ts
 ├── public/img/             # Ürün, slider, kategori resimleri ve beyaz logo (gerçek siteden) + kendi SVG logolarımız
+├── tests/                  # Birim testleri (Vitest): form, sepet, API
 ├── docs/ekran/             # README'deki ekran görüntüleri
 ├── firestore.rules         # Firestore güvenlik kuralları
 ├── .env.example
@@ -279,6 +286,14 @@ Kurallar `firestore.rules` dosyasındadır.
 | Responsive kırılım | 3 | Telefon (480px altı), tablet (481–1300px), geniş ekran (1301px üstü) |
 | Doğrulamalı form | 4 | 8 (giriş, kayıt, şifre sıfırlama, adres, ödeme, profil, iletişim, yorum) |
 | Ürün / kategori / marka | 100 / 10 / 8 | 100 / 10 / 8 |
+
+### Bonus
+
+| Bonus | Projede |
+|---|---|
+| Karanlık tema | Var. Menü panelinden açılır, seçim tarayıcıda saklanır. Renkler `assets/css/main.css` içindeki değişkenlerden gelir |
+| Birim testleri (Vitest) | 21 test: form doğrulama (8), sepet (8), Express API (5) |
+| Erişilebilirlik | Lighthouse erişilebilirlik puanı 94–98 (25.12.2026, ana sayfa ve ürün sayfası) |
 
 ---
 

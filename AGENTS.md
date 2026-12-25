@@ -12,6 +12,7 @@ Yığın: Nuxt 3, Vue 3 `<script setup lang="ts">`, TypeScript strict, Pinia, Ex
 - `npm run api`: Express API, port 3001
 - `npm run dev`: Nuxt, port 3000
 - `npm run typecheck`: her değişiklikten sonra çalıştır, **0 hata** olmalı
+- `npm test`: birim testleri (Vitest), hepsi geçmeli
 - `npm run build` ve `npm run generate` geçmeli (generate için API açık olmalı)
 
 ## Kod kuralları
@@ -32,6 +33,7 @@ Yığın: Nuxt 3, Vue 3 `<script setup lang="ts">`, TypeScript strict, Pinia, Ex
 9. Formlar `useFormValidation` + `kurallar` ile doğrulanır.
 10. Kod yorumları ve arayüz metinleri **Türkçe ve basit** yazılır. Öğrenci kodu sözlü sınavda anlatacak.
 11. Scoped CSS'te `AppButton`'ın sınıf adları (`birincil`, `ikincil`, `cizgili`, `turuncu`, `metin`, `kucuk`, `orta`, `buyuk`, `blok`) sayfa/bileşen sınıfı olarak kullanılmaz. Çocuk bileşenin kök elemanına sızar.
+12. Renkler bileşende sabit yazılmaz, `assets/css/main.css` değişkenlerinden okunur; yoksa karanlık temada yanlış görünür. Açık zemindeki bordo yazı `--vurgu`, bordo dolgu `--bordo` kullanır.
 
 ## Güvenlik ve etik
 

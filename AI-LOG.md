@@ -213,6 +213,11 @@ Her kayıtta şunlar yazıyor: ne istendi, yapay zeka ne üretti, nasıl kontrol
   - Karanlık temada bordo logonun içindeki çizim kayboluyordu; logo açık renkli bir kutuya alındı.
 - **Kontrol:** 21 test ve tip kontrolü geçti. Karanlık temada sayfalar gezilip yazı ile zemin arasındaki kontrast ölçüldü. Açık temanın renklerinin değişmediği eski kodla karşılaştırılarak doğrulandı.
 
+### 29. Teslim listesi ve kurulum denemesi — 25.12.2026
+- **İstek:** Öğrenci teslim maddelerinin README'ye ve rapora yazılmasını istedi, `npm install` sorun çıkarır mı diye sordu.
+- **Çıktı:** README'ye "Teslim listesi" bölümü eklendi. Gereken Node sürümü "20" yerine "20.19 ve üstü" olarak düzeltildi.
+- **Kontrol:** Proje Node 20, 22 ve 24 ile ayrı ayrı boş klasörlere kuruldu; derleme, testler ve site üçünde de çalıştı. Windows'ta denenmedi.
+
 ---
 
 ## Benim (öğrencinin) yaptıklarım

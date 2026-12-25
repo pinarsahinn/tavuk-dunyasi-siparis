@@ -22,12 +22,15 @@ Tavuk Dünyası'nın online sipariş sitesinin ([onlinesiparis.tavukdunyasi.com]
 8. [Görseller ve telif](#8-görseller-ve-telif)
 9. [Yapay zekâ kullanımı](#9-yapay-zekâ-kullanımı)
 10. [Bilinen eksikler](#10-bilinen-eksikler)
+11. [Teslim listesi](#11-teslim-listesi)
 
 ---
 
 ## 1. Hızlı başlangıç
 
-**Gerekenler:** Node.js 20 veya üstü, npm.
+**Gerekenler:** Node.js 20.19 veya üstü (22 ya da 24 önerilir), npm. Temiz kurulum Node 20, 22 ve 24 ile macOS'ta denendi.
+
+> Kurulumda `EBADENGINE` uyarısı çıkarsa kurulum yine tamamlanır, bu bir hata değildir.
 
 **1. Paketleri kur:**
 
@@ -332,3 +335,23 @@ Projede kodlama ajanı olarak **Claude Code** kullanıldı ve kodun büyük kıs
 - **Şifremi unuttum**, demo modunda e-posta göndermez, yalnızca başarı ekranını gösterir. Firebase bağlıyken gerçek e-posta gider.
 - **İletişim formu** doğrulanır ama bir yere gönderilmez.
 - **Favoriler sayfası** en fazla 48 ürün listeler (API'nin sayfa sınırı).
+
+---
+
+## 11. Teslim listesi
+
+| İstenen | Nerede |
+|---|---|
+| Hedef sitenin adı ve seçim gerekçesi | [Bölüm 2](#2-seçilen-site-ve-neden) |
+| Kurulum ve çalıştırma adımları | [Bölüm 1](#1-hızlı-başlangıç) |
+| Klasör yapısı | [Bölüm 4](#4-klasör-yapısı) |
+| Sayfa listesi ve render modu tablosu | [Bölüm 5](#5-sayfalar-ve-render-modları) |
+| Bilinen eksikler | [Bölüm 10](#10-bilinen-eksikler) |
+| Ajan kuralları ve yapay zekâ günlüğü | [AGENTS.md](AGENTS.md), [AI-LOG.md](AI-LOG.md) |
+| Örnek ayar dosyası | [.env.example](.env.example) |
+| Örnek JSON verileri | [server-api/data](server-api/data) (ürün, kategori, marka, kampanya, banner, şube) |
+| Demo videosu ve kısa rapor | Teslim klasöründe (UBS), repoda değil |
+
+**Temiz kurulum:** Proje boş bir klasörde `npm install` ile kurulup çalıştırıldı. `.env` olmadan da açılır.
+
+**Dürüstlük:** Hazır bir site şablonu kullanılmadı. Kodun büyük kısmı yapay zekâ ajanıyla yazıldı; ayrıntılar [Bölüm 9](#9-yapay-zekâ-kullanımı) ve [AI-LOG.md](AI-LOG.md) içinde.

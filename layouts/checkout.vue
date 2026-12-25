@@ -20,7 +20,7 @@ const adim = computed(() => (typeof route.meta.adim === "number" ? route.meta.ad
 
 <style scoped>
 .odeme-iskeleti { min-height: 100vh; }
-header { background: #fff; border-bottom: 1px solid var(--cizgi); padding: 14px 0; margin-bottom: 24px; }
+header { background: var(--yuzey); border-bottom: 1px solid var(--cizgi); padding: 14px 0; margin-bottom: 24px; }
 .ic { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
 .guvenli { display: flex; align-items: center; gap: 6px; color: var(--yesil); font-weight: 700; font-size: 14px; }
 main { padding-bottom: 60px; }

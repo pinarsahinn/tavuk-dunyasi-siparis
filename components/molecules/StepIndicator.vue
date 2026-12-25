@@ -18,7 +18,7 @@ const props = defineProps<{ adimlar: string[]; aktif: number }>();
 li { display: flex; align-items: center; gap: 8px; color: var(--yazi-soluk); font-weight: 600; font-size: 14px; }
 li:not(:last-child)::after { content: ""; width: 40px; height: 2px; background: var(--cizgi); margin-left: 4px; }
 .daire { width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; border: 2px solid var(--cizgi); font-size: 13px; }
-.aktif { color: var(--bordo); }
+.aktif { color: var(--vurgu); }
 .aktif .daire { border-color: var(--bordo); background: var(--bordo); color: #fff; }
 .bitti .daire { border-color: var(--yesil); background: var(--yesil); color: #fff; }
 .bitti { color: var(--yesil); }

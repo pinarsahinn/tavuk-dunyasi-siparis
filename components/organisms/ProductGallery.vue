@@ -31,13 +31,13 @@ const secili = ref(0);
 /* Ölçüler gerçek siteden: 486px yüksekliğinde ince gri çerçeve, küçük resim 77×62 */
 .galeri { display: grid; gap: 24px; }
 .galeri :deep(.gorsel) { background: transparent; }
-.buyuk { position: relative; height: 486px; border: 1px solid #dbdbdb; background: #fff; display: grid; place-items: center; }
+.buyuk { position: relative; height: 486px; border: 1px solid var(--cizgi-gri); background: var(--yuzey); display: grid; place-items: center; }
 .buyuk > :deep(.gorsel) { width: 100%; max-width: 678px; }
 .buyuk > :deep(.gorsel img), .kucukler :deep(img) { object-fit: contain; }
 .kose { position: absolute; top: 14px; left: 14px; }
 .kucukler { display: flex; gap: 10px; }
-.kucukler button { width: 77px; height: 62px; padding: 0; border: 1px solid #dbdbdb; background: #fff; display: grid; align-items: center; }
-.kucukler button.secili:not(:only-child) { border-color: var(--bordo); }
+.kucukler button { width: 77px; height: 62px; padding: 0; border: 1px solid var(--cizgi-gri); background: var(--yuzey); display: grid; align-items: center; }
+.kucukler button.secili:not(:only-child) { border-color: var(--vurgu); }
 /* Turuncu etiket çerçevenin sağından 8px taşar */
 .rozet { position: absolute; top: 30px; right: -8px; width: 90px; height: 64px; pointer-events: none; }
 .rozet img { display: block; width: 100%; height: 100%; }

@@ -31,9 +31,9 @@ const numaralar = computed<(number | "…")[]>(() => {
 .sayfalama { display: flex; justify-content: center; align-items: center; gap: 6px; margin: 32px 0; flex-wrap: wrap; }
 button {
   min-width: 42px; height: 42px; border-radius: 50%; border: 1.5px solid var(--cizgi); background: var(--kart);
-  color: var(--bordo); font-weight: 700; display: grid; place-items: center;
+  color: var(--vurgu); font-weight: 700; display: grid; place-items: center;
 }
-button:hover:not(:disabled) { border-color: var(--bordo); }
+button:hover:not(:disabled) { border-color: var(--vurgu); }
 button:disabled { opacity: 0.4; cursor: not-allowed; }
 .aktif { background: var(--bordo); color: #fff; border-color: var(--bordo); }
 .bosluk { color: var(--yazi-soluk); padding: 0 4px; }

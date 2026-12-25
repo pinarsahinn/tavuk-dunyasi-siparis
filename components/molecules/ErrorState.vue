@@ -16,7 +16,7 @@ const emit = defineEmits<{ tekrar: [] }>();
 <style scoped>
 .hata-kutusu {
   display: flex; flex-direction: column; align-items: center; gap: 8px; text-align: center;
-  padding: 32px 20px; background: #fff3f3; border: 1px solid #f3c4c8; border-radius: var(--yaricap); color: var(--kirmizi);
+  padding: 32px 20px; background: var(--hata-zemin); border: 1px solid var(--hata-cizgi); border-radius: var(--yaricap); color: var(--kirmizi);
 }
 p { margin: 0 0 6px; color: var(--yazi); }
 </style>

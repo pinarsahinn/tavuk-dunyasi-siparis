@@ -46,7 +46,7 @@ onBeforeUnmount(() => clearInterval(zamanlayici));
 .ok.sol { left: 2.5%; }
 .ok.sag { right: 2.5%; }
 .noktalar { display: flex; justify-content: center; gap: 14px; list-style: none; margin: 0; padding: 4px 0 0; }
-.noktalar button { width: 8px; height: 8px; border-radius: 50%; border: 0; padding: 0; background: #c9c5c8; }
+.noktalar button { width: 8px; height: 8px; border-radius: 50%; border: 0; padding: 0; background: var(--nokta); }
 .noktalar button.aktif { background: var(--yazi); }
 /* Telefonda gerçek sitedeki gibi uzun afiş (5/8): oklar yok, noktalar resmin üstünde */
 @media (max-width: 700px) {

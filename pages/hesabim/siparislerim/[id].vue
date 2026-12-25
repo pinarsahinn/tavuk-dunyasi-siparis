@@ -42,7 +42,7 @@ const ODEME = { kart: "Online kart", "kapida-kart": "Kapıda kart", "kapida-naki
 </template>
 
 <style scoped>
-.geri { color: var(--bordo); font-weight: 700; display: inline-block; margin-bottom: 12px; }
+.geri { color: var(--vurgu); font-weight: 700; display: inline-block; margin-bottom: 12px; }
 .izgara { display: grid; grid-template-columns: 1.3fr 1fr; gap: 26px; margin-top: 24px; }
 h2 { font-size: 21px; margin-bottom: 10px; }
 section p { margin: 0 0 10px; font-size: 14.5px; line-height: 1.5; }

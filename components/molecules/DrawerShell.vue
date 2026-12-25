@@ -28,7 +28,7 @@ onBeforeUnmount(() => window.removeEventListener("keydown", tus));
 
 <style scoped>
 .arka { position: fixed; inset: 0; z-index: 90; background: rgba(20, 10, 15, 0.5); }
-.cekmece { position: absolute; top: 0; bottom: 0; width: min(420px, 92vw); background: #fff; display: flex; flex-direction: column; }
+.cekmece { position: absolute; top: 0; bottom: 0; width: min(420px, 92vw); background: var(--yuzey); display: flex; flex-direction: column; }
 .sag { right: 0; }
 .sol { left: 0; }
 header { display: flex; align-items: center; justify-content: space-between; padding: 14px 14px 10px 22px; border-bottom: 1px solid var(--cizgi); }

@@ -46,6 +46,6 @@ function gonder() {
 <style scoped>
 .form { margin-top: 18px; }
 .iki { display: grid; grid-template-columns: 1fr 1fr; gap: 0 14px; }
-.tamam { display: flex; gap: 8px; align-items: center; background: #e8f6ee; color: var(--yesil); font-weight: 700; padding: 12px 14px; border-radius: 10px; }
+.tamam { display: flex; gap: 8px; align-items: center; background: var(--basari-zemin); color: var(--yesil); font-weight: 700; padding: 12px 14px; border-radius: 10px; }
 @media (max-width: 640px) { .iki { grid-template-columns: 1fr; } }
 </style>

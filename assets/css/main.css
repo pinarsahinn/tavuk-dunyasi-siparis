@@ -26,6 +26,69 @@
   --font-baslik: "Avenir Next Condensed", "Arial Narrow", "Roboto Condensed", "Helvetica Neue", Arial, sans-serif;
   --font-govde: "Helvetica Neue", Arial, system-ui, sans-serif;
   --genislik: 1320px;
+
+  /* Temaya göre değişen renkler (koyu karşılıkları aşağıda) */
+  --vurgu: #96004b;          /* açık zemindeki bordo yazı ve çerçeveler */
+  --yuzey: #fff;             /* kutu, pencere, form alanı zemini */
+  --turuncu-dolgu: #ff3c00;  /* üstünde beyaz yazı olan turuncu zemin, iki temada aynı */
+  --zemin-2: #f4f2f4;
+  --gorsel-zemin: #f3eef1;
+  --ustune: #faf7f9;
+  --cizgi-gri: #dbdbdb;
+  --cizgi-dugme: #d8d8d8;
+  --cizgi-acik: #f3eff1;
+  --nokta: #c9c5c8;
+  --yazi-metin: #3d3438;
+  --yazi-pasif: rgba(28, 28, 31, 0.5);
+  --koyu-kirmizi: #b40000;
+  --yildiz-bos: #ddd;
+  --iskelet-1: #ebe7ea;
+  --iskelet-2: #f6f3f5;
+  --hata-zemin: #fff3f3;
+  --hata-cizgi: #f3c4c8;
+  --uyari-zemin: #fff4e8;
+  --basari-zemin: #e8f6ee;
+  --kart-golge: #f1f1f1;
+  --liste-golge: rgba(143, 143, 143, 0.75);
+}
+
+/* KARANLIK TEMA
+   Menüdeki düğme <html> etiketine data-tema="karanlik" yazar (stores/ui.ts).
+   Bileşenler rengi değişkenden okuduğu için yalnızca değişkenleri değiştirmek yeter. */
+:root[data-tema="karanlik"] {
+  color-scheme: dark;        /* kaydırma çubuğu ve form alanları da koyu olur */
+  --bordo-koyu: #b3005a;
+  --bordo-acik: #3b1f2e;
+  --turuncu: #ff6a3d;
+  --zemin: #141115;
+  --kart: #1f1b21;
+  --yazi: #f3eff2;
+  --yazi-soluk: #b0a8af;
+  --cizgi: #3a343c;
+  --yesil: #2f9e60;
+  --kirmizi: #ff7480;
+  --golge: 0 4px 18px rgba(0, 0, 0, 0.5);
+  --vurgu: #ff9cc7;
+  --yuzey: #262128;
+  --zemin-2: #1a161b;
+  --gorsel-zemin: #2b252d;
+  --ustune: #322b34;
+  --cizgi-gri: #443d46;
+  --cizgi-dugme: #5a525c;
+  --cizgi-acik: #332d35;
+  --nokta: #5f5761;
+  --yazi-metin: #ddd6db;
+  --yazi-pasif: rgba(243, 239, 242, 0.6);
+  --koyu-kirmizi: #ff6b6b;
+  --yildiz-bos: #4d454f;
+  --iskelet-1: #2a252c;
+  --iskelet-2: #39333b;
+  --hata-zemin: #3a1c20;
+  --hata-cizgi: #6b2f36;
+  --uyari-zemin: #3a2a1a;
+  --basari-zemin: #17301f;
+  --kart-golge: rgba(0, 0, 0, 0.4);
+  --liste-golge: rgba(0, 0, 0, 0.6);
 }
 
 *, *::before, *::after { box-sizing: border-box; }
@@ -41,7 +104,7 @@ body {
 a { color: inherit; text-decoration: none; }
 img { max-width: 100%; display: block; }
 button { font: inherit; cursor: pointer; }
-h1, h2, h3, h4 { font-family: var(--font-baslik); font-weight: 700; margin: 0; color: var(--bordo); }
+h1, h2, h3, h4 { font-family: var(--font-baslik); font-weight: 700; margin: 0; color: var(--vurgu); }
 
 .kapsayici { width: 100%; max-width: var(--genislik); margin: 0 auto; padding: 0 20px; }
 .sayfa-basligi { font-size: 34px; margin: 28px 0 18px; }

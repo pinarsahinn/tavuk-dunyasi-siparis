@@ -33,7 +33,7 @@ const kapat = () => ui.drawerKapat();
 </template>
 
 <style scoped>
-.ucretsiz { margin: 14px 0 4px; padding: 10px 12px; border-radius: 10px; background: #fff4e8; font-size: 13.5px; }
-.tamam { background: #e8f6ee; color: var(--yesil); font-weight: 700; }
+.ucretsiz { margin: 14px 0 4px; padding: 10px 12px; border-radius: 10px; background: var(--uyari-zemin); font-size: 13.5px; }
+.tamam { background: var(--basari-zemin); color: var(--yesil); font-weight: 700; }
 .butonlar { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 14px; }
 </style>

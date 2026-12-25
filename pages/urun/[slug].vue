@@ -81,7 +81,7 @@ useSayfaSeo(() => u.value.name, () => u.value.description, () => u.value.images[
 <style scoped>
 /* Ölçüler gerçek sitedeki ürün sayfasından: üstte beyaz iki sütun, altta açık gri sekmeli alan.
    Yazı tipimiz daha geniş olduğu için başlık 60px yerine 54px. */
-.ust { background: #fff; padding: 0 24px 64px; display: grid; grid-template-columns: minmax(0, 680fr) minmax(0, 694fr); gap: 48px; }
+.ust { background: var(--yuzey); padding: 0 24px 64px; display: grid; grid-template-columns: minmax(0, 680fr) minmax(0, 694fr); gap: 48px; }
 .yazi { margin-top: 32px; display: grid; gap: 10px; }
 .aciklama { margin: 0; font-family: var(--font-baslik); font-weight: 700; font-size: 20px; line-height: 28px; color: var(--yazi); }
 .puan { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; color: var(--yazi-soluk); font-size: 14px; }
@@ -95,12 +95,12 @@ h1 { font-size: 54px; line-height: 90px; }
 .ekle { flex: 1; min-width: 0; height: 64px; font-size: 20px; padding: 0 16px; }
 /* Adet seçici: gerçek sitede iki ayrı yuvarlak buton, ortada büyük sayı */
 .adet-secici { flex-shrink: 0; height: 38px; border: 0; gap: 10px; }
-.adet-secici :deep(button) { width: 35px; height: 35px; border: 1px solid #d8d8d8; border-radius: 50%; color: var(--yazi); }
+.adet-secici :deep(button) { width: 35px; height: 35px; border: 1px solid var(--cizgi-dugme); border-radius: 50%; color: var(--yazi); }
 .adet-secici :deep(.sayi) { min-width: 30px; font-size: 28px; }
 
-.alt { background: #f4f2f4; padding: 48px 24px 64px; }
+.alt { background: var(--zemin-2); padding: 48px 24px 64px; }
 .sekmeler { display: flex; justify-content: center; gap: 32px; margin-bottom: 46px; }
-.sekmeler button { border: 0; background: none; padding: 0 0 9px; font-family: var(--font-baslik); font-weight: 700; font-size: 20px; line-height: 28px; color: rgba(28, 28, 31, 0.5); }
+.sekmeler button { border: 0; background: none; padding: 0 0 9px; font-family: var(--font-baslik); font-weight: 700; font-size: 20px; line-height: 28px; color: var(--yazi-pasif); }
 .sekmeler button[aria-selected="true"] { color: var(--yazi); }
 /* Gerçek sitedeki gibi tek sıra; sığmayan kartlar yana kaydırılır */
 .benzer :deep(.urun-izgarasi) { flex-wrap: nowrap; justify-content: safe center; overflow-x: auto; padding: 12px 8px; scroll-snap-type: x proximity; }
@@ -118,7 +118,7 @@ h1 { font-size: 54px; line-height: 90px; }
 }
 /* Telefon: satın alma çubuğu ekranın altına sabitlenir */
 @media (max-width: 480px) {
-  .satin-al { position: fixed; left: 0; right: 0; bottom: 0; z-index: 40; margin: 0 !important; padding: 16px 12px; gap: 14px; background: #fff; box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.08); }
+  .satin-al { position: fixed; left: 0; right: 0; bottom: 0; z-index: 40; margin: 0 !important; padding: 16px 12px; gap: 14px; background: var(--yuzey); box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.08); }
   .ekle { font-size: 18px; padding: 0 8px; }
   .adet-secici { gap: 3px; }
   .adet-secici :deep(button) { width: 28px; height: 28px; }

@@ -16,7 +16,7 @@ const props = withDefaults(defineProps<{ kategori: Category; aktif?: boolean }>(
 .kategori { display: flex; flex-direction: column; align-items: center; gap: 12px; padding: 6px 4px; transition: transform 0.15s; }
 /* Seçili kategorinin altındaki kırmızı çizgi (gerçek sitede 4px, #B40000) */
 .kategori::after { content: ""; width: 140px; max-width: 80%; height: 4px; border-radius: 4px; background: transparent; }
-.secili::after { background: #b40000; }
+.secili::after { background: var(--koyu-kirmizi); }
 .kategori:hover { transform: translateY(-3px); }
 img { width: 174px; max-width: 100%; height: 70px; object-fit: contain; }
 /* Bizim yazı tipimiz gerçek sitedekinden geniş; aynı genişlikte görünsün diye punto 2px küçük */

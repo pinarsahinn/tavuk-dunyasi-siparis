@@ -32,7 +32,9 @@ export default defineNuxtConfig({
         { name: "viewport", content: "width=device-width, initial-scale=1" },
         { name: "theme-color", content: "#96004B" }
       ],
-      link: [{ rel: "icon", href: "/favicon.ico" }, { rel: "apple-touch-icon", href: "/favicon-192.png" }]
+      link: [{ rel: "icon", href: "/favicon.ico" }, { rel: "apple-touch-icon", href: "/favicon-192.png" }],
+      // Karanlık tema seçiliyse sayfa çizilmeden önce uygulanır (açılışta beyaz ekran parlamasın)
+      script: [{ innerHTML: `try{if(localStorage.getItem("td:tema")==="karanlik")document.documentElement.dataset.tema="karanlik"}catch(e){}` }]
     },
     // Sayfa geçişlerinde kısa bir solma efekti (assets/css/main.css)
     pageTransition: { name: "sayfa", mode: "out-in" }

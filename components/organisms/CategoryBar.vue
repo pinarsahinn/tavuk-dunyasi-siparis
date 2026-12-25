@@ -60,11 +60,11 @@ ul {
 }
 ul::-webkit-scrollbar { display: none; }
 li { flex: 0 0 calc(100% / 6); min-width: 0; scroll-snap-align: start; }
-.ok { flex-shrink: 0; width: 40px; height: 40px; border: 0; background: none; color: var(--bordo); display: grid; place-items: center; }
+.ok { flex-shrink: 0; width: 40px; height: 40px; border: 0; background: none; color: var(--vurgu); display: grid; place-items: center; }
 /* Şeridin altındaki noktalar (gerçek sitede gri zeminin üstünde) */
 .noktalar { display: flex; justify-content: center; gap: 0; padding: 3px 0 2px; background: var(--zemin); }
 .noktalar button { width: 20px; height: 20px; padding: 6px; border: 0; background: none; }
-.noktalar button::before { content: ""; display: block; width: 8px; height: 8px; border-radius: 50%; background: #c9c5c8; }
+.noktalar button::before { content: ""; display: block; width: 8px; height: 8px; border-radius: 50%; background: var(--nokta); }
 .noktalar button.aktif::before { background: var(--yazi); }
 /* Kaç kategori görünür (gerçek siteden): bilgisayar 6, küçük bilgisayar 5, tablet 3 (ana sayfada 4), telefon 2 (ana sayfada 3) */
 @media (max-width: 1199px) { li { flex-basis: calc(100% / 5); } }

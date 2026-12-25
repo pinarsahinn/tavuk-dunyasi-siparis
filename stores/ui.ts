@@ -9,6 +9,8 @@
 import { defineStore } from "pinia";
 import type { Toast, ToastType, ModalName, DrawerName, Product } from "~/types";
 
+const TEMA_ANAHTARI = "td:tema";
+
 export const useUiStore = defineStore("ui", {
   state: () => ({
     modal: null as ModalName,
@@ -17,10 +19,27 @@ export const useUiStore = defineStore("ui", {
     /** Hızlı önizleme penceresinde gösterilen ürün */
     hizliBakisUrunu: null as Product | null,
     /** Giriş penceresi kapandıktan sonra gidilecek adres */
-    giristenSonra: null as string | null
+    giristenSonra: null as string | null,
+    karanlik: false
   }),
 
   actions: {
+    /** Sayfa açılınca kayıtlı temayı okur (app.vue) */
+    temaYukle() {
+      this.karanlik = localStorage.getItem(TEMA_ANAHTARI) === "karanlik";
+      this.temaUygula();
+    },
+    /** Menüdeki düğme: açık ↔ karanlık, seçim tarayıcıda saklanır */
+    temaDegistir() {
+      this.karanlik = !this.karanlik;
+      localStorage.setItem(TEMA_ANAHTARI, this.karanlik ? "karanlik" : "acik");
+      this.temaUygula();
+    },
+    /** Renkler main.css'te data-tema değerine göre değişir */
+    temaUygula() {
+      if (this.karanlik) document.documentElement.dataset.tema = "karanlik";
+      else delete document.documentElement.dataset.tema;
+    },
     modalAc(ad: Exclude<ModalName, null>) {
       this.drawer = null;
       this.modal = ad;

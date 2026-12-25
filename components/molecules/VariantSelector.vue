@@ -16,6 +16,6 @@ const props = withDefaults(defineProps<{ varyantlar: ProductVariant[]; baslik?: 
 
 <style scoped>
 .varyantlar { border: 0; padding: 0; margin: 0; display: grid; gap: 8px; }
-legend { font-weight: 700; margin-bottom: 10px; font-family: var(--font-baslik); font-size: 17px; color: var(--bordo); }
+legend { font-weight: 700; margin-bottom: 10px; font-family: var(--font-baslik); font-size: 17px; color: var(--vurgu); }
 .ek { color: var(--turuncu); font-weight: 700; }
 </style>

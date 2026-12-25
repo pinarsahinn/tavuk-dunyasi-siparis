@@ -19,7 +19,7 @@ const emit = defineEmits<{ kapat: [] }>();
   border-radius: 12px; color: #fff; box-shadow: var(--golge); font-size: 14px;
 }
 .basarili { background: var(--yesil); }
-.hata { background: var(--kirmizi); }
+.hata { background: #d11a2a; }
 .bilgi { background: var(--bordo); }
 span { flex: 1; }
 button { border: 0; background: none; color: inherit; opacity: 0.8; padding: 2px; }

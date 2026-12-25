@@ -79,8 +79,8 @@ async function gonder() {
 h2 { font-size: 26px; }
 .ozet { display: flex; align-items: center; gap: 16px; margin: 14px 0 20px; }
 .ozet p { margin: 4px 0 0; color: var(--yazi-soluk); font-size: 13px; }
-.buyuk-puan { font-family: var(--font-baslik); font-size: 48px; font-weight: 700; color: var(--bordo); }
-.form { background: #fff; border: 1px solid var(--cizgi); border-radius: 14px; padding: 18px; margin-bottom: 10px; display: grid; gap: 10px; justify-items: start; }
+.buyuk-puan { font-family: var(--font-baslik); font-size: 48px; font-weight: 700; color: var(--vurgu); }
+.form { background: var(--yuzey); border: 1px solid var(--cizgi); border-radius: 14px; padding: 18px; margin-bottom: 10px; display: grid; gap: 10px; justify-items: start; }
 .form :deep(.alan) { width: 100%; margin: 0; }
 h3 { font-size: 18px; }
 .hata { color: var(--kirmizi); font-size: 13px; margin: 0; }

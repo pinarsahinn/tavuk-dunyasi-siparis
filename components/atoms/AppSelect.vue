@@ -19,8 +19,8 @@ const props = withDefaults(defineProps<{
 <style scoped>
 .secim {
   width: 100%; height: 48px; padding: 0 14px; border: 1.5px solid var(--cizgi); border-radius: 12px;
-  background: #fff; font: inherit; color: var(--yazi); outline: none;
+  background: var(--yuzey); font: inherit; color: var(--yazi); outline: none;
 }
-.secim:focus { border-color: var(--bordo); }
+.secim:focus { border-color: var(--vurgu); }
 .hatali { border-color: var(--kirmizi); }
 </style>

@@ -22,11 +22,11 @@ const emit = defineEmits<{ duzenle: []; sil: []; sec: [] }>();
 </template>
 
 <style scoped>
-.adres { background: #fff; border: 1.5px solid var(--cizgi); border-radius: 14px; padding: 16px 18px; }
+.adres { background: var(--yuzey); border: 1.5px solid var(--cizgi); border-radius: 14px; padding: 16px 18px; }
 .secilebilir { cursor: pointer; }
-.secili { border-color: var(--bordo); background: var(--bordo-acik); }
+.secili { border-color: var(--vurgu); background: var(--bordo-acik); }
 .ust { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
-.baslik { display: flex; align-items: center; gap: 6px; font-family: var(--font-baslik); font-weight: 700; color: var(--bordo); font-size: 17px; }
+.baslik { display: flex; align-items: center; gap: 6px; font-family: var(--font-baslik); font-weight: 700; color: var(--vurgu); font-size: 17px; }
 .kisi { margin: 8px 0 4px; font-weight: 600; font-size: 14px; }
 .adres-metni { margin: 0; color: var(--yazi-soluk); font-size: 13.5px; line-height: 1.5; }
 .butonlar { display: flex; gap: 6px; margin-top: 10px; }

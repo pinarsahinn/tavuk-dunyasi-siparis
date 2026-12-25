@@ -120,9 +120,9 @@ async function onayla() {
 h1 { font-size: 28px; margin-bottom: 14px; }
 .yontemler { display: grid; gap: 10px; margin-bottom: 20px; }
 .kart-formu { border-top: 1px solid var(--cizgi); padding-top: 16px; margin-bottom: 10px; }
-.uyari { background: #fff4e8; border-radius: 10px; padding: 10px 12px; font-size: 13px; margin: 0 0 16px; }
+.uyari { background: var(--uyari-zemin); border-radius: 10px; padding: 10px 12px; font-size: 13px; margin: 0 0 16px; }
 .iki { display: grid; grid-template-columns: 1fr 1fr; gap: 0 16px; }
 .hata { color: var(--kirmizi); font-size: 13px; margin: 6px 0 0; }
-a { color: var(--bordo); text-decoration: underline; }
+a { color: var(--vurgu); text-decoration: underline; }
 @media (max-width: 1024px) { .duzen { grid-template-columns: 1fr; } }
 </style>

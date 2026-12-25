@@ -28,9 +28,9 @@ const props = withDefaults(defineProps<{
 <style scoped>
 .girdi {
   width: 100%; height: 48px; padding: 0 16px;
-  border: 1.5px solid var(--cizgi); border-radius: 12px; background: #fff;
+  border: 1.5px solid var(--cizgi); border-radius: 12px; background: var(--yuzey);
   font: inherit; color: var(--yazi); outline: none; transition: border-color 0.15s;
 }
-.girdi:focus { border-color: var(--bordo); }
+.girdi:focus { border-color: var(--vurgu); }
 .hatali { border-color: var(--kirmizi); }
 </style>

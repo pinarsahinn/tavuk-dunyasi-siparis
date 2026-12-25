@@ -25,6 +25,6 @@ const tarih = computed(() => new Date(props.yorum.createdAt).toLocaleDateString(
 .ust { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; font-size: 13px; }
 .kim { font-weight: 700; }
 time { color: var(--yazi-soluk); }
-.urun { display: inline-block; margin-top: 6px; color: var(--bordo); font-weight: 600; }
+.urun { display: inline-block; margin-top: 6px; color: var(--vurgu); font-weight: 600; }
 p { margin: 8px 0 0; line-height: 1.5; }
 </style>

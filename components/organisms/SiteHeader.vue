@@ -59,7 +59,7 @@ const anaSayfa = computed(() => route.path === "/");
 .sag .uye.metin { color: #fff; }
 .sag .uye { margin-right: -4px; }
 .sepet { position: relative; }
-.sag .sepet, .sag .hamburger { width: 48px; height: 48px; background: #fff; }
+.sag .sepet, .sag .hamburger { width: 48px; height: 48px; background: var(--yuzey); }
 .sag .hamburger { color: var(--turuncu); }
 .rozet { position: absolute; top: -4px; right: -4px; }
 

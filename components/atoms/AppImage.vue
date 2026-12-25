@@ -18,7 +18,7 @@ const bozuk = ref(false);
 </template>
 
 <style scoped>
-.gorsel { width: 100%; overflow: hidden; background: #f3eef1; }
+.gorsel { width: 100%; overflow: hidden; background: var(--gorsel-zemin); }
 picture { display: contents; }
 img { width: 100%; height: 100%; object-fit: cover; }
 .bos { display: grid; place-items: center; height: 100%; color: var(--yazi-soluk); font-size: 13px; padding: 10px; text-align: center; }

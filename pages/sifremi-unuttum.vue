@@ -48,5 +48,5 @@ async function gonder() {
 .tamam p { color: var(--yazi); margin: 0; }
 .hata { color: var(--kirmizi); font-size: 14px; }
 .geri { text-align: center; margin-top: 16px; }
-.geri a { color: var(--bordo); font-weight: 700; }
+.geri a { color: var(--vurgu); font-weight: 700; }
 </style>

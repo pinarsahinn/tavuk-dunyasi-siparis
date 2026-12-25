@@ -2,7 +2,7 @@
 <script setup lang="ts">
 export type IconName =
   | "ara" | "sepet" | "kalp" | "kalp-dolu" | "kullanici" | "menu" | "kapat" | "arti" | "eksi"
-  | "sag" | "sol" | "asagi" | "yildiz" | "cop" | "konum" | "onay" | "filtre" | "goz" | "telefon" | "cikis";
+  | "sag" | "sol" | "asagi" | "yildiz" | "cop" | "konum" | "onay" | "filtre" | "goz" | "telefon" | "cikis" | "ay";
 
 const props = withDefaults(defineProps<{ name: IconName; size?: number }>(), { size: 20 });
 
@@ -28,7 +28,8 @@ const YOLLAR: Record<IconName, string> = {
   filtre: "M3 5h18l-7 8v6l-4 2v-8L3 5z",
   goz: "M12 5c-5 0-9 4.5-10 7 1 2.5 5 7 10 7s9-4.5 10-7c-1-2.5-5-7-10-7zm0 11.5a4.5 4.5 0 1 1 0-9 4.5 4.5 0 0 1 0 9zm0-2.5a2 2 0 1 0 0-4 2 2 0 0 0 0 4z",
   telefon: "M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z",
-  cikis: "M10 3h9a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-9v-2h9V5h-9V3zm-.5 5 1.4 1.4L9.3 11H16v2H9.3l1.6 1.6L9.5 16 5.5 12l4-4z"
+  cikis: "M10 3h9a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-9v-2h9V5h-9V3zm-.5 5 1.4 1.4L9.3 11H16v2H9.3l1.6 1.6L9.5 16 5.5 12l4-4z",
+  ay: "M12 3a9 9 0 1 0 9 9c0-.5 0-.9-.1-1.4A5.5 5.5 0 0 1 13.4 3.1 9.6 9.6 0 0 0 12 3z"
 };
 </script>
 

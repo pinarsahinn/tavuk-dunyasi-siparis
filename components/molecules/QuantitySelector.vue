@@ -17,9 +17,9 @@ const props = withDefaults(defineProps<{ min?: number; max?: number; kucuk?: boo
 </template>
 
 <style scoped>
-.adet { display: inline-flex; align-items: center; border: 1.5px solid var(--cizgi); border-radius: 48px; background: #fff; height: 44px; }
+.adet { display: inline-flex; align-items: center; border: 1.5px solid var(--cizgi); border-radius: 48px; background: var(--yuzey); height: 44px; }
 .kucuk { height: 36px; }
-button { width: 40px; height: 100%; border: 0; background: none; color: var(--bordo); display: grid; place-items: center; border-radius: 48px; }
+button { width: 40px; height: 100%; border: 0; background: none; color: var(--vurgu); display: grid; place-items: center; border-radius: 48px; }
 button:hover:not(:disabled) { background: var(--bordo-acik); }
 button:disabled { opacity: 0.35; cursor: not-allowed; }
 .sayi { min-width: 28px; text-align: center; font-weight: 700; font-family: var(--font-baslik); font-size: 17px; }

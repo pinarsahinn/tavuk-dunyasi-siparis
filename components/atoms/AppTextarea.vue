@@ -15,8 +15,8 @@ const props = withDefaults(defineProps<{ placeholder?: string; rows?: number; id
 <style scoped>
 .alan {
   width: 100%; padding: 12px 16px; border: 1.5px solid var(--cizgi); border-radius: 12px;
-  font: inherit; resize: vertical; outline: none; background: #fff;
+  font: inherit; resize: vertical; outline: none; background: var(--yuzey);
 }
-.alan:focus { border-color: var(--bordo); }
+.alan:focus { border-color: var(--vurgu); }
 .hatali { border-color: var(--kirmizi); }
 </style>

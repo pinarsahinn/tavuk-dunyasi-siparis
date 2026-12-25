@@ -10,7 +10,7 @@ const props = withDefaults(defineProps<{ width?: string; height?: number; radius
 
 <style scoped>
 .iskelet {
-  display: block; background: linear-gradient(90deg, #ebe7ea 25%, #f6f3f5 50%, #ebe7ea 75%);
+  display: block; background: linear-gradient(90deg, var(--iskelet-1) 25%, var(--iskelet-2) 50%, var(--iskelet-1) 75%);
   background-size: 200% 100%; animation: parla 1.2s infinite;
 }
 @keyframes parla { to { background-position: -200% 0; } }

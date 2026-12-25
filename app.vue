@@ -11,6 +11,8 @@
      ========================================================= -->
 <script setup lang="ts">
 const catalog = useCatalogStore();
+const ui = useUiStore();
+onMounted(() => ui.temaYukle());
 await useAsyncData("katalog", () => catalog.yukle().then(() => true));
 </script>
 

@@ -24,7 +24,7 @@ const anaSayfa = () => clearError({ redirect: "/" });
 
 <style scoped>
 .hata { text-align: center; padding: 70px 16px; }
-.kod { font-family: var(--font-baslik); font-size: 120px; font-weight: 800; color: var(--bordo); line-height: 1; }
+.kod { font-family: var(--font-baslik); font-size: 120px; font-weight: 800; color: var(--vurgu); line-height: 1; }
 h1 { font-size: 34px; margin: 10px 0; }
 p { color: var(--yazi-soluk); }
 .butonlar { display: flex; gap: 10px; justify-content: center; margin-top: 20px; }

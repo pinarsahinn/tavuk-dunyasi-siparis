@@ -34,7 +34,7 @@ const adet = computed({
 .resim { width: 92px; flex-shrink: 0; border-radius: 12px; overflow: hidden; }
 .kucuk .resim { width: 72px; }
 .bilgi { flex: 1; display: flex; flex-direction: column; gap: 4px; min-width: 0; padding-right: 28px; }
-.ad { font-family: var(--font-baslik); font-weight: 700; color: var(--bordo); font-size: 17px; }
+.ad { font-family: var(--font-baslik); font-weight: 700; color: var(--vurgu); font-size: 17px; }
 .varyant { font-size: 13px; color: var(--yazi-soluk); }
 .alt { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-top: auto; }
 .sil { position: absolute; top: 12px; right: 0; border: 0; background: none; color: var(--yazi-soluk); padding: 4px; }

@@ -16,7 +16,7 @@ const props = defineProps<{ ikon: IconName; baslik: string; aciklama?: string }>
 
 <style scoped>
 .bos { display: flex; flex-direction: column; align-items: center; text-align: center; padding: 48px 20px; gap: 10px; }
-.daire { width: 88px; height: 88px; border-radius: 50%; background: var(--bordo-acik); color: var(--bordo); display: grid; place-items: center; }
+.daire { width: 88px; height: 88px; border-radius: 50%; background: var(--bordo-acik); color: var(--vurgu); display: grid; place-items: center; }
 h2 { font-size: 24px; }
 p { margin: 0 0 8px; color: var(--yazi-soluk); max-width: 420px; }
 </style>

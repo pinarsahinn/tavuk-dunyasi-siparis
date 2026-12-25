@@ -44,7 +44,7 @@ const etiketYazisi = computed(() => (props.urun.badge === "populer" ? "popüler"
    500px yükseklik, 16px iç boşluk, 16px köşe, resim 392×238. */
 .kart {
   position: relative; display: flex; flex-direction: column; justify-content: space-between;
-  height: 500px; background: var(--kart); border-radius: 16px; padding: 16px; box-shadow: 1px 1px 7px #f1f1f1;
+  height: 500px; background: var(--kart); border-radius: 16px; padding: 16px; box-shadow: 1px 1px 7px var(--kart-golge);
   transition: transform 0.2s;
 }
 .kart:hover { transform: scale(1.02); }
@@ -52,8 +52,8 @@ const etiketYazisi = computed(() => (props.urun.badge === "populer" ? "popüler"
 .ust :deep(.gorsel) { width: 392px; max-width: 100%; height: 238px; background: transparent; margin-bottom: 16px; }
 .ust :deep(img) { object-fit: cover; transition: transform 0.2s; }
 .kart:hover .ust :deep(img) { transform: scale(1.06); }
-.ad { position: relative; z-index: 1; background: var(--kart); font-size: 20px; line-height: 28px; color: var(--bordo); margin: 0 0 8px; }
-.aciklama { color: var(--bordo); font-size: 16px; line-height: 24px; margin: 0; }
+.ad { position: relative; z-index: 1; background: var(--kart); font-size: 20px; line-height: 28px; color: var(--vurgu); margin: 0 0 8px; }
+.aciklama { color: var(--vurgu); font-size: 16px; line-height: 24px; margin: 0; }
 .alt { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
 .alt .sepete { height: 48px; padding: 0 20px; font-size: 18px; }
 

@@ -28,7 +28,7 @@ onBeforeUnmount(() => window.removeEventListener("keydown", tus));
 
 <style scoped>
 .arka { position: fixed; inset: 0; z-index: 100; background: rgba(20, 10, 15, 0.55); display: grid; place-items: center; padding: 16px; }
-.kutu { width: 100%; max-width: 460px; max-height: calc(100vh - 32px); overflow: auto; background: #fff; border-radius: 20px; }
+.kutu { width: 100%; max-width: 460px; max-height: calc(100vh - 32px); overflow: auto; background: var(--yuzey); border-radius: 20px; }
 .genis { max-width: 860px; }
 header { display: flex; align-items: center; justify-content: space-between; padding: 16px 16px 0 24px; }
 h2 { font-size: 24px; }

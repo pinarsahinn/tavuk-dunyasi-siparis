@@ -46,7 +46,7 @@ async function gonder() {
 <style scoped>
 .baslik { font-size: 34px; }
 .alt { margin: 6px 0 22px; color: var(--yazi-soluk); }
-.alt a, .link { color: var(--bordo); font-weight: 700; }
+.alt a, .link { color: var(--vurgu); font-weight: 700; }
 .satir { display: flex; justify-content: space-between; align-items: center; margin-bottom: 18px; font-size: 14px; }
-.hata { color: var(--kirmizi); background: #fff3f3; border-radius: 10px; padding: 10px 12px; font-size: 14px; }
+.hata { color: var(--kirmizi); background: var(--hata-zemin); border-radius: 10px; padding: 10px 12px; font-size: 14px; }
 </style>

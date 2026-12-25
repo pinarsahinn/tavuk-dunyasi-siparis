@@ -14,7 +14,7 @@ defineEmits<{ click: [event: MouseEvent] }>();
 <style scoped>
 .ikon-buton {
   position: relative; display: inline-grid; place-items: center; width: 44px; height: 44px; flex-shrink: 0;
-  border: 0; border-radius: 50%; background: var(--kart); color: var(--bordo);
+  border: 0; border-radius: 50%; background: var(--kart); color: var(--vurgu);
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12); transition: background 0.15s;
 }
 .ikon-buton:hover { background: var(--bordo-acik); }

@@ -60,8 +60,8 @@ const odakKaybi = () => setTimeout(() => { acik.value = false; }, 150);
 
 <style scoped>
 /* Kapalıyken: 250×44 beyaz, yuvarlak kutu (gerçek sitedeki ölçü) */
-.arama { position: relative; width: 250px; max-width: 100%; height: 44px; background: #fff; border-radius: 40px; display: flex; align-items: center; padding: 0 16px 0 10px; }
-.ikon { color: #b40000; flex-shrink: 0; }
+.arama { position: relative; width: 250px; max-width: 100%; height: 44px; background: var(--yuzey); border-radius: 40px; display: flex; align-items: center; padding: 0 16px 0 10px; }
+.ikon { color: var(--koyu-kirmizi); flex-shrink: 0; }
 input { flex: 1; min-width: 0; height: 100%; border: 0; background: transparent; padding-left: 6px; font: inherit; font-size: 14px; outline: none; }
 input::-webkit-search-cancel-button { display: none; }
 .kapat { border: 0; background: none; padding: 4px; display: grid; place-items: center; color: var(--yazi); }
@@ -72,19 +72,19 @@ input::-webkit-search-cancel-button { display: none; }
 
 .sonuclar {
   position: absolute; top: 100%; left: 0; right: 0; list-style: none; margin: 0; padding: 0;
-  background: #fff; border-radius: 0 0 22px 22px; max-height: 600px; overflow: auto;
-  box-shadow: 0 8px 8px -5px rgba(143, 143, 143, 0.75);
+  background: var(--yuzey); border-radius: 0 0 22px 22px; max-height: 600px; overflow: auto;
+  box-shadow: 0 8px 8px -5px var(--liste-golge);
 }
 .satir {
   width: 100%; display: flex; align-items: center; gap: 16px; padding: 16px 40px; text-align: left;
-  border: 0; border-top: 1px solid #dbdbdb; background: none;
+  border: 0; border-top: 1px solid var(--cizgi-gri); background: none;
 }
-.satir:hover { background: #faf7f9; }
+.satir:hover { background: var(--ustune); }
 .satir img { width: 130px; height: 82px; object-fit: contain; flex-shrink: 0; }
-.yazi { display: grid; gap: 4px; color: var(--bordo); }
+.yazi { display: grid; gap: 4px; color: var(--vurgu); }
 .yazi strong { font-family: var(--font-baslik); font-weight: 700; font-size: 20px; line-height: 26px; }
 .yazi span { font-size: 16px; line-height: 24px; }
-.bilgi { padding: 20px; color: var(--yazi-soluk); display: flex; justify-content: center; border-top: 1px solid #dbdbdb; }
+.bilgi { padding: 20px; color: var(--yazi-soluk); display: flex; justify-content: center; border-top: 1px solid var(--cizgi-gri); }
 
 /* Telefonda kapalıyken sadece 32px yuvarlak arama ikonu görünür (gerçek sitedeki gibi).
    Görünmez yazı kutusu ikonun üstünü kaplar; dokununca kutu açılır. */

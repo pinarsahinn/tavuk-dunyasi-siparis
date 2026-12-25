@@ -27,8 +27,8 @@ const acik = ref<number | null>(0);
 
 <style scoped>
 .sorular { display: grid; gap: 10px; }
-.soru { border: 1px solid var(--cizgi); border-radius: 12px; background: #fff; }
-button { width: 100%; display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 14px 16px; border: 0; background: none; font: inherit; font-weight: 700; color: var(--bordo); text-align: left; }
+.soru { border: 1px solid var(--cizgi); border-radius: 12px; background: var(--yuzey); }
+button { width: 100%; display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 14px 16px; border: 0; background: none; font: inherit; font-weight: 700; color: var(--vurgu); text-align: left; }
 button svg { transition: transform 0.2s; flex-shrink: 0; }
 .dondu { transform: rotate(180deg); }
 p { margin: 0; padding: 0 16px 14px; }

@@ -47,13 +47,13 @@ defineEmits<{ click: [event: MouseEvent] }>();
 .blok { width: 100%; }
 .birincil { background: var(--bordo); color: #fff; }
 .birincil:hover:not(:disabled) { background: var(--bordo-koyu); }
-.ikincil { background: var(--kart); color: var(--bordo); }
+.ikincil { background: var(--kart); color: var(--vurgu); }
 .ikincil:hover:not(:disabled) { background: var(--bordo-acik); }
-.cizgili { background: transparent; color: var(--bordo); border-color: var(--bordo); }
+.cizgili { background: transparent; color: var(--vurgu); border-color: var(--vurgu); }
 .cizgili:hover:not(:disabled) { background: var(--bordo-acik); }
-.turuncu { background: var(--turuncu); color: #fff; }
+.turuncu { background: var(--turuncu-dolgu); color: #fff; }
 .turuncu:hover:not(:disabled) { filter: brightness(0.93); }
-.metin { background: none; color: var(--bordo); padding: 0 6px; height: auto; }
+.metin { background: none; color: var(--vurgu); padding: 0 6px; height: auto; }
 .metin:hover { text-decoration: underline; }
 .donen {
   width: 18px; height: 18px; border-radius: 50%;

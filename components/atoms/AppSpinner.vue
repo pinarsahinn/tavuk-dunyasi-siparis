@@ -1,6 +1,6 @@
 <!-- ATOM: yükleniyor çemberi. Kullanım: <AppSpinner :size="32" /> -->
 <script setup lang="ts">
-const props = withDefaults(defineProps<{ size?: number; renk?: string }>(), { size: 32, renk: "var(--bordo)" });
+const props = withDefaults(defineProps<{ size?: number; renk?: string }>(), { size: 32, renk: "var(--vurgu)" });
 </script>
 
 <template>

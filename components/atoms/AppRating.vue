@@ -29,7 +29,7 @@ const doluluk = (i: number) => Math.max(0, Math.min(1, gosterilen.value - (i - 1
 <style scoped>
 .puan { display: inline-flex; gap: 2px; vertical-align: middle; }
 .yildiz {
-  position: relative; display: inline-block; padding: 0; border: 0; background: #ddd;
+  position: relative; display: inline-block; padding: 0; border: 0; background: var(--yildiz-bos);
   clip-path: polygon(50% 3%, 62% 36%, 97% 37%, 69% 58%, 79% 92%, 50% 72%, 21% 92%, 31% 58%, 3% 37%, 38% 36%);
 }
 button.yildiz { cursor: pointer; }

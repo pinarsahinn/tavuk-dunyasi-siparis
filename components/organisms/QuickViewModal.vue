@@ -45,7 +45,7 @@ async function ekle() {
 .izgara { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
 .izgara :deep(.gorsel) { border-radius: 14px; }
 .bilgi { display: flex; flex-direction: column; gap: 14px; }
-.aciklama { margin: 0; color: var(--bordo); }
+.aciklama { margin: 0; color: var(--vurgu); }
 .puan { display: flex; align-items: center; gap: 8px; font-size: 13px; color: var(--yazi-soluk); }
 .alt { display: flex; justify-content: space-between; align-items: center; }
 @media (max-width: 640px) { .izgara { grid-template-columns: 1fr; } }

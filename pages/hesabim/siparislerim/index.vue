@@ -44,8 +44,8 @@ const tarih = (t: string) => new Date(t).toLocaleString("tr-TR", { day: "numeric
 
 <style scoped>
 .liste { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; }
-.siparis { display: flex; justify-content: space-between; gap: 14px; padding: 16px 18px; background: #fff; border: 1px solid var(--cizgi); border-radius: 14px; }
-.siparis:hover { border-color: var(--bordo); }
+.siparis { display: flex; justify-content: space-between; gap: 14px; padding: 16px 18px; background: var(--yuzey); border: 1px solid var(--cizgi); border-radius: 14px; }
+.siparis:hover { border-color: var(--vurgu); }
 .siparis > div:first-child { display: grid; gap: 4px; min-width: 0; }
 .tarih { font-size: 13px; color: var(--yazi-soluk); }
 .urunler { font-size: 13.5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }

@@ -52,11 +52,11 @@ npm run dev
 
 Başka ayar gerekmez. `.env` dosyası yoksa site **demo modunda** açılır.
 
-### Mac ve Windows
+### Mac, Windows ve Linux
 
-Proje **macOS** üzerinde geliştirildi ve denendi. Paket yöneticisi **npm**'dir, Node.js ile birlikte gelir. Komutlar iki sistemde de aynıdır:
+Proje **macOS** üzerinde geliştirildi ve denendi. Paket yöneticisi **npm**'dir, Node.js ile birlikte gelir. Komutlar üç sistemde de aynıdır:
 
-| Adım | Mac | Windows |
+| Adım | Mac / Linux | Windows |
 |---|---|---|
 | Node.js kur | [nodejs.org](https://nodejs.org) (LTS sürümü) | [nodejs.org](https://nodejs.org) (LTS sürümü) |
 | Terminali aç | Terminal veya VS Code terminali | Komut İstemi (cmd) veya VS Code terminali |
@@ -66,7 +66,7 @@ Proje **macOS** üzerinde geliştirildi ve denendi. Paket yöneticisi **npm**'di
 | Site (2. terminal) | `npm run dev` | `npm run dev` |
 | Durdur | `Ctrl + C` | `Ctrl + C` |
 
-- Proje Windows bilgisayarda çalıştırılarak denenmedi.
+- Windows ve Linux için gereken paketlerin indiği kontrol edildi, ama proje bu sistemlerde çalıştırılarak denenmedi.
 - Windows PowerShell "betik çalıştırma devre dışı" hatası verirse aynı komutlar Komut İstemi'nde (cmd) yazılır.
 - `node_modules` klasörü bir bilgisayardan diğerine kopyalanmaz, her bilgisayarda `npm install` yapılır.
 
